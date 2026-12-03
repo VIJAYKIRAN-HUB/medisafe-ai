@@ -1,0 +1,45 @@
+{
+  "project": "MediSafe AI",
+  "phase": "Phase 1: Data Cleaning, Canonicalization & ML Data Contract",
+  "timestamp_utc": "2026-10-04T09:11:17.463761Z",
+  "raw_sources": {
+    "ddi_source_file": "ddi_2026.csv",
+    "ddi_source_sha256": "6015a98025b79307505e4f9a1d63b1108dd154faf1a4d63f4098fedc6779ad79",
+    "ddi_raw_rows": 36889,
+    "drugs_source_file": "drugs_atc_cid.csv",
+    "drugs_source_sha256": "0b38e8ca6bac3b07eb786cf0644b7b739b6214d8779e29591a0dd6e1c24f1878",
+    "drugs_raw_rows": 1772
+  },
+  "processed_artifacts": {
+    "ddi_master_clean": {
+      "file": "ddi_master_clean.csv",
+      "row_count": 28630,
+      "sha256": "5f890f6863b4713ef7a213b9b1b292a85639a058fd204561cb6146812dfb0b61"
+    },
+    "ddi_drugs_only": {
+      "file": "ddi_drugs_only.csv",
+      "row_count": 25561,
+      "sha256": "689a562f15bfc610785da84406d780b446644523a2167b994c5871f98150037c"
+    },
+    "drug_master": {
+      "file": "drug_master.csv",
+      "drug_count": 3345,
+      "sha256": "ab34308958eba127824444cc02b7ee0443f0959dc7748aa9d5ae844e6c3f137a"
+    }
+  },
+  "statistics": {
+    "raw_interaction_rows": 36889,
+    "cleaned_interaction_rows": 28630,
+    "exact_duplicates_removed": 8259,
+    "unique_canonical_pairs": 19054,
+    "unique_canonical_drugs_ddi": 3139,
+    "multi_outcome_drug_pairs": 5414,
+    "drug_only_pairs": 25561,
+    "non_drug_involved_pairs": 3069
+  },
+  "ml_data_contract": {
+    "positive_class": "1 = known/observed interaction in source corpus",
+    "negative_class_protocol": "0 = sampled-unobserved pair (NOT clinically safe)",
+    "severity_assumption": "Severity levels must NOT be inferred automatically from label presence alone"
+  }
+}

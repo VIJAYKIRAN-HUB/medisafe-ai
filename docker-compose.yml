@@ -1,0 +1,43 @@
+version: "3.8"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: medisafe-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-medisafe}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-medisafe_dev_secret}
+      POSTGRES_DB: ${POSTGRES_DB:-medisafe}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U medisafe -d medisafe"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: medisafe-backend
+    restart: unless-stopped
+    environment:
+      MEDISAFE_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-medisafe}:${POSTGRES_PASSWORD:-medisafe_dev_secret}@postgres:5432/${POSTGRES_DB:-medisafe}
+      MEDISAFE_AUTH_SECRET: ${MEDISAFE_AUTH_SECRET:-medisafe-dev-auth-secret-change-in-prod}
+      MEDISAFE_ALLOWED_ORIGINS: http://localhost:5173,http://localhost:3000
+      MEDISAFE_LOG_LEVEL: INFO
+    ports:
+      - "8000:8000"
+    volumes:
+      - prescription_storage:/app/storage/prescriptions
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  prescription_storage:

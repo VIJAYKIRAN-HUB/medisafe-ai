@@ -1,0 +1,84 @@
+{
+  "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "dependencies": {
+    "PIL": {
+      "installed": true,
+      "version": "12.2.0"
+    },
+    "cv2": {
+      "installed": true,
+      "version": "5.0.0"
+    },
+    "pytesseract": {
+      "installed": false,
+      "version": null
+    },
+    "paddleocr": {
+      "installed": false,
+      "version": null
+    },
+    "easyocr": {
+      "installed": false,
+      "version": null
+    },
+    "pypdf": {
+      "installed": false,
+      "version": null
+    },
+    "PyPDF2": {
+      "installed": false,
+      "version": null
+    },
+    "pdfplumber": {
+      "installed": false,
+      "version": null
+    },
+    "fitz": {
+      "installed": false,
+      "version": null
+    },
+    "torch": {
+      "installed": true,
+      "version": "2.11.0+cpu"
+    },
+    "sklearn": {
+      "installed": true,
+      "version": "1.9.1"
+    },
+    "numpy": {
+      "installed": true,
+      "version": "2.2.5"
+    },
+    "joblib": {
+      "installed": true,
+      "version": "1.5.3"
+    },
+    "xgboost": {
+      "installed": false,
+      "version": null
+    }
+  },
+  "binaries": {
+    "tesseract": {
+      "available": false,
+      "path": null
+    },
+    "pdftoppm": {
+      "available": false,
+      "path": null
+    },
+    "pdfimages": {
+      "available": false,
+      "path": null
+    },
+    "ffmpeg": {
+      "available": false,
+      "path": null
+    }
+  },
+  "gpu": {
+    "torch_cuda_available": false,
+    "device_count": 0
+  }
+}

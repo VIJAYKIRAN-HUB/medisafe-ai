@@ -1,0 +1,30 @@
+{
+  "features": [
+    "has_cid_a",
+    "has_cid_b",
+    "both_have_cid",
+    "num_atc_a",
+    "num_atc_b",
+    "atc_missing_flag",
+    "same_atc_l1",
+    "same_atc_l2",
+    "same_atc_l3",
+    "same_atc_l4",
+    "atc_l1_jaccard",
+    "atc_l2_jaccard",
+    "atc_l3_jaccard",
+    "atc_l4_jaccard",
+    "max_atc_prefix_depth",
+    "is_c_cardiovascular",
+    "is_n_nervous",
+    "is_b_blood",
+    "is_j_antiinfective",
+    "train_degree_drug_a",
+    "train_degree_drug_b",
+    "train_degree_sum",
+    "train_degree_diff"
+  ],
+  "count": 23,
+  "is_scaled": true,
+  "benchmark": "full_1to2"
+}

@@ -1,0 +1,29 @@
+version: "3.8"
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: medisafe-backend-prod
+    restart: always
+    environment:
+      MEDISAFE_DATABASE_URL: ${MEDISAFE_DATABASE_URL}
+      MEDISAFE_AUTH_SECRET: ${MEDISAFE_AUTH_SECRET}
+      MEDISAFE_ALLOWED_ORIGINS: ${MEDISAFE_ALLOWED_ORIGINS}
+      MEDISAFE_LOG_LEVEL: ${MEDISAFE_LOG_LEVEL:-INFO}
+      MEDISAFE_TOKEN_EXPIRE_MINUTES: ${MEDISAFE_TOKEN_EXPIRE_MINUTES:-480}
+    ports:
+      - "8000:8000"
+    volumes:
+      - /opt/medisafe/storage/prescriptions:/app/storage/prescriptions
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "5"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

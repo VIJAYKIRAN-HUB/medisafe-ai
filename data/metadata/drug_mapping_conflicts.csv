@@ -1,0 +1,4 @@
+drug_canonical,existing_cid,new_cid,existing_atc,new_atc,raw_name
+erythromycin ethylsuccinate,443953,443953,J01FA01;D10AF02;S01AA17,J01FA01,Erythromycin Ethylsuccinate
+erythromycin ethylsuccinate,443953,443953,J01FA01;D10AF02;S01AA17,J01FA01,ERYTHROMYCIN ETHYLSUCCINATE
+erythromycin ethylsuccinate,443953,443953,J01FA01;D10AF02;S01AA17,J01FA01,Erythromycin ethylsuccinate

@@ -1,0 +1,24 @@
+# MediSafe AI — Core Production Runtime Dependencies
+# Python >= 3.10, < 3.14
+
+# Web Framework & ASGI Server
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+python-multipart>=0.0.9,<1.0.0
+pydantic>=2.7.0,<3.0.0
+pydantic-settings>=2.2.0,<3.0.0
+
+# Database & Relational Persistence
+sqlalchemy>=2.0.30,<3.0.0
+alembic>=1.13.0,<2.0.0
+psycopg[binary]>=3.1.18,<4.0.0
+
+# Document Ingestion & Image Processing
+pymupdf>=1.24.0,<2.0.0
+easyocr>=1.7.1,<2.0.0
+Pillow>=10.3.0,<11.0.0
+numpy>=1.26.0,<2.1.0
+
+# Clinical ML Model & Scikit-learn
+scikit-learn>=1.4.0,<2.0.0
+joblib>=1.4.0,<2.0.0

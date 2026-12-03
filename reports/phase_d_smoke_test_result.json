@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-10-05T03:51:35.415700+00:00",
+  "model_used": "gemini-2.5-flash",
+  "gemini_status": "LIVE",
+  "http_status": 200,
+  "latency_ms": 12015.38,
+  "total_latency_ms": 12015.87,
+  "request_succeeded": true,
+  "assessment_source": "GEMINI",
+  "phase4_result": "ADVISORY",
+  "gemini_result": "CRITICAL",
+  "gemini_agreement": false,
+  "confidence_rating": "HIGH",
+  "pharmacological_mechanism": "Pharmacokinetic: Amiodarone inhibits CYP2C9, decreasing warfarin metabolism and increasing its plasma concentration.",
+  "reasoning_summary": "Amiodarone is a potent inhibitor of CYP2C9, the primary enzyme responsible for the metabolism of warfarin. Co-administration significantly increases warfarin exposure, leading to an enhanced anticoagulant effect and a high risk of severe bleeding. Close INR monitoring and substantial warfarin dose reduction are essential.",
+  "secret_isolated": true,
+  "phase4_preserved": true,
+  "raw_error": null
+}

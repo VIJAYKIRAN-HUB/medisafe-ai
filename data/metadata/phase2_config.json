@@ -1,0 +1,100 @@
+{
+  "project": "MediSafe AI",
+  "phase": "Phase 2.1: Full Positive-Pair Expansion & ML Dataset Correction",
+  "version": "2.1.0",
+  "timestamp_utc": "2026-10-04T12:45:00Z",
+  "random_seed": 42,
+  "source_datasets": {
+    "ddi_source_file": "19685458/ddi_2026.csv",
+    "ddi_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ddi_source_raw_lines": 36891,
+    "ddi_source_data_rows": 36889,
+    "drugs_source_file": "19685458/drugs_atc_cid.csv",
+    "drugs_source_raw_lines": 2034,
+    "drugs_source_data_rows": 2032
+  },
+  "data_contract": {
+    "positive_class": "1 = known/documented interaction in FDA DailyMed corpus",
+    "negative_class_protocol": "0 = sampled-unobserved candidate pair (NOT clinically safe)",
+    "prohibited_terminology": [
+      "safe",
+      "clinically safe",
+      "no interaction",
+      "harmless",
+      "confirmed non-interaction",
+      "verified negative"
+    ],
+    "disclaimer": "Sampled-unobserved pairs represent candidates from the complement interaction graph where no interaction was observed in the extraction corpus. Absence of evidence is not evidence of absence. NEVER classify label 0 as safe or harmless."
+  },
+  "sampling_protocol": {
+    "strategy_primary": "degree_aware_stratified",
+    "strategy_secondary": "uniform_random",
+    "seed": 42,
+    "drug_universe": "canonical_pharmaceutical_only",
+    "excluded_entities": [
+      "food",
+      "ethanol",
+      "minerals",
+      "ions",
+      "unknown_entities"
+    ],
+    "symmetry_rule": "pair_id = min(a,b) + '||' + max(a,b)",
+    "self_pairs_allowed": false,
+    "dataset_1to1_ratio": "1 positive : 1 sampled-unobserved negative",
+    "dataset_1to2_ratio": "1 positive : 2 sampled-unobserved negatives"
+  },
+  "split_protocol": {
+    "paradigm_transductive": {
+      "strategy": "pair_disjoint_grouped",
+      "grouping_key": "pair_id",
+      "train_ratio": 0.70,
+      "val_ratio": 0.15,
+      "test_ratio": 0.15,
+      "guarantee": "Zero exact or reversed pair leakage across folds"
+    },
+    "paradigm_inductive_cold_start": {
+      "strategy": "drug_disjoint_cold_start",
+      "test_drug_ratio": 0.15,
+      "guarantee": "Test pairs contain at least one drug never seen in training graph"
+    }
+  },
+  "feature_engineering": {
+    "version": "v2.1",
+    "target_leakage_prevention": "Degree and frequency features computed strictly within training fold (fit-transform isolation); zero text descriptions, outcome counts, or clinical severity used as features",
+    "pubchem_policy": "CID used strictly as categorical entity identifier; numeric magnitude disallowed as numerical feature",
+    "atc_representation": {
+      "levels_extracted": [1, 2, 3, 4],
+      "metrics": ["exact_match", "jaccard_overlap", "max_prefix_depth"],
+      "missingness_policy": "Explicit missing flag; no synthetic imputation"
+    }
+  },
+  "datasets": {
+    "pair_outcomes_table": "data/processed/ddi_pair_outcomes.csv",
+    "development_smoke_test_datasets": {
+      "candidates_dev_1to1": "data/processed/ddi_ml_candidates_1to1.csv",
+      "candidates_dev_1to2": "data/processed/ddi_ml_candidates_1to2.csv",
+      "features_dev_1to1": "data/processed/ddi_ml_features_1to1.csv",
+      "features_dev_1to2": "data/processed/ddi_ml_features_1to2.csv",
+      "purpose": "Smoke testing and pipeline verification only; NOT for final ML training"
+    },
+    "primary_ml_full_datasets": {
+      "candidates_full_1to1": "data/processed/ddi_ml_candidates_full_1to1.csv",
+      "candidates_full_1to2": "data/processed/ddi_ml_candidates_full_1to2.csv",
+      "features_full_1to1": "data/processed/ddi_ml_features_full_1to1.csv",
+      "features_full_1to2": "data/processed/ddi_ml_features_full_1to2.csv",
+      "purpose": "Primary ML candidate and feature populations for production model training"
+    }
+  },
+  "software_environment": {
+    "python_target": ">=3.10",
+    "core_dependencies": [
+      "csv",
+      "json",
+      "hashlib",
+      "unicodedata",
+      "random",
+      "collections",
+      "pathlib"
+    ]
+  }
+}

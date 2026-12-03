@@ -1,0 +1,3346 @@
+drug_canonical,drug_display_name,pubchem_cid,atc_code,entity_type,mapping_status
+"(10e,12z)-octadecadienoic acid","(10E,12Z)-Octadecadienoic Acid",,,drug,unmapped
+"(13r,15s)-13-methyl-16-oxa-8,9,12,22,24-pentaazahexacyclo[15.6.2.16,9.1,12,15.0,2,7.0,21,25]heptacosa-1(24),2,4,6,17(25),18,20-heptaene-23,26-dione","(13R,15S)-13-Methyl-16-Oxa-8,9,12,22,24-Pentaazahexacyclo[15.6.2.16,9.1,12,15.0,2,7.0,21,25]Heptacosa-1(24),2,4,6,17(25),18,20-Heptaene-23,26-Dione",,,ion,unmapped
+(r)-warfarin,(R)-warfarin,54684598,B01AA03,drug,mapped
+(s)-warfarin,(S)-Warfarin,54688261,B01AA03,drug,mapped
+.insulin aspart protamine and insulin aspart,.Insulin Aspart Protamine And Insulin Aspart,,,drug,unmapped
+"1,2-benzodiazepine","1,2-Benzodiazepine",,,drug,unmapped
+14-panel toxicology medicated collection system,14-Panel Toxicology Medicated Collection System,3014024,,ion,partially_mapped
+2-(1-(1-(2-chlorophenyl)-2-methoxy-2-oxoethyl)-4-sulfanyl-3-piperidinylidene) acetic acid,2-(1-(1-(2-Chlorophenyl)-2-Methoxy-2-Oxoethyl)-4-Sulfanyl-3-Piperidinylidene) Acetic Acid,,,drug,unmapped
+2-(n-morpholino)ethanesulfonic acid,2-(N-Morpholino)Ethanesulfonic Acid,,,drug,unmapped
+3% sodium chloride,3% Sodium Chloride,5234,,drug,partially_mapped
+abacavir,Abacavir,441300,J05AF06,drug,mapped
+abacavir and lamivudine,ABACAVIR and LAMIVUDINE,441300,J05AF06;J05AF05,drug,mapped
+abacavir sulfate,Abacavir Sulfate,441384,J05AF06,drug,mapped
+"abacavir, lamivudine and zidovudine","ABACAVIR, LAMIVUDINE AND ZIDOVUDINE",441300,J05AF06;J05AF05;J05AF01,drug,mapped
+abemaciclib,Abemaciclib,,,drug,unmapped
+abilify,ABILIFY,60795,N05AX12,drug,mapped
+abilify asimtufii,Abilify Asimtufii,,,drug,unmapped
+abilify maintena,Abilify Maintena,,,drug,unmapped
+abilify mycite,Abilify Mycite,,,drug,unmapped
+abiraterone,Abiraterone,,,drug,unmapped
+abiraterone acetate,Abiraterone Acetate,,,drug,unmapped
+abirtega,Abirtega,,,drug,unmapped
+abrilada,ABRILADA,,L04AB04,drug,partially_mapped
+abrocitinib,Abrocitinib,,,drug,unmapped
+abrucomstat,Abrucomstat,,,drug,unmapped
+absorica,Absorica,,,drug,unmapped
+abstral,Abstral,13810,N02AB03,drug,mapped
+acalabrutinib,Acalabrutinib,,,drug,unmapped
+acarbose,Acarbose,9811704,A10BF01,drug,mapped
+accolate,ACCOLATE,5717,R03DC01,drug,mapped
+accrufer,Accrufer,,,drug,unmapped
+accucaine,Accucaine,,,drug,unmapped
+accupril,Accupril,54891,C09AA06,drug,mapped
+accutane,ACCUTANE,5282379,D10BA01;D10AD04,drug,mapped
+acebutolol,Acebutolol,,,drug,unmapped
+acebutolol hydrochloride,Acebutolol Hydrochloride,441307,C07AB04,drug,mapped
+acenocoumarol,Acenocoumarol,,,drug,unmapped
+aceon,Aceon,441313,C09AA04,drug,mapped
+acetaminophen,Acetaminophen,1983,N02BE01;R05DA04,drug,mapped
+acetaminophen and codeine,Acetaminophen And Codeine,,,drug,unmapped
+acetaminophen and codeine phosphate,Acetaminophen And Codeine Phosphate,,,drug,unmapped
+"acetaminophen, caffeine and dihydrocodeine bitartrate","Acetaminophen, Caffeine And Dihydrocodeine Bitartrate",,,drug,unmapped
+"acetaminophen, caffeine, dihydrocodeine bitartrate","Acetaminophen, Caffeine, Dihydrocodeine Bitartrate",1983,N02BE01;N06BC01;D11AX26,drug,mapped
+acetate,Acetate,,,ion,unmapped
+acetazolamide,Acetazolamide,,,drug,unmapped
+acetyl sulfisoxazole,Acetyl Sulfisoxazole,,,drug,unmapped
+acetyldigoxin,Acetyldigoxin,,,drug,unmapped
+acetylsalicylic acid,Acetylsalicylic acid,2244,N02BA01;A01AD05;B01AC06,drug,mapped
+aciphex,Aciphex,14720269,A02BC04,drug,mapped
+acitretin,Acitretin,5284513,D05BB02,drug,mapped
+acoramidis,Acoramidis,,,drug,unmapped
+actemra,ACTEMRA,,L04AC07,drug,partially_mapped
+acticlate,Acticlate,,,drug,unmapped
+activated charcoal,Activated Charcoal,,,drug,unmapped
+activella,Activella,6230,G03FA01;G03DC02;G03AC01,drug,mapped
+actoplus met,Actoplus Met,9850722,A10BD07,drug,mapped
+actos,Actos,4829,A10BG03,drug,mapped
+acunistat-30,Acunistat-30,,,drug,unmapped
+acunistat-60,Acunistat-60,,,drug,unmapped
+acyclovir,Acyclovir,,,drug,unmapped
+acyclovir sodium,Acyclovir Sodium,,,drug,unmapped
+aczone,Aczone,2955,J04BA02;D10AX05,drug,mapped
+adagrasib,Adagrasib,,,drug,unmapped
+adalat cc,Adalat CC,4485,C08CA05,drug,mapped
+adalimumab,Adalimumab,,L04AB04,drug,partially_mapped
+adcetris,Adcetris,,,drug,unmapped
+adcirca,Adcirca,,,drug,unmapped
+addyi,ADDYI,6918248,G02CX02,drug,mapped
+ademetionine,Ademetionine,34755,A16AA02,ion,mapped
+adempas,Adempas,11304743,C02KX05,drug,mapped
+adenosine,Adenosine,,,drug,unmapped
+adenosine disphosphate,Adenosine Disphosphate,,,drug,unmapped
+admelog,Admelog,,,drug,unmapped
+adrenalin (epinephrine),ADRENALIN (EPINEPHRINE),5816,C01CA24;A01AD01;B02BC09;S01EA01;R03AA01;R01AA14,drug,mapped
+adrenalin(r),Adrenalin(R),,,drug,unmapped
+advair,ADVAIR,9811567,R03AK06,drug,mapped
+advair diskus,ADVAIR DISKUS,,R03AK06,drug,partially_mapped
+advair hfa,ADVAIR HFA,56841124,R03AK06,drug,mapped
+advicor,Advicor,151176,,drug,partially_mapped
+adzenys xr-odt,Adzenys XR-ODT,3007,N06BA01,drug,mapped
+afatinib,Afatinib,,,drug,unmapped
+afrezza,AFREZZA,118984375,A10AB01;A10AC01;A10AD01;A10AF01;A10AE01,drug,mapped
+agamree,Agamree,,,drug,unmapped
+aggrenox,Aggrenox,137329,B01AC30,drug,mapped
+agrylin,Agrylin,,,drug,unmapped
+akovaz,Akovaz,,,drug,unmapped
+akynzeo,AKYNZEO,78759283,,drug,partially_mapped
+alatrofloxacin,Alatrofloxacin,,,drug,unmapped
+albendazole,Albendazole,,,drug,unmapped
+albendazole oxide,Albendazole Oxide,,,drug,unmapped
+albenza,Albenza,,,drug,unmapped
+albuterol,Albuterol,,,drug,unmapped
+albuterol sulate,Albuterol Sulate,2083,R03AC02,drug,mapped
+albuterol sulfate,Albuterol Sulfate,,,drug,unmapped
+albuterol sulfate hfa,Albuterol Sulfate Hfa,,,drug,unmapped
+albuterol sulfate inhalation,Albuterol Sulfate Inhalation,,R03AC02,ion,partially_mapped
+aldactone,Aldactone,5833,C03DA01,drug,mapped
+aldesleukin,Aldesleukin,,L03AC01,drug,partially_mapped
+aldosterone,Aldosterone,,,drug,unmapped
+alfenta,ALFENTA,64761,N01AH03,drug,mapped
+alfentanil,Alfentanil,,,drug,unmapped
+alfuzosin,Alfuzosin,2092,G04CA01,drug,mapped
+alfuzosin hydrochloride,Alfuzosin Hydrochloride,71764,G04CA01,drug,mapped
+alimta,Alimta,,,drug,unmapped
+aliskiren,Aliskiren,5493444,C09XA02,drug,mapped
+alkindi,Alkindi,5754,H02AB09;D07AA02;D07XA01;S01BA02;S02BA01;S01CB03;A01AC03;C05AA01;A07EA02,drug,mapped
+allegra d-12 hour,Allegra D-12 Hour,9831873,,drug,partially_mapped
+allegra--d 24 hour,Allegra--D 24 Hour,,,drug,unmapped
+allopurinol,Allopurinol,135401907,M04AA01,drug,mapped
+allopurinol sodium,Allopurinol Sodium,,,drug,unmapped
+almotriptan,Almotriptan,123606,N02CC05,drug,mapped
+almotriptan malate,Almotriptan Malate,123607,,drug,partially_mapped
+alogliptin,Alogliptin,,,drug,unmapped
+alogliptin and metformin hydrochloride,alogliptin and metformin hydrochloride,11450633,A10BH04,drug,mapped
+alogliptin and pioglitazone,Alogliptin And Pioglitazone,,,drug,unmapped
+aloprim,Aloprim,23662349,M04AA01,drug,mapped
+alosetron,Alosetron,,,drug,unmapped
+alosetron hydrochloride,Alosetron Hydrochloride,,,drug,unmapped
+aloxi,ALOXI,6918303,A04AA05,drug,mapped
+alpelisib,Alpelisib,,,drug,unmapped
+alpha-linolenic acid,Alpha-Linolenic Acid,,,drug,unmapped
+alphagan p,Alphagan P,,,drug,unmapped
+alprazolam,Alprazolam,2118,N05BA12,drug,mapped
+altabax,Altabax,,,drug,unmapped
+altace,ALTACE,5362129,C09AA05,drug,mapped
+alteplase,Alteplase,,B01AD02,drug,partially_mapped
+altretamine,Altretamine,,,drug,unmapped
+aluminium,Aluminium,5359268,,mineral,partially_mapped
+aluminum hydroxide,Aluminum hydroxide,10176082,A02AB01,drug,mapped
+aluminum oxide,Aluminum Oxide,,,drug,unmapped
+alvaiz,Alvaiz,,,drug,unmapped
+alvesco,Alvesco,6918155,R03BA08;R01AD13,drug,mapped
+alyftrek,ALYFTREK,46199646,,drug,partially_mapped
+alymsys,ALYMSYS,,L01XC07,drug,partially_mapped
+alyq,Alyq,,,drug,unmapped
+amantadine,Amantadine,,,drug,unmapped
+amantadine hcl,Amantadine Hcl,,,drug,unmapped
+amantadine hydrochloride,Amantadine Hydrochloride,,,drug,unmapped
+ambien,Ambien,5732,N05CF02,drug,mapped
+ambien cr,Ambien CR,441338,N05CF02,drug,mapped
+ambisome,Ambisome,,,drug,unmapped
+ambrisentan,Ambrisentan,,,drug,unmapped
+amethia,Amethia,,,drug,unmapped
+amicar,AMICAR,564,B02AA01,drug,mapped
+amikacin,Amikacin,,,drug,unmapped
+amiloride,Amiloride,16231,C03DB01,drug,mapped
+amiloride hydrochloride,Amiloride Hydrochloride,,,drug,unmapped
+amiloride hydrochloride and hydrochlorothiazide,Amiloride Hydrochloride and Hydrochlorothiazide,68540,C03AA03;C09DX03,drug,mapped
+aminocaproic acid,Aminocaproic acid,564,B02AA01,drug,mapped
+aminoglutethimide,Aminoglutethimide,,,drug,unmapped
+aminohippuric acid,Aminohippuric acid,2148,V04CH30,drug,mapped
+aminophylline,Aminophylline,9433,R03DA05,drug,mapped
+aminosalicylic acid,Aminosalicylic Acid,,,drug,unmapped
+amiodarone,Amiodarone,2157,C01BD01,drug,mapped
+amiodarone hydrochloride,Amiodarone Hydrochloride,441325,C01BD01,drug,mapped
+amitriptyline,Amitriptyline,2160,N06AA09,drug,mapped
+amitriptyline hydrochloride,Amitriptyline Hydrochloride,,,drug,unmapped
+amjevita,AMJEVITA,,L04AB04,drug,partially_mapped
+amlobenz,Amlobenz,9876522,C08CA01,drug,mapped
+amlodipine,Amlodipine,2162,C08CA01;C10AA05;C09CA08;C09CA03,drug,mapped
+amlodipine and atorvastatin,Amlodipine And Atorvastatin,,,drug,unmapped
+amlodipine and benazepril hydrochloride,Amlodipine And Benazepril Hydrochloride,,,drug,unmapped
+amlodipine and olmesartan medoxomil,Amlodipine And Olmesartan Medoxomil,,,drug,unmapped
+amlodipine and valsartan,Amlodipine And Valsartan,,,drug,unmapped
+amlodipine besylate,Amlodipine Besylate,60496,C08CA01;C09CA08,drug,mapped
+amlodipine besylate and atorvastatin calcium,Amlodipine Besylate And Atorvastatin Calcium,,,drug,unmapped
+amlodipine besylate and benazepril hydrochloride,Amlodipine Besylate And Benazepril Hydrochloride,,,drug,unmapped
+amlodipine besylate and olmesartan medoxomil,Amlodipine Besylate And Olmesartan Medoxomil,,,drug,unmapped
+amlodipine besylate and olmesartran medoxomil,Amlodipine Besylate And Olmesartran Medoxomil,,,drug,unmapped
+"amlodipine, valsartan and hydrochlorothiazide","Amlodipine, Valsartan and Hydrochlorothiazide",2162,C08CA01;C09CA03;C03AA03;C09DX03,drug,mapped
+"amlodipine, valsartan, hydrochlorothiazide","Amlodipine, Valsartan, Hydrochlorothiazide",,,drug,unmapped
+"amlodipine,valsartan and hydrochlorothiazide","Amlodipine,Valsartan And Hydrochlorothiazide",,,drug,unmapped
+amnesteem,Amnesteem,5282379,D10BA01;D10AD04,drug,mapped
+amobarbital,Amobarbital,,,drug,unmapped
+amoxapine,Amoxapine,,,drug,unmapped
+amoxicillan and clavulanate potassium,Amoxicillan and clavulanate potassium,33613,J01CA04,drug,mapped
+amoxicillin,Amoxicillin,,,drug,unmapped
+amoxicillin and clavulanate potassium,Amoxicillin And Clavulanate Potassium,,,drug,unmapped
+amoxil,Amoxil,,,drug,unmapped
+amphetamine,Amphetamine,3007,N06BA01,drug,mapped
+amphetamine extended-release,Amphetamine Extended-Release,3007,N06BA01,drug,mapped
+amphetamine sulfate,Amphetamine Sulfate,,,drug,unmapped
+amphotec,AMPHOTEC,5280965,G01AA03;J02AA01;A07AA07;A01AB04,drug,mapped
+amphotericin b,Amphotericin B,,,drug,unmapped
+amphotericin b liposome,Amphotericin B Liposome,,,drug,unmapped
+ampicillin,Ampicillin,6249,J01CA01;S01AA19;J01CG01,drug,mapped
+ampicillin and sulbactam,Ampicillin And Sulbactam,,,drug,unmapped
+amprenavir,Amprenavir,65016,J05AE05,drug,mapped
+ampyra,Ampyra,,,drug,unmapped
+amrix,Amrix,,,drug,unmapped
+amyl nitrite,Amyl Nitrite,,,drug,unmapped
+anafranil,Anafranil,,,drug,unmapped
+anagrelide,Anagrelide,135409400,L01XX35,drug,mapped
+anagrelide hydrochloride,Anagrelide Hydrochloride,135413494,L01XX35,drug,mapped
+anastrozole,Anastrozole,2187,L02BG03,drug,mapped
+ancobon,Ancobon,,,drug,unmapped
+androgel,AndroGel,6013,G03BA03,drug,mapped
+angeliq,Angeliq,9874151,,drug,partially_mapped
+angiotensin ii,Angiotensin II,172198,C01CX09,drug,mapped
+anoro ellipta,Anoro Ellipta,,,drug,unmapped
+antabuse,Antabuse,3117,N07BB01;P03AA04,drug,mapped
+antara,Antara,3339,C10AB05,drug,mapped
+antipyrine,Antipyrine,2206,N02BB01;S02DA03,drug,mapped
+antithrombin alfa,Antithrombin Alfa,,B02BD02,drug,partially_mapped
+apadaz,APADAZ,118988662,,drug,partially_mapped
+apalutamide,Apalutamide,,,drug,unmapped
+apidra,Apidra,,,drug,unmapped
+apixaban,Apixaban,10182969,B01AF02,drug,mapped
+aplenzin,APLENZIN,11984562,N06AX12,drug,mapped
+apokyn,Apokyn,,,drug,unmapped
+apomorphine,Apomorphine,,,drug,unmapped
+apomorphine hydrocloride,Apomorphine Hydrocloride,,,drug,unmapped
+aponvie,Aponvie,,,drug,unmapped
+apraclonidine,Apraclonidine,,,drug,unmapped
+apraclonidine ophthalmic,Apraclonidine Ophthalmic,,,drug,unmapped
+apremilast,Apremilast,,,drug,unmapped
+aprepitant,Aprepitant,135413536,A04AD12,drug,mapped
+apretude,Apretude,,,drug,unmapped
+apri,Apri,62957,G03AA09,drug,mapped
+apriso,Apriso,,,drug,unmapped
+aptivus,Aptivus,54682461,J05AE09,drug,mapped
+aranelle,Aranelle,,,drug,unmapped
+arava,Arava,,,drug,unmapped
+arazlo,Arazlo,5381,D05AX05,drug,mapped
+arbli,ARBLI,11751549,,drug,partially_mapped
+arformoterol tartrate,Arformoterol Tartrate,9827062,,drug,partially_mapped
+arformoterol tartrate inhalation,Arformoterol Tartrate Inhalation,,,ion,unmapped
+arformoterol tartrate inhalation solution,Arformoterol Tartrate Inhalation Solution,,,ion,unmapped
+argatroban,Argatroban,92722,B01AE03,drug,mapped
+aricept,Aricept,,,drug,unmapped
+arimidex,ARIMIDEX,2187,L02BG03,drug,mapped
+arimoclomol,Arimoclomol,,,drug,unmapped
+aripiprazole,Aripiprazole,60795,N05AX12,drug,mapped
+aristada,ARISTADA,49831411,N05AX12,drug,mapped
+aristada initio,Aristada Initio,,,drug,unmapped
+arixtra,Arixtra,,,drug,unmapped
+armodafinil,Armodafinil,9690109,N06BA13,drug,mapped
+arnuity ellipta,Arnuity Ellipta,,,drug,unmapped
+aromasin,Aromasin,60198,L02BG06,drug,mapped
+arsenic trioxide,Arsenic Trioxide,,,drug,unmapped
+artemether,Artemether,68911,P01BE02,drug,mapped
+artenimol,Artenimol,,,drug,unmapped
+arthrotec,ARTHROTEC,3032,M01AB55,drug,mapped
+articadent,Articadent,32170,N01BB58;N01BB08,drug,mapped
+articaine,Articaine,,,drug,unmapped
+articaine hcl and epinephrine,Articaine Hcl And Epinephrine,,,drug,unmapped
+articaine hydrochloride and epinephrine,Articaine Hydrochloride and Epinephrine,32169,C01CA24;A01AD01;B02BC09;S01EA01;R03AA01;R01AA14,drug,mapped
+asciminib,Asciminib,,,drug,unmapped
+ascomp with codeine,Ascomp with Codeine,5284371,R05DA04,drug,mapped
+ascor,Ascor,,,drug,unmapped
+ascorbic acid,Ascorbic acid,54670067,S01XA15;G01AD03;A11GA01,drug,mapped
+asenapine,Asenapine,,,drug,unmapped
+asmanex,Asmanex,,,drug,unmapped
+asmanex hfa,ASMANEX HFA,441336,R03BA07,drug,mapped
+aspirin and dipyridamole,Aspirin and Dipyridamole,2244,N02BA01;A01AD05;B01AC06;B01AC07,drug,mapped
+aspirin and dipyridamole extended release,Aspirin And Dipyridamole Extended Release,,,drug,unmapped
+"aspirin and extended - release dipyridamole capsules, 25 mg / 200 mg","Aspirin And Extended - Release Dipyridamole Capsules, 25 Mg / 200 Mg",,,drug,unmapped
+aspirin and extended-release dipyridamole,Aspirin And Extended-Release Dipyridamole,,,drug,unmapped
+aspirin and omeprazole delayed-release tab,Aspirin And Omeprazole Delayed-Release Tab,,,drug,unmapped
+aspruzyo sprinkle,Aspruzyo Sprinkle,,,drug,unmapped
+astagraf xl,ASTAGRAF XL,445643,L04AD02;D11AH01;D11AX14,drug,mapped
+astemizole,Astemizole,,,drug,unmapped
+atacand,ATACAND,2540,C09CA06,drug,mapped
+atacand hct,ATACAND HCT,9811533,C09DA06,drug,mapped
+atazanavir,Atazanavir,148192,J05AE08,drug,mapped
+atazanavir sulfate,Atazanavir Sulfate,158550,J05AE08,drug,mapped
+atenolol,Atenolol,2249,C07AB03,drug,mapped
+atenolol and chlorthalidone,Atenolol And Chlorthalidone,,,drug,unmapped
+ativan,Ativan,,,drug,unmapped
+atomoxetine,Atomoxetine,54841,N06BA09,drug,mapped
+atomoxetine hydrochloride,Atomoxetine Hydrochloride,54840,N06BA09,drug,mapped
+atorvaliq,Atorvaliq,,,drug,unmapped
+atorvastatin,Atorvastatin,60823,C10AA05,drug,mapped
+atorvastatin calcium,Atorvastatin calcium,60822,C10AA05,drug,mapped
+atovaquone,Atovaquone,74989,P01AX06,drug,mapped
+atovaquone and proguanil hcl,Atovaquone And Proguanil Hcl,,,drug,unmapped
+atovaquone and proguanil hydrochloride,Atovaquone And Proguanil Hydrochloride,,,drug,unmapped
+atracurium,Atracurium,,,drug,unmapped
+atrasentan,Atrasentan,,,drug,unmapped
+atrial natriuretic peptide,Atrial Natriuretic Peptide,,,drug,unmapped
+atripla,Atripla,,,drug,unmapped
+atropine,Atropine,174174,A03BA01;A03BA03,drug,mapped
+attruby,Attruby,,,drug,unmapped
+aubagio,Aubagio,,,drug,unmapped
+augmentin,Augmentin,23665637,J01CR02,drug,mapped
+augmentin es-600,Augmentin Es-600,,,drug,unmapped
+augtyro,Augtyro,,,drug,unmapped
+aurovela 24 fe,Aurovela 24 Fe,,G03AA07,drug,partially_mapped
+auryxia,Auryxia,61300,V03AE08,drug,mapped
+austedo,Austedo,,,drug,unmapped
+auvi-q,Auvi-Q,,,drug,unmapped
+avacopan,Avacopan,,,drug,unmapped
+avalide,Avalide,9831761,C09DA04,drug,mapped
+avanafil,Avanafil,9869929,G04BE10,drug,mapped
+avandamet,AVANDAMET,77999,A10BG02,drug,mapped
+avandia,Avandia,,,drug,unmapped
+avapro,Avapro,3749,C09CA04,drug,mapped
+avasimibe,Avasimibe,,,drug,unmapped
+avastin,Avastin,,L01XC07,drug,partially_mapped
+avelox,Avelox,152946,J01MA14;S01AE07,drug,mapped
+aviane,Aviane,24706,G03AA07,drug,mapped
+avinza,Avinza,,,drug,unmapped
+avodart,Avodart,6918296,G04CB02,drug,mapped
+avsola,AVSOLA,,L04AB02,drug,partially_mapped
+axert,Axert,123607,N02CC03,drug,mapped
+axiron,AXIRON,6013,G03BA03,drug,mapped
+axitinib,Axitinib,,,drug,unmapped
+axtle,Axtle,,,drug,unmapped
+ayvakit,Ayvakit,,,drug,unmapped
+azapropazone,Azapropazone,,,drug,unmapped
+azathioprine,Azathioprine,,,drug,unmapped
+azathioprine sodium,Azathioprine Sodium,,,drug,unmapped
+azelastine,Azelastine,,,drug,unmapped
+azelastine hydrochloride,Azelastine Hydrochloride,54360,"R01AD08, S01GX08",drug,mapped
+azelastine hydrochloride and fluticasone propionate,Azelastine Hydrochloride And Fluticasone Propionate,,,ion,unmapped
+azilect,Azilect,3052775,N04BD02,drug,mapped
+azilsartan,Azilsartan,,,drug,unmapped
+azithromycin,Azithromycin,447043,J01FA10;S01AA26,drug,mapped
+azithromycin dihydrate,Azithromycin Dihydrate,3033819,J01FA10,drug,mapped
+azithromycin monohydrate,Azithromycin monohydrate,9897015,J01FA10,drug,mapped
+azmiro,AZMIRO,441404,,drug,partially_mapped
+azurette,Azurette,,,drug,unmapped
+baclofen,Baclofen,2284,M03BX01,drug,mapped
+baclofen (intrathecal),Baclofen (Intrathecal),,,drug,unmapped
+balcoltra,Balcoltra,131964007,,drug,partially_mapped
+balsalazide disodium,Balsalazide Disodium,,,drug,unmapped
+balversa,BALVERSA,67462786,L01EN01,drug,mapped
+balziva,Balziva,,,drug,unmapped
+baqsimi,Baqsimi,16132283,H04AA01,drug,mapped
+barhemsys,Barhemsys,,,drug,unmapped
+baricitinib,Baricitinib,,,drug,unmapped
+basaglar,Basaglar,,,drug,unmapped
+basic dental emergency kit,Basic Dental Emergency Kit,,,drug,unmapped
+bazedoxifene,Bazedoxifene,,,drug,unmapped
+bazlitoran,Bazlitoran,,,drug,unmapped
+bedaquiline,Bedaquiline,,,drug,unmapped
+beizray,BEIZRAY,148124,L01CD02,drug,mapped
+bekyree,Bekyree,,,drug,unmapped
+belatacept,Belatacept,,L04AA30,drug,partially_mapped
+belbuca,BELBUCA,3033050,N07BC01,drug,mapped
+beleodaq,Beleodaq,,,drug,unmapped
+belinostat,Belinostat,,,drug,unmapped
+belsomra,Belsomra,,,drug,unmapped
+belumosudil,Belumosudil,,,drug,unmapped
+belzutifan,Belzutifan,,,drug,unmapped
+benazepril,Benazepril,,,drug,unmapped
+benazepril hydrochloride,Benazepril Hydrochloride,5362123,C09AA08,drug,mapped
+benazepril hydrochloride and hydrochlorothiazide,Benazepril Hydrochloride And Hydrochlorothiazide,,,drug,unmapped
+benicar,Benicar,130881,C09CA08,drug,mapped
+benzhydrocodone,Benzhydrocodone,,,drug,unmapped
+benzhydrocodone and acetaminophen,Benzhydrocodone and Acetaminophen,49836084,N02BE01,drug,mapped
+benzocaine,Benzocaine,,,drug,unmapped
+benzphetamine hydrochloride,Benzphetamine Hydrochloride,11558159,,drug,partially_mapped
+benzylpenicillin,Benzylpenicillin,,,drug,unmapped
+bepridil,Bepridil,,,drug,unmapped
+berotralstat,Berotralstat,,,drug,unmapped
+betapace,BETAPACE,66245,C07AA07,drug,mapped
+betaxolol hydrochloride,Betaxolol Hydrochloride,,,drug,unmapped
+betimol,Betimol,33624,S01ED01;C07AA06,drug,mapped
+betoptic,Betoptic,,,drug,unmapped
+betoptic s,Betoptic S,,,drug,unmapped
+betrixaban,Betrixaban,10275777,B01AF04,drug,mapped
+bevacizumab,Bevacizumab,,L01XC07,drug,partially_mapped
+bevespi aerosphere,BEVESPI AEROSPHERE,44543415,,drug,partially_mapped
+bexagliflozin,Bexagliflozin,,,drug,unmapped
+bexarotene,Bexarotene,,,drug,unmapped
+beyaz,Beyaz,135616809,G03AA12,drug,mapped
+bezafibrate,Bezafibrate,,,drug,unmapped
+biaxin,Biaxin,84029,J01FA09,drug,mapped
+bicalutamide,Bicalutamide,,,drug,unmapped
+bictegravir,Bictegravir,,,drug,unmapped
+biltricide,Biltricide,4891,P02BA01,drug,mapped
+bismuth subcitrate potassium,Bismuth Subcitrate Potassium,,,drug,unmapped
+"bismuth subcitrate potassium, metronidazole and tetracycline hydrochloride","Bismuth Subcitrate Potassium, Metronidazole And Tetracycline Hydrochloride",,,drug,unmapped
+"bismuth subcitrate potassium, metronidazole, and tetracycline hydrochloride","Bismuth Subcitrate Potassium, Metronidazole, And Tetracycline Hydrochloride",,,drug,unmapped
+"bismuth subcitrate potassium, metronidazole, tetracycline hydrochloride","Bismuth subcitrate potassium, Metronidazole, Tetracycline hydrochloride",91667825,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+bismuth subsalicylate,Bismuth Subsalicylate,,,drug,unmapped
+bismuth subsalicylate/metronidazole/tetracycline hydrochloride,Bismuth Subsalicylate/Metronidazole/Tetracycline Hydrochloride,53629521,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+bisoprolol,Bisoprolol,,,drug,unmapped
+bisoprolol fumarate,Bisoprolol Fumarate,5281064,C07AB07,drug,mapped
+bisoprolol fumarate hydrochlorothiazide,Bisoprolol Fumarate Hydrochlorothiazide,,,drug,unmapped
+bivalirudin,Bivalirudin,16129704,B01AE06,drug,mapped
+bleomycin,Bleomycin,5360373,L01DC01,drug,mapped
+blujepa,Blujepa,25101874,J01XX13,drug,mapped
+boceprevir,Boceprevir,10324367,J05AP03,drug,mapped
+bortezomib,Bortezomib,,,drug,unmapped
+boruzu,Boruzu,,,drug,unmapped
+bosentan,Bosentan,104865,C02KX01,drug,mapped
+bosulif,Bosulif,,,drug,unmapped
+bosutinib,Bosutinib,,,drug,unmapped
+braftovi,Braftovi,,,drug,unmapped
+brenzavvy,Brenzavvy,,,drug,unmapped
+breo ellipta,Breo Ellipta,,,drug,unmapped
+brevibloc,Brevibloc,104769,,drug,partially_mapped
+brexpiprazole,Brexpiprazole,,,drug,unmapped
+brilinta,BRILINTA,9871419,B01AC24,drug,mapped
+brimonidine,Brimonidine,2435,S01EA05;S01GA07;D11AX21,drug,mapped
+brimonidine tartrate,Brimonidine Tartrate,,,drug,unmapped
+brimonidine tartrate and timolol maleate,Brimonidine Tartrate and Timolol Maleate,54405,D11AX21,drug,mapped
+"brimonidine tartrate ophthalmic solution, 0.15%","Brimonidine Tartrate ophthalmic solution, 0.15%",,S01EA03,ion,partially_mapped
+brimonidine tartrate/timolol maleate,Brimonidine Tartrate/Timolol Maleate,54405,D11AX21,drug,mapped
+brimonidine tartrate/timolol maleate ophthalmic solution,Brimonidine Tartrate/Timolol Maleate Ophthalmic Solution,,,ion,unmapped
+brincidofovir,Brincidofovir,,,drug,unmapped
+brisdelle,BRISDELLE,9845306,N06AB05,drug,mapped
+brivaracetam,Brivaracetam,,,drug,unmapped
+briviact,Briviact,,,drug,unmapped
+brixadi,BRIXADI,644073,N07BC01;N02AE01,drug,mapped
+bromocriptine,Bromocriptine,,,drug,unmapped
+bromocriptine mesylate,Bromocriptine Mesylate,,,drug,unmapped
+"brompheniramine maleate, pseudoephedrine hydrochloride and dextromethorphan hydrobromide","Brompheniramine Maleate, Pseudoephedrine Hydrochloride And Dextromethorphan Hydrobromide",,,drug,unmapped
+"brompheniramine maleate, pseudoephedrine hydrochloride and dextromethorphanhydrobromide","Brompheniramine Maleate, Pseudoephedrine Hydrochloride And Dextromethorphanhydrobromide",,,drug,unmapped
+"brompheniramine maleate, pseudoephedrine hydrochloride,","Brompheniramine Maleate, Pseudoephedrine Hydrochloride,",,,drug,unmapped
+"brompheniramine maleate, pseudoephedrine hydrochloride, and dextromethorphan hydrobromide","Brompheniramine Maleate, Pseudoephedrine Hydrochloride, And Dextromethorphan Hydrobromide",,,drug,unmapped
+"brompheniramine maleate, pseudoephedrine hydrochloride, dextromethorphan hydrobromide","Brompheniramine Maleate, Pseudoephedrine Hydrochloride, Dextromethorphan Hydrobromide",,,drug,unmapped
+"brompheniramine, pseudoephedrine, dextromethorphan","Brompheniramine, Pseudoephedrine, Dextromethorphan",,,drug,unmapped
+brovana,BROVANA,9827062,,drug,partially_mapped
+brukinsa,Brukinsa,,,drug,unmapped
+brynovin,Brynovin,,,drug,unmapped
+budesonide,Budesonide,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,drug,mapped
+budesonide (enteric coated),Budesonide (Enteric Coated),,,drug,unmapped
+budesonide and formoterol fumarate dihydrate,Budesonide And Formoterol Fumarate Dihydrate,,,drug,unmapped
+budesonide inhalation,Budesonide Inhalation,,,ion,unmapped
+bumetanide,Bumetanide,2471,C03CA02,drug,mapped
+bupivacaine,Bupivacaine,,,drug,unmapped
+bupivacaine hydrochloride,Bupivacaine Hydrochloride,,,drug,unmapped
+buprenorphine,Buprenorphine,644073,N07BC01;N02AE01;V03AB15;N02AA55;A06AH04,drug,mapped
+buprenorphine and naloxone,Buprenorphine And Naloxone,,,drug,unmapped
+buprenorphine hcl,Buprenorphine HCl,3033050,N07BC01;V03AB15,drug,mapped
+buprenorphine hydrochloride,Buprenorphine Hydrochloride,,,drug,unmapped
+buprenorphine hydrochloride and naloxone hydrochloride dihydrate,Buprenorphine Hydrochloride And Naloxone Hydrochloride Dihydrate,,,drug,unmapped
+buprenorphine hydrochloride sublingual,Buprenorphine Hydrochloride Sublingual,,,drug,unmapped
+buprenorphine transdermal system,buprenorphine transdermal system,644073,N07BC01;N02AE01,drug,mapped
+bupropion,Bupropion,444,N06AX12,ion,mapped
+bupropion hydrochloride,Bupropion Hydrochloride,62884,N06AX12,ion,mapped
+bupropion hydrochloride (sr),Bupropion Hydrochloride (Sr),,,ion,unmapped
+bupropion hydrochloride (xl),Bupropion Hydrochloride (Xl),,,ion,unmapped
+bupropion hydrochloride sr,Bupropion Hydrochloride Sr,,,ion,unmapped
+bupropion hydrochloridexl,Bupropion Hydrochloridexl,,,ion,unmapped
+buspirone,Buspirone,2477,N05BE01,drug,mapped
+buspirone hcl,Buspirone HCl,36431,N05BE01,drug,mapped
+buspirone hydrochloride,Buspirone Hydrochloride,,,drug,unmapped
+busulfan,Busulfan,2478,L01AB01,drug,mapped
+busulfex,Busulfex,,,drug,unmapped
+butabarbital,Butabarbital,,,drug,unmapped
+butalbital,Butalbital,,,drug,unmapped
+butalbital and acetaminophen,Butalbital And Acetaminophen,,,drug,unmapped
+"butalbital, acetaminophen and caffeine","Butalbital, Acetaminophen And Caffeine",,,drug,unmapped
+"butalbital, acetaminophen, and caffeine","Butalbital, Acetaminophen, And Caffeine",,,drug,unmapped
+"butalbital, acetaminophen, caffeine","Butalbital, Acetaminophen, Caffeine",,,drug,unmapped
+"butalbital, acetaminophen, caffeine and codeine phosphate","Butalbital, Acetaminophen, Caffeine and Codeine Phosphate",2481,N02BA01;A01AD05;B01AC06;N06BC01;D11AX26,drug,mapped
+"butalbital, acetaminophen, caffeine, and codeine phosphate","Butalbital, Acetaminophen, Caffeine, And Codeine Phosphate",,,drug,unmapped
+"butalbital, aspirin and caffeine","Butalbital, Aspirin And Caffeine",,,drug,unmapped
+"butalbital, aspirin, and caffeine","Butalbital, Aspirin, And Caffeine",,,drug,unmapped
+"butalbital, aspirin, caffeine and codeine phosphate","Butalbital, Aspirin, Caffeine And Codeine Phosphate",,,drug,unmapped
+butorphanol,Butorphanol,5361092,N02AF01,drug,mapped
+butorphanol tartrate,Butorphanol Tartrate,,,drug,unmapped
+butrans,Butrans,644073,N07BC01;N02AE01,drug,mapped
+bydureon bcise,Bydureon Bcise,,,drug,unmapped
+byetta,BYETTA,45588096,A10BJ01,drug,mapped
+byfavo,Byfavo,,,drug,unmapped
+bynfezia pen,BYNFEZIA Pen,155804637,H01CB02,drug,mapped
+bystolic,Bystolic,24866733,C07AB12,drug,mapped
+cablivi,Cablivi,,B06AC02,drug,partially_mapped
+cabometyx,CABOMETYX,25102846,L01EX07,drug,mapped
+cabotegravir,Cabotegravir,,,drug,unmapped
+cabozantinib,Cabozantinib,,,drug,unmapped
+caduet,Caduet,2162,C08CA01,drug,mapped
+caffeine,Caffeine,,,food,unmapped
+calcifediol,Calcifediol,,,drug,unmapped
+calcitriol,Calcitriol,5280453,A11CC04;D05AX03,drug,mapped
+calcium,Calcium,5460341,A12AA20,mineral,mapped
+calcium acetate,Calcium acetate,6116,V03AE07,drug,mapped
+calcium carbonate,Calcium Carbonate,,,drug,unmapped
+caldolor,Caldolor,3672,C01EB16;M01AE01;M02AA13;R02AX02;G02CC01,drug,mapped
+calquence,Calquence,,,drug,unmapped
+cambia,Cambia,23667642,M01AB05,drug,mapped
+camptosar,Camptosar,60837,L01CE02,drug,mapped
+camrese,Camrese,5991,G03AA07;G03CA01;L02AA03,drug,mapped
+camrese lo,Camrese Lo,,,drug,unmapped
+camzyos,Camzyos,,,drug,unmapped
+canagliflozin,Canagliflozin,,,drug,unmapped
+cancidas,Cancidas,,,drug,unmapped
+candesartan,Candesartan,2541,C09CA06,drug,mapped
+candesartan cilexetil,Candesartan cilexetil,2540,C09CA06,drug,mapped
+candesartan cilexetil and hydrochlorothiazide,candesartan cilexetil and hydrochlorothiazide,2540,C03AA03;C09DX03,drug,mapped
+cannabidiol,Cannabidiol,,,drug,unmapped
+capecitabine,Capecitabine,60953,L01BC06,drug,mapped
+capecitabine 150mg,Capecitabine 150mg,60953,L01BC06,drug,mapped
+capecitabine 500mg,Capecitabine 500mg,60953,L01BC06,drug,mapped
+capivasertib,Capivasertib,,,drug,unmapped
+caplyta,Caplyta,,,drug,unmapped
+capmatinib,Capmatinib,25145656,L01EX17,drug,mapped
+caprelsa,CAPRELSA,3081361,L01EX04,drug,mapped
+capsinac,Capsinac,5018304,,drug,partially_mapped
+captopril,Captopril,44093,C09AA01,drug,mapped
+captopril and hydrochlorothiazide,CAPTOPRIL AND HYDROCHLOROTHIAZIDE,44093,C09AA01;C03AA03;C09DX03,drug,mapped
+carbamazepine,Carbamazepine,2554,N03AF01,drug,mapped
+carbamazepine er,Carbamazepine Er,,,drug,unmapped
+carbapenem,Carbapenem,,,drug,unmapped
+carbatrol,Carbatrol,,,drug,unmapped
+carbenicillin,Carbenicillin,,,drug,unmapped
+carbidopa,Carbidopa,,,drug,unmapped
+carbidopa and levodopa,Carbidopa And Levodopa,,,drug,unmapped
+"carbidopa, levodopa and entacapone","Carbidopa, Levodopa And Entacapone",,,drug,unmapped
+"carbidopa, levodopa, and entacapone","Carbidopa, Levodopa, And Entacapone",,,drug,unmapped
+carbocaine,Carbocaine,,,drug,unmapped
+carbonate ion,Carbonate ion,19660,,ion,partially_mapped
+carboplatin,Carboplatin,10339178,L01XA02,drug,mapped
+cardene,Cardene,41114,,drug,partially_mapped
+cardene iv,Cardene Iv,,,drug,unmapped
+cardizem la,Cardizem La,,,drug,unmapped
+cardura,Cardura,62978,C02CA04,drug,mapped
+carisoprodol,Carisoprodol,2576,M03BA02;N02BA01;A01AD05;B01AC06,drug,mapped
+carisoprodol and aspirin,Carisoprodol And Aspirin,,,drug,unmapped
+"carisoprodol tablets, usp, 350 mg","Carisoprodol Tablets, Usp, 350 Mg",,,drug,unmapped
+carmustine,Carmustine,,,drug,unmapped
+carnitor,Carnitor,,,drug,unmapped
+carnitor sf,Carnitor Sf,,,drug,unmapped
+carospir,CaroSpir,5833,C03DA01,drug,mapped
+carteolol hydrochloride,Carteolol Hydrochloride,,,drug,unmapped
+carvedilol,Carvedilol,2585,C07AG02,drug,mapped
+carvedilol phosphate,Carvedilol Phosphate,11954344,C07AG02,drug,mapped
+casodex,Casodex,,,drug,unmapped
+caspofungin,Caspofungin,,,drug,unmapped
+caspofungin acetate,Caspofungin Acetate,,,drug,unmapped
+catapres,Catapres,,,drug,unmapped
+caziant,Caziant,62957,,drug,partially_mapped
+cedax,Cedax,,,drug,unmapped
+cefaclor,Cefaclor,51039,J01DC04,drug,mapped
+cefaloridine,Cefaloridine,5773,J01DB02,drug,mapped
+cefalotin,Cefalotin,6024,J01DB03,drug,mapped
+cefamandole,Cefamandole,,,drug,unmapped
+cefazolin,Cefazolin,33255,J01DB04,drug,mapped
+cefdinir,Cefdinir,,,drug,unmapped
+cefepime,Cefepime,5479537,J01DE01,drug,mapped
+cefepime hydrochloride,Cefepime Hydrochloride,,,drug,unmapped
+cefepime hydrochloride and dextrose,CEFEPIME HYDROCHLORIDE AND DEXTROSE,9571075,V06DC01;B05CX01;V04CA02,drug,mapped
+cefixime,Cefixime,5362065,J01DD08,drug,mapped
+cefoperazone,Cefoperazone,,,drug,unmapped
+cefotaxime,Cefotaxime,5742673,J01DD01,drug,mapped
+cefotetan,Cefotetan,,,drug,unmapped
+cefoxitin,Cefoxitin,,,drug,unmapped
+cefpodoxime,Cefpodoxime,,,drug,unmapped
+cefpodoxime proxetil,Cefpodoxime Proxetil,6526396,J01DD13,drug,mapped
+cefprozil,Cefprozil,,,drug,unmapped
+ceftazidime,Ceftazidime,,,drug,unmapped
+ceftibuten,Ceftibuten,,,drug,unmapped
+ceftriaxone,Ceftriaxone,,,drug,unmapped
+cefuroxime,Cefuroxime,,,drug,unmapped
+cefuroxime axetil,Cefuroxime axetil,6321416,J01DC02,drug,mapped
+cefuroxime axetil for oral suspension,Cefuroxime Axetil For Oral Suspension,,,ion,unmapped
+celebrex,Celebrex,,,drug,unmapped
+celecoxib,Celecoxib,2662,L01XX33;M01AH01,drug,mapped
+celecoxib 100 mg,Celecoxib 100 Mg,,,drug,unmapped
+celecoxib 200 mg,Celecoxib 200 Mg,,,drug,unmapped
+celecoxib 400 mg,Celecoxib 400 Mg,,,drug,unmapped
+celecoxib 50 mg,Celecoxib 50 Mg,,,drug,unmapped
+celestone soluspan,CELESTONE SOLUSPAN,56840962,H02AB01,drug,mapped
+cellcept,CellCept,5281078,L04AA06,drug,mapped
+cenestin,Cenestin,23676225,,drug,partially_mapped
+cephalexin,Cephalexin,27447,J01DB01,drug,mapped
+cerebyx,Cerebyx,,,drug,unmapped
+ceritinib,Ceritinib,,,drug,unmapped
+cerivastatin,Cerivastatin,,,drug,unmapped
+certolizumab pegol,Certolizumab pegol,,L04AB05,drug,partially_mapped
+cesamet,Cesamet,5284592,A04AD11,drug,mapped
+cetirizine,Cetirizine,,,drug,unmapped
+cetirizine hydrochloride,Cetirizine Hydrochloride,,,drug,unmapped
+cevimeline,Cevimeline,,,drug,unmapped
+cevimeline hydrochloride,Cevimeline Hydrochloride,,,drug,unmapped
+chenodal,Chenodal,10133,A05AA01,drug,mapped
+chenodeoxycholic acid,Chenodeoxycholic acid,10133,A05AA01,drug,mapped
+chloral hydrate,Chloral hydrate,2707,N05CC01,drug,mapped
+chloralose,Chloralose,,,drug,unmapped
+chloramphenicol,Chloramphenicol,,,drug,unmapped
+chlordiazepoxide,Chlordiazepoxide,,,drug,unmapped
+chlordiazepoxide hcl and clidinium bromide,Chlordiazepoxide Hcl And Clidinium Bromide,,,drug,unmapped
+chlordiazepoxide hydrochloride,Chlordiazepoxide Hydrochloride,9916,N05BA02,drug,mapped
+chlordiazepoxide hydrochloride and clidinium bromide,Chlordiazepoxide Hydrochloride And Clidinium Bromide,,,drug,unmapped
+chloroprocaine hydrochloride,Chloroprocaine Hydrochloride,,,drug,unmapped
+chloroquine,Chloroquine,,,drug,unmapped
+chlorothiazide,Chlorothiazide,,,drug,unmapped
+chlorothiazide sodium,Chlorothiazide Sodium,,,drug,unmapped
+chlorpheniramine,Chlorpheniramine,,,drug,unmapped
+chlorpromazine,Chlorpromazine,,,drug,unmapped
+chlorpropamide,Chlorpropamide,,,drug,unmapped
+chlorthalidone,Chlorthalidone,,,drug,unmapped
+cholesterol,Cholesterol,,,drug,unmapped
+cholestyramine,Cholestyramine,,C10AC01,drug,partially_mapped
+cialis,Cialis,110635,G04BE08,drug,mapped
+cibinqo,Cibinqo,,,drug,unmapped
+ciclesonide,Ciclesonide,,,drug,unmapped
+cilastatin,Cilastatin,,,drug,unmapped
+cilostazol,Cilostazol,2754,B01AC23,drug,mapped
+cimetidine,Cimetidine,2756,A02BA01,drug,mapped
+cimetidine hydrochloride,Cimetidine Hydrochloride,50963,A02BA01,drug,mapped
+cimetidine hydrochloride oral solution,Cimetidine Hydrochloride Oral Solution,,,ion,unmapped
+cimetidine in sodium chloride,Cimetidine in Sodium Chloride,2756,A02BA01,drug,mapped
+cimzia,Cimzia,,L04AB04,drug,partially_mapped
+cinacalcet,Cinacalcet,,,drug,unmapped
+cinvanti,CINVANTI,135413536,A04AD12,drug,mapped
+cipro,Cipro,2764,S01AE03;J01MA02;S02AA15;S03AA07,drug,mapped
+ciprofloxacin,Ciprofloxacin,,,drug,unmapped
+ciprofloxacin hcl,Ciprofloxacin HCL,62998,J01MA02,drug,mapped
+ciprofloxacin hydrochloride,Ciprofloxacin Hydrochloride,,,drug,unmapped
+ciprofloxacin in dextrose,Ciprofloxacin in Dextrose,2764,J01MA02,drug,mapped
+cisapride,Cisapride,,,drug,unmapped
+cisatracurium,Cisatracurium,,,drug,unmapped
+cisplatin,Cisplatin,5460033,L01XA01,drug,mapped
+citalopram,Citalopram,2771,N06AB04,drug,mapped
+citalopram hydrobromide,Citalopram Hydrobromide,77995,N06AB04,drug,mapped
+citanest forte dental,Citanest Forte DENTAL,56843904,,drug,partially_mapped
+citanest plain,Citanest Plain,92163,,drug,partially_mapped
+citric acid,Citric Acid,,,drug,unmapped
+cladribine,Cladribine,20279,L04AA40;L01BB04,drug,mapped
+claravis,Claravis,5282379,D10BA01;D10AD04,drug,mapped
+clarinex,Clarinex,,,drug,unmapped
+clarithromycin,Clarithromycin,84029,J01FA09,drug,mapped
+clarithromycin extended release,Clarithromycin Extended Release,,,drug,unmapped
+clavulanic acid,Clavulanic Acid,,,drug,unmapped
+clemastine fumarate,Clemastine Fumarate,,,drug,unmapped
+clidinium,Clidinium,,,drug,unmapped
+climara,Climara,5757,G03CA03,drug,mapped
+climara pro,Climara Pro,9873129,,drug,partially_mapped
+clindamycin,Clindamycin,,,drug,unmapped
+clobazam,Clobazam,2789,N05BA09,drug,mapped
+clofenax,Clofenax,5018304,,drug,partially_mapped
+clofibrate,Clofibrate,,,drug,unmapped
+clomipramine,Clomipramine,,,drug,unmapped
+clomipramine hydrochloride,Clomipramine Hydrochloride,,,drug,unmapped
+clonazepam,Clonazepam,2802,N03AE01,drug,mapped
+clonidine,Clonidine,2803,C02AC01;N02CX02;S01EA04,drug,mapped
+clonidine hydrochloride,Clonidine Hydrochloride,20179,C02AC01,drug,mapped
+clopidogrel,Clopidogrel,115366,B01AC04;B01AC03,drug,mapped
+clopidogrel 75mg,Clopidogrel 75Mg,,,drug,unmapped
+clopidogrel bisulfate,Clopidogrel Bisulfate,,,drug,unmapped
+clopidogrel kit,Clopidogrel Kit,,,drug,unmapped
+clorazepate dipotassium,Clorazepate Dipotassium,167305,,drug,partially_mapped
+clorazepic acid,Clorazepic Acid,,,drug,unmapped
+clotrimazole,Clotrimazole,,,drug,unmapped
+clozapine,Clozapine,,,drug,unmapped
+clozaril,Clozaril,,,drug,unmapped
+coagulation factor viia recombinant human,Coagulation factor VIIa Recombinant Human,,B02BD08,ion,partially_mapped
+coartem,COARTEM,165411903,P01BF01,drug,mapped
+cobicistat,Cobicistat,25151504,V03AX03;J05AR14,drug,mapped
+cobimetinib,Cobimetinib,,,drug,unmapped
+cocaine,Cocaine,,,drug,unmapped
+cocaine hydrochloride nasal,cocaine hydrochloride nasal,656832,,drug,partially_mapped
+codeine,Codeine,5284371,R05DA04,drug,mapped
+codeine and chlorpheniramine maleate er,Codeine And Chlorpheniramine Maleate Er,,,drug,unmapped
+codeine sulfate,Codeine Sulfate,21155870,R05DA04,drug,mapped
+codrix,Codrix,,,drug,unmapped
+coenzyme a,Coenzyme A,,,drug,unmapped
+colchicine,Colchicine,6167,M04AC01,drug,mapped
+colcrys,Colcrys,,,drug,unmapped
+colesevelam,Colesevelam,,C10AC03,drug,partially_mapped
+colesevelam hcl,Colesevelam HCL,,C10AX06,drug,partially_mapped
+colestid,Colestid,3084661,C10AC02,drug,mapped
+colestipol,Colestipol,,C10AC02,drug,partially_mapped
+colestipol hydrochloride,Colestipol Hydrochloride,3084661,C10AC02,drug,mapped
+colistimethate,Colistimethate,,J01XB01,drug,partially_mapped
+colistimethate sodium,COLISTIMETHATE SODIUM,44585614,J01XB01,drug,mapped
+combigan,COMBIGAN,11387895,S01EA51,drug,mapped
+combipatch (estradiol/norethindrone acetate transdermal system),CombiPatch (estradiol/norethindrone acetate transdermal system),3045253,,drug,partially_mapped
+combogesic,Combogesic,11581230,,drug,partially_mapped
+cometriq,Cometriq,,,drug,unmapped
+complera,Complera,,,drug,unmapped
+concerta,Concerta,,,drug,unmapped
+conivaptan,Conivaptan,,,drug,unmapped
+conjugated estrogens,Conjugated estrogens,45357473,G03CA57,drug,mapped
+conjupri,Conjupri,69165622,,drug,partially_mapped
+contrave,Contrave,,,drug,unmapped
+conzip,ConZip,63013,,drug,partially_mapped
+copiktra,Copiktra,,,drug,unmapped
+coreg,Coreg,2585,C07AG02,drug,mapped
+coreg cr,Coreg CR,11954344,C07AG02,drug,mapped
+coregcr,Coregcr,,,drug,unmapped
+cortef,Cortef,,,drug,unmapped
+corticotropin,Corticotropin,16132265,H01AA01,drug,mapped
+cortifoam,Cortifoam,5744,A07EA02,drug,mapped
+cortisone,Cortisone,,,drug,unmapped
+cortisone acetate,Cortisone Acetate,,,drug,unmapped
+cosela,COSELA,124081865,,drug,partially_mapped
+cosopt,Cosopt,6918132,S01ED51,drug,mapped
+cotellic,Cotellic,,,drug,unmapped
+coumadin,COUMADIN,54678486,B01AA03,drug,mapped
+coumarin,Coumarin,323,,drug,partially_mapped
+coxanto,Coxanto,4614,M01AE12,drug,mapped
+cozaar,Cozaar,11751549,C09CA01,drug,mapped
+creatinine,Creatinine,588,,drug,partially_mapped
+cresemba,Cresemba,,,drug,unmapped
+crestor,CRESTOR,5282455,C10AA07,drug,mapped
+crexont,Crexont,,,drug,unmapped
+crixivan,CRIXIVAN,5362440,J05AE02,drug,mapped
+crizotinib,Crizotinib,,,drug,unmapped
+cryselle,Cryselle,24706,G03AA07,drug,mapped
+ctexli,CTEXLI,10133,A05AA01,drug,mapped
+cubicin rf,CUBICIN RF,21585658,J01XX09,drug,mapped
+cyanokit,Cyanokit,,,drug,unmapped
+cyclobenzaprine,Cyclobenzaprine,,,drug,unmapped
+cyclobenzaprine hcl,Cyclobenzaprine Hcl,,,drug,unmapped
+cyclobenzaprine hydrochloride,Cyclobenzaprine Hydrochloride,,,drug,unmapped
+cyclophosphamide,Cyclophosphamide,2907,L01AA01,drug,mapped
+cyclopropane,Cyclopropane,,,drug,unmapped
+cycloset,Cycloset,,,drug,unmapped
+cyclosporine,Cyclosporine,5284373,S01XA18;L04AD01,drug,mapped
+cyltezo,Cyltezo,,L04AB04,drug,partially_mapped
+cymbalta,Cymbalta,60834,N06AX21,drug,mapped
+cytarabine,Cytarabine,,,drug,unmapped
+cytomel,Cytomel,,,drug,unmapped
+cytotec,Cytotec,5282381,A02BB01;G02AD06,drug,mapped
+d-glucose,D-Glucose,,,food,unmapped
+dabigatran,Dabigatran,216210,B01AE07,drug,mapped
+dabigatran etexilate,Dabigatran etexilate,135565674,B01AE07,drug,mapped
+dabrafenib,Dabrafenib,,,drug,unmapped
+daclatasvir,Daclatasvir,,,drug,unmapped
+dalbavancin,Dalbavancin,16134627,J01XA04,drug,mapped
+dalfampridine,Dalfampridine,,,drug,unmapped
+dalfopristin,Dalfopristin,,,drug,unmapped
+daliresp,Daliresp,449193,R03DX07;R03DX08;D05AX06,drug,mapped
+danazol,Danazol,28417,G03XA01,drug,mapped
+danicopan,Danicopan,,,drug,unmapped
+dantrium,Dantrium,6604100,M03GA01,drug,mapped
+dantrolene,Dantrolene,6914273,M03CA01,drug,mapped
+dantrolene sodium,Dantrolene Sodium,,,drug,unmapped
+danziten,Danziten,,,drug,unmapped
+dapagliflozin,Dapagliflozin,,,drug,unmapped
+dapagliflozin and metformin hydrochloride,dapagliflozin and metformin hydrochloride,9887712,A10BK01,drug,mapped
+daprodustat,Daprodustat,,,drug,unmapped
+dapsone,Dapsone,2955,J04BA02;D10AX05,drug,mapped
+daptomycin,Daptomycin,21585658,J01XX09,drug,mapped
+daptomycin in sodium chloride,Daptomycin In Sodium Chloride,,,drug,unmapped
+dapzura rt,Dapzura Rt,,,drug,unmapped
+daridorexant,Daridorexant,,,drug,unmapped
+darifenacin,Darifenacin,444030,G04BD10,drug,mapped
+darifenacin 7.5 mg,Darifenacin 7.5 Mg,,,drug,unmapped
+darolutamide,Darolutamide,67171867,L02BB06,drug,mapped
+darunavir,Darunavir,213039,J05AE10,drug,mapped
+dasabuvir,Dasabuvir,,,drug,unmapped
+dasatinib,Dasatinib,,,drug,unmapped
+daunorubicin,Daunorubicin,,,drug,unmapped
+davimet with iron,Davimet with Iron,23925,,drug,partially_mapped
+daybue,Daybue,,,drug,unmapped
+daypro,Daypro,4614,M01AE12,drug,mapped
+daytrana,Daytrana,,,drug,unmapped
+debrisoquine,Debrisoquine,,,drug,unmapped
+defactinib,Defactinib,25117126,,drug,partially_mapped
+deferasirox,Deferasirox,214348,V03AC03,drug,mapped
+deferasirox oral,Deferasirox Oral,,,drug,unmapped
+deferasirox oral granules,Deferasirox Oral Granules,,,drug,unmapped
+deferasorox,Deferasorox,,,drug,unmapped
+deflazacort,Deflazacort,189821,H02AB13,drug,mapped
+deflazacort oral suspension,Deflazacort Oral Suspension,,,ion,unmapped
+delavirdine,Delavirdine,,,drug,unmapped
+deltasone,Deltasone,5865,A07EA03;H02AB07,drug,mapped
+deluxe dental emergency kit,Deluxe Dental Emergency Kit,,,drug,unmapped
+demadex,Demadex,41781,C03CA04,drug,mapped
+demerol,DEMEROL,4058,N02AB02,drug,mapped
+depakote,Depakote,23663956,N03AG01,drug,mapped
+depo-estradiol,Depo-Estradiol,9403,,drug,partially_mapped
+depo-medrol,Depo-Medrol,5877,H02AB04,drug,mapped
+depo-provera,Depo-Provera,6279,G03DA02;G03AC06,drug,mapped
+depodur,Depodur,,,drug,unmapped
+dermatan sulfate,Dermatan Sulfate,,,drug,unmapped
+desflurane,Desflurane,,,drug,unmapped
+desipramine,Desipramine,,,drug,unmapped
+desipramine hydrochloride,Desipramine Hydrochloride,,,drug,unmapped
+desirudin,Desirudin,,,drug,unmapped
+desloratadine,Desloratadine,,,drug,unmapped
+desogestrel,Desogestrel,,,drug,unmapped
+desogestrel and ethinyl estradiol,Desogestrel and Ethinyl Estradiol,40973,G03AC09;G03AA07;G03CA01;L02AA03,drug,mapped
+desogestrel and ethinyl estradiol and ethinyl estradiol,Desogestrel And Ethinyl Estradiol And Ethinyl Estradiol,,,drug,unmapped
+desvenlafaxine,Desvenlafaxine,125017,N06AX23,drug,mapped
+desvenlafaxine succinate,Desvenlafaxine Succinate,6918664,,drug,partially_mapped
+detrol,Detrol,443878,G04BD07,drug,mapped
+detrol la,Detrol La,,,drug,unmapped
+deuruxolitinib,Deuruxolitinib,,,drug,unmapped
+deutetrabenazine,Deutetrabenazine,,,drug,unmapped
+deutivacaftor,Deutivacaftor,,,drug,unmapped
+dexamethasone,Dexamethasone,5743,S01BA01;H02AB02;R01AD03;A01AC02;S03BA01;D07AB19;D10AA03;C05AA09;S02BA06;S01CB01;D07XB05;L01AA01,drug,mapped
+dexamethasone intensol,Dexamethasone Intensol,,,drug,unmapped
+dexilant,Dexilant,9578005,A02BC06,drug,mapped
+dexlansoprazole,Dexlansoprazole,9578005,A02BC06,drug,mapped
+dexlido-m kit,Dexlido-M Kit,,,drug,unmapped
+dexmedetomidine,Dexmedetomidine,5311068,N05CM18,drug,mapped
+dexmedetomidine hcl,Dexmedetomidine Hcl,,,drug,unmapped
+dexmedetomidine hydrochloride,Dexmedetomidine Hydrochloride,,,drug,unmapped
+dexmedetomidine hydrochloride in 0.9% sodium chloride,DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE,,N05CM18,drug,partially_mapped
+dexmedetomidine hydrochloride in sodium chloride,Dexmedetomidine Hydrochloride In Sodium Chloride,,,drug,unmapped
+dexmethylphenidate,Dexmethylphenidate,,,drug,unmapped
+dexmethylphenidate hydrochloride,Dexmethylphenidate Hydrochloride,,,drug,unmapped
+dextran,Dextran,,B05AA02,drug,partially_mapped
+dextroamphetamine,Dextroamphetamine,5826,N06BA01;N06BA02,drug,mapped
+dextroamphetamine saccharate and amphetamine aspartate and dextroamphetamine sulfate and amphetamine sulfate,Dextroamphetamine Saccharate and Amphetamine Aspartate and Dextroamphetamine Sulfate and Amphetamine Sulfate,44148177,N06BA01;N06BA02,drug,mapped
+"dextroamphetamine saccharate, amphetamine aspartate monohydrate, dextroamphetamine sulfate and amphetamine sulfate","Dextroamphetamine Saccharate, Amphetamine Aspartate Monohydrate, Dextroamphetamine Sulfate And Amphetamine Sulfate",,,drug,unmapped
+"dextroamphetamine saccharate, amphetamine aspartate monohydrate, dextroamphetamine sulfate, amphetamine sulfate","Dextroamphetamine Saccharate, Amphetamine Aspartate Monohydrate, Dextroamphetamine Sulfate, Amphetamine Sulfate",,,drug,unmapped
+"dextroamphetamine saccharate, amphetamine aspartate monohydrate, dextroamphetamine sulfate, amphetamine sulfate extended-release","Dextroamphetamine Saccharate, Amphetamine Aspartate Monohydrate, Dextroamphetamine Sulfate, Amphetamine Sulfate Extended-Release",,,drug,unmapped
+"dextroamphetamine saccharate, amphetamine aspartate monohydrate, dextroamphetamine sulfate, and amphetamine sulfate","Dextroamphetamine Saccharate, Amphetamine Aspartate Monohydrate, Dextroamphetamine Sulfate, And Amphetamine Sulfate",,,drug,unmapped
+"dextroamphetamine saccharate, amphetamine aspartate monohydrate, dextroamphetamine sulfate, and amphetamine sulfate extended-release","Dextroamphetamine Saccharate, Amphetamine Aspartate Monohydrate, Dextroamphetamine Sulfate, And Amphetamine Sulfate Extended-Release",,,drug,unmapped
+"dextroamphetamine saccharate, amphetamine aspartate, dextroamphetamine sulfate and amphetamine sulfate","Dextroamphetamine Saccharate, Amphetamine Aspartate, Dextroamphetamine Sulfate And Amphetamine Sulfate",,,drug,unmapped
+"dextroamphetamine saccharate, amphetamine aspartate, dextroamphetamine sulfate, amphetamine sulfate","Dextroamphetamine Saccharate, Amphetamine Aspartate, Dextroamphetamine Sulfate, Amphetamine Sulfate",,,drug,unmapped
+"dextroamphetamine saccharate, amphetamine aspartate, dextroamphetamine sulfate, amphetamine sulfate tablets,cii","Dextroamphetamine Saccharate, Amphetamine Aspartate, Dextroamphetamine Sulfate, Amphetamine Sulfate Tablets,Cii",,,drug,unmapped
+"dextroamphetamine saccharate, amphetamine aspartate, dextroamphetamine sulfate, and amphetamine sulfate","Dextroamphetamine Saccharate, Amphetamine Aspartate, Dextroamphetamine Sulfate, And Amphetamine Sulfate",,,drug,unmapped
+dextroamphetamine sulfate,Dextroamphetamine Sulfate,5825,N06BA01,drug,mapped
+dextromethorphan,Dextromethorphan,5360696,R05DA09,drug,mapped
+dextromethorphan hydrobromide and promethazine hydrochloride,Dextromethorphan Hydrobromide And Promethazine Hydrochloride,,,drug,unmapped
+dextromethorphan hydrobromide and quinidine sulfate,Dextromethorphan hydrobromide and quinidine sulfate,5464025,,drug,partially_mapped
+dextropropoxyphene,Dextropropoxyphene,10100,N02AC04,drug,mapped
+dextrorphan,Dextrorphan,,,drug,unmapped
+dextrose and electrolyte no. 48,Dextrose And Electrolyte No. 48,,,drug,unmapped
+dextrose and sodium chloride,Dextrose and Sodium Chloride,5793,V06DC01;B05CX01;V04CA02;S01XA03;A12CA01;B05CB01;B05XA03,drug,mapped
+"dextrose, unspecified form","Dextrose, Unspecified Form",,,drug,unmapped
+dextrothyroxine,Dextrothyroxine,,,drug,unmapped
+diacomit,Diacomit,,,drug,unmapped
+dianeal pd-2 with dextrose,Dianeal Pd-2 With Dextrose,,,drug,unmapped
+diatrizoate,Diatrizoate,2140,V08AA01,drug,mapped
+diazepam,Diazepam,3016,N05BA01,drug,mapped
+diazepam intensol,Diazepam Intensol,,,drug,unmapped
+diazoxide,Diazoxide,3019,V03AH01;C02DA01,drug,mapped
+"dibasic sodium phosphate, monobasic potassium phosphate and monobasic sodium phosphate","Dibasic Sodium Phosphate, Monobasic Potassium Phosphate And Monobasic Sodium Phosphate",,,drug,unmapped
+dicloenac sodium and misoprostol,DICLOENAC SODIUM and MISOPROSTOL,5282381,A02BB01;G02AD06,drug,mapped
+diclofenac,Diclofenac,3033,M01AB05;D11AX18;M02AA15;S01BC03,drug,mapped
+diclofenac epolamine,Diclofenac Epolamine,114753,M01AB05,drug,mapped
+diclofenac potassium,Diclofenac Potassium,23667642,M01AB05,drug,mapped
+diclofenac sodium,Diclofenac Sodium,5018304,M01AB05,drug,mapped
+diclofenac sodium and misoprostol,Diclofenac sodium and Misoprostol,5018304,A02BB01;G02AD06,drug,mapped
+diclofenac sodium delayed release,Diclofenac Sodium Delayed Release,5018304,M01AB05,drug,mapped
+diclofenac sodium extended-release,Diclofenac Sodium Extended-Release,,,drug,unmapped
+diclofenac sodium misoprostol,Diclofenac Sodium Misoprostol,23690066,A02BB01;G02AD06,drug,mapped
+diclofenac sodium topical solution,Diclofenac Sodium Topical Solution,,,ion,unmapped
+diclofenac sodium/misoprostol,Diclofenac Sodium/Misoprostol,23690066,A02BB01;G02AD06,drug,mapped
+diclofenamide,Diclofenamide,,,drug,unmapped
+diclogen,Diclogen,5018304,M01AB05,drug,mapped
+diclosaicin,Diclosaicin,,,drug,unmapped
+diclostream,Diclostream,,,drug,unmapped
+diclotral pak,Diclotral Pak,,,drug,unmapped
+diclovix m,Diclovix M,,,drug,unmapped
+dicloxacillin,Dicloxacillin,,,drug,unmapped
+diclozor,Diclozor,,,drug,unmapped
+dicoumarol,Dicoumarol,54676038,B01AA01,drug,mapped
+didanosine,Didanosine,135398739,J05AF02,drug,mapped
+dideoxyadenosine,Dideoxyadenosine,,,drug,unmapped
+dienogest,Dienogest,,,drug,unmapped
+diethanolamine,Diethanolamine,,,drug,unmapped
+diethylpropion,Diethylpropion,,,ion,unmapped
+diethylpropion hydrochloride,Diethylpropion Hydrochloride,,,ion,unmapped
+diethylpropion hydrochlorideer,Diethylpropion Hydrochlorideer,,,ion,unmapped
+diethylstilbestrol,Diethylstilbestrol,,,drug,unmapped
+diflunisal,Diflunisal,3059,N02BA11,drug,mapped
+digitoxin,Digitoxin,,,drug,unmapped
+digox,Digox,2724385,C01AA05,drug,mapped
+digoxin,Digoxin,,,drug,unmapped
+dihydrocodeine,Dihydrocodeine,,,drug,unmapped
+dihydroergotamine,Dihydroergotamine,,,drug,unmapped
+dihydromorphine,Dihydromorphine,,,drug,unmapped
+dilantin,Dilantin,1775,N03AB02,drug,mapped
+dilantin infatabs,Dilantin Infatabs,,,drug,unmapped
+dilantin-125,Dilantin-125,,,drug,unmapped
+dilaudid,Dilaudid,5284570,N02AA03,drug,mapped
+diltiazem,Diltiazem,39186,C05AE03;C08DB01,drug,mapped
+diltiazem hydrochloride,Diltiazem Hydrochloride,62920,C08DB01,drug,mapped
+diltiazem hydrochloride extended release,Diltiazem Hydrochloride Extended Release,,,drug,unmapped
+diltiazem hydrochloride extended-release,Diltiazem Hydrochloride Extended-Release,,,drug,unmapped
+diltiazem hydrochloride in sodium chloride,Diltiazem Hydrochloride In Sodium Chloride,,,drug,unmapped
+dimentho,DiMentho,5018304,,drug,partially_mapped
+dimercaprol,Dimercaprol,,,drug,unmapped
+diovan,Diovan,,,drug,unmapped
+dipentum,Dipentum,135413505,A07EC03,drug,mapped
+diphenoxylate,Diphenoxylate,,,drug,unmapped
+diphenoxylate hydrochloride and atropine sulfate,Diphenoxylate Hydrochloride And Atropine Sulfate,,,drug,unmapped
+diprivan,Diprivan,4943,N01AX10,drug,mapped
+dipyridamole,Dipyridamole,3108,B01AC07,drug,mapped
+dirithromycin,Dirithromycin,,,drug,unmapped
+diskets,DISKETS,14184,,drug,partially_mapped
+disopyramide,Disopyramide,3114,C01BA03,drug,mapped
+disulfiram,Disulfiram,3117,N07BB01;P03AA04,drug,mapped
+ditropan,Ditropan,,,drug,unmapped
+divalproex sodium,Divalproex Sodium,23663956,N03AG01,drug,mapped
+divalproex sodium delayed-release,Divalproex Sodium Delayed-Release,,,drug,unmapped
+divalproex sodium extended-release,Divalproex Sodium Extended-Release,,,drug,unmapped
+divalproex sodiumdelayed-release,Divalproex Sodiumdelayed-Release,,,drug,unmapped
+divigel,Divigel,5757,G03CA03,drug,mapped
+dobutamine,Dobutamine,,,drug,unmapped
+docetaxel,Docetaxel,148124,L01CD02,drug,mapped
+docivyx,Docivyx,,,drug,unmapped
+doconexent,Doconexent,,,drug,unmapped
+dofetilide,Dofetilide,71329,C01BD04,drug,mapped
+dojolvi,DOJOLVI,69286,A16AX17,drug,mapped
+dolasetron,Dolasetron,,,drug,unmapped
+dolobid,Dolobid,3059,N02BA11,drug,mapped
+dolutegravir,Dolutegravir,54726191,J05AX12;J05AJ03,drug,mapped
+donepezil,Donepezil,,,drug,unmapped
+donepezil hydrochloride,Donepezil Hydrochloride,,,drug,unmapped
+dopamine,Dopamine,,,drug,unmapped
+dopamine hydrochloride,Dopamine Hydrochloride,,,drug,unmapped
+dopamine hydrochloride and dextrose,Dopamine Hydrochloride And Dextrose,,,drug,unmapped
+dopamine hydrochloride in dextrose,Dopamine Hydrochloride In Dextrose,,,drug,unmapped
+dopram,Dopram,,,drug,unmapped
+doravirine,Doravirine,,,drug,unmapped
+dordaviprone,Dordaviprone,,,drug,unmapped
+doryx,Doryx,,,drug,unmapped
+doryx mpc,DORYX MPC,54686183,J01AA02,drug,mapped
+dorzolamide,Dorzolamide,5284549,S01EC03,drug,mapped
+dorzolamide and timolol,Dorzolamide and Timolol,5284549,S01EC03;S01ED01;C07AA06,drug,mapped
+dorzolamide hydrochloride and timolol maleate,Dorzolamide Hydrochloride and Timolol Maleate,6918132,S01ED51,drug,mapped
+dorzolamide hydrochloride and timolol maleate ophthalmic solution,Dorzolamide Hydrochloride And Timolol Maleate Ophthalmic Solution,,,ion,unmapped
+dorzolamide hydrochloride and timolol maleate preservative free,Dorzolamide Hydrochloride And Timolol Maleate Preservative Free,,,drug,unmapped
+dotatate,Dotatate,,,drug,unmapped
+dotti,DOTTI,5757,G03CA03,drug,mapped
+doxapram,Doxapram,,,drug,unmapped
+doxazosin,Doxazosin,3157,C02CA04,drug,mapped
+doxazosin mesylate,Doxazosin Mesylate,62978,C02CA04;G04CA55,drug,mapped
+doxepin,Doxepin,3158,N06AA12;D04AX01,drug,mapped
+doxepin hydrochloride,Doxepin Hydrochloride,6419921,N06AA12,drug,mapped
+doxorubicin,Doxorubicin,,,drug,unmapped
+doxorubicin hydrochloride,Doxorubicin Hydrochloride,,,drug,unmapped
+doxy 100,Doxy 100,,,drug,unmapped
+doxycyclate hyclate,Doxycyclate Hyclate,,J01AA02,drug,partially_mapped
+doxycycline,Doxycycline,54671203,J01AA02,drug,mapped
+doxycycline hyclate,Doxycycline Hyclate,54686183,J01AA02,drug,mapped
+doxycycline monohydrate,Doxycycline Monohydrate,,,drug,unmapped
+drizalma sprinkle,DRIZALMA SPRINKLE,60834,N06AX21,drug,mapped
+dronabinol,Dronabinol,,,drug,unmapped
+dronedarone,Dronedarone,,,drug,unmapped
+droperidol,Droperidol,3168,N05AD08,drug,mapped
+drospirenone,Drospirenone,68873,G03FA17;G03AC10;G03AA07;G03CA01;L02AA03,drug,mapped
+drospirenone and ethinyl estradiol,Drospirenone And Ethinyl Estradiol,,,drug,unmapped
+"drospirenone, ethinyl estradiol and levomefolate calcium and levomefolate calcium","Drospirenone, Ethinyl Estradiol And Levomefolate Calcium And Levomefolate Calcium",,,drug,unmapped
+drospirenone/ethinyl estradiol/levomefolate calcium and levomefolate calcium,Drospirenone/Ethinyl Estradiol/Levomefolate Calcium And Levomefolate Calcium,,,drug,unmapped
+drostanolone propionate,Drostanolone propionate,224004,,ion,partially_mapped
+drotrecogin alfa,Drotrecogin alfa,,B01AX06,drug,partially_mapped
+droxia,Droxia,,,drug,unmapped
+droxidopa,Droxidopa,92974,C01CA27,drug,mapped
+dsuvia,Dsuvia,65494,,drug,partially_mapped
+duavee,Duavee,85364158,G03XC03,drug,mapped
+duetact,Duetact,11787804,,drug,partially_mapped
+dulera,Dulera,118987285,,drug,partially_mapped
+duloxetine,Duloxetine,60835,N06AX21,drug,mapped
+duloxetine delayed-release,Duloxetine Delayed-Release,,,drug,unmapped
+duloxetine hcl,Duloxetine Hcl,,,drug,unmapped
+duloxetine hydrochloride,Duloxetine Hydrochloride,,,drug,unmapped
+duloxicaine,Duloxicaine,60834,N06AX21,drug,mapped
+duramorph,Duramorph,6321225,N02AA01,drug,mapped
+durlaza,DURLAZA,2244,N02BA01;A01AD05;B01AC06,drug,mapped
+dutasteride,Dutasteride,6918296,G04CB02,drug,mapped
+dutasteride and tamsulosin hydrochloride,Dutasteride And Tamsulosin Hydrochloride,,,drug,unmapped
+duvelisib,Duvelisib,,,drug,unmapped
+duvyzat,DUVYZAT,9804992,M09AX14,drug,mapped
+dyanavel xr,Dyanavel XR,3007,N06BA01,drug,mapped
+dymista,DYMISTA,9897697,R01AD63,drug,mapped
+dyural,Dyural,3776,D08AX05,drug,mapped
+dyural 40 kit,Dyural 40 Kit,,,drug,unmapped
+dyural 80 kit,Dyural 80 Kit,,,drug,unmapped
+dyural 80-lm,Dyural 80-Lm,,,drug,unmapped
+dyural l kit,Dyural L Kit,,,drug,unmapped
+dyural lm kit,Dyural Lm Kit,,,drug,unmapped
+e.e.s,E.E.S,443953,J01FA01,drug,mapped
+ec-naproxen,EC-NAPROXEN,156391,M01AE02;G02CC02;M02AA12,drug,mapped
+econazole,Econazole,,,drug,unmapped
+econazole nitrate,Econazole Nitrate,68589,,drug,partially_mapped
+ecoza,Ecoza,,,drug,unmapped
+edarbi,Edarbi,,,drug,unmapped
+edarbyclor,Edarbyclor,25210270,,drug,partially_mapped
+edecrin,Edecrin,,,drug,unmapped
+edluar,Edluar,441338,N05CF02,drug,mapped
+edoxaban,Edoxaban,10280735,B01AF03,drug,mapped
+edrophonium,Edrophonium,,,drug,unmapped
+edurant,Edurant,,,drug,unmapped
+efavirenz,Efavirenz,64139,J05AG03,drug,mapped
+"efavirenz, emtricitabine and tenofovir disoproxil fumarate","Efavirenz, Emtricitabine And Tenofovir Disoproxil Fumarate",,,drug,unmapped
+"efavirenz, lamivudine and tenofovir disoproxil fumarate","Efavirenz, Lamivudine And Tenofovir Disoproxil Fumarate",,,drug,unmapped
+effer-k,Effer-K,,,drug,unmapped
+effexor,Effexor,62923,N06AX16,drug,mapped
+effient,Effient,,,drug,unmapped
+eflornithine,Eflornithine,,,drug,unmapped
+ekterly,Ekterly,,,drug,unmapped
+elacestrant,Elacestrant,,,drug,unmapped
+elafibranor,Elafibranor,,,drug,unmapped
+elbasvir,Elbasvir,,,drug,unmapped
+elestrin,ELESTRIN,5757,G03CA03,drug,mapped
+eletriptan,Eletriptan,,,drug,unmapped
+eletriptan hydrobromide,Eletriptan Hydrobromide,,,drug,unmapped
+elexacaftor,Elexacaftor,,,drug,unmapped
+elidel,ELIDEL,6509979,D11AH02,drug,mapped
+elinest,Elinest,24706,G03AA07,drug,mapped
+eliphos,Eliphos,6116,V03AE07,drug,mapped
+eliquis,ELIQUIS,10182969,B01AF02,drug,mapped
+elixophyllin,ELIXOPHYLLIN,2153,R03DA04,drug,mapped
+ellence,Ellence,,,drug,unmapped
+elmiron,Elmiron,92043424,M04AX01,drug,mapped
+eltrombopag,Eltrombopag,,,drug,unmapped
+elvitegravir,Elvitegravir,5277135,J05AX11;J05AJ02,drug,mapped
+elyxyb,ELYXYB,2662,L01XX33;M01AH01,drug,mapped
+elyxyb - celecoxib,ELYXYB - celecoxib,,M01AH01,drug,partially_mapped
+emend,EMEND,135413536,A04AD12,drug,mapped
+emerphed,Emerphed,,,drug,unmapped
+emflaza,Emflaza,,,drug,unmapped
+emicizumab,Emicizumab,,B02BD07,drug,partially_mapped
+empagliflozin,Empagliflozin,,,drug,unmapped
+emsam,Emsam,,,drug,unmapped
+emtricitabine,Emtricitabine,,,drug,unmapped
+"emtricitabine, rilpivirine, tenofovir disoproxil fumarate","Emtricitabine, Rilpivirine, Tenofovir Disoproxil Fumarate",,,drug,unmapped
+emzahh,Emzahh,6230,G03FA01;G03DC02;G03AC01,drug,mapped
+enalapril,Enalapril,5388962,C09AA02,drug,mapped
+enalapril maleate,Enalapril Maleate,5388961,C09AA02,drug,mapped
+enalapril maleate and hydrochlorothiazide,Enalapril Maleate and Hydrochlorothiazide,5388961,C09AA02;C03AA03;C09DX03,drug,mapped
+enalapril maleate oral solution,Enalapril Maleate Oral Solution,,,ion,unmapped
+enalaprilat,Enalaprilat,5462501,C09BA02;C09BB06;C09BB02;C09AA02,drug,mapped
+enasidenib,Enasidenib,89683805,L01XM01,drug,mapped
+enbrel,ENBREL,,L04AB01,drug,partially_mapped
+encorafenib,Encorafenib,,,drug,unmapped
+endometrin,Endometrin,,,drug,unmapped
+enflurane,Enflurane,,,drug,unmapped
+enlon-plus,Enlon-Plus,,,drug,unmapped
+enoxacin,Enoxacin,,,drug,unmapped
+enoxaparin,Enoxaparin,,B01AB05,drug,partially_mapped
+enoxaparin sodium,Enoxaparin Sodium,,B01AB05,drug,partially_mapped
+enoxiluv kit,Enoxiluv Kit,3776,D08AX05,drug,mapped
+ensartinib,Ensartinib,56960363,,drug,partially_mapped
+entacapone,Entacapone,,,drug,unmapped
+entocort,ENTOCORT,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,drug,mapped
+envarsus,Envarsus,445643,L04AD02;D11AH01;D11AX14,drug,mapped
+enzalutamide,Enzalutamide,,,drug,unmapped
+epaned,Epaned,,,drug,unmapped
+epclusa,Epclusa,91885554,J05AP55,drug,mapped
+epclusa access,Epclusa Access,91885554,J05AP55,drug,mapped
+ephedrine,Ephedrine,9294,C01CA26;R01AA03;R03CA02;R01AB05;S01FB02,drug,mapped
+ephedrine sulfate,Ephedrine Sulfate,,,drug,unmapped
+epidiolex,Epidiolex,,,drug,unmapped
+epinephrine,Epinephrine,5816,C01CA24;A01AD01;B02BC09;S01EA01;R03AA01;R01AA14,drug,mapped
+epinephrine 0.15 pediatrics,Epinephrine 0.15 Pediatrics,5816,,drug,partially_mapped
+epinephrine 0.3 adults,Epinephrine 0.3 Adults,5816,C01CA24,drug,mapped
+epinephrine pediatrics,Epinephrine Pediatrics,5816,C01CA24,drug,mapped
+epinephrinesnap-ems,EpinephrineSnap-EMS,5816,,drug,partially_mapped
+epipen,Epipen,,,drug,unmapped
+epirubicin,Epirubicin,,,drug,unmapped
+epirubicin hydrochloride,Epirubicin Hydrochloride,,,drug,unmapped
+epivir,Epivir,,,drug,unmapped
+eplerenone,Eplerenone,443872,C03DA04,drug,mapped
+epolamine,Epolamine,,,drug,unmapped
+epoprostenol,Epoprostenol,5282411,B01AC09,drug,mapped
+eprontia,Eprontia,,,drug,unmapped
+eprosartan,Eprosartan,,,drug,unmapped
+eptifibatide,Eptifibatide,448812,B01AC16,drug,mapped
+epzicom,EPZICOM,469584,J05AR02,drug,mapped
+equilin,Equilin,,,drug,unmapped
+eravacycline,Eravacycline,,,drug,unmapped
+erbumine,Erbumine,,,drug,unmapped
+ergomar,Ergomar,8223,N02CA02,drug,mapped
+ergometrine,Ergometrine,,,drug,unmapped
+ergotamine,Ergotamine,,,drug,unmapped
+ergotamine tartrate and caffeine,ergotamine tartrate and caffeine,9787,N06BC01;D11AX26,drug,mapped
+eribulin,Eribulin,,,drug,unmapped
+eribulin mesylate,Eribulin Mesylate,,,drug,unmapped
+erleada,Erleada,,,drug,unmapped
+erlotinib,Erlotinib,176870,L01EB02;L01XE03,drug,mapped
+erlotinib hydrochloride,Erlotinib Hydrochloride,176871,L01EB02,drug,mapped
+ermeza,Ermeza,,,drug,unmapped
+errin,ERRIN,6230,G03FA01;G03DC02;G03AC01,drug,mapped
+ertapenem,Ertapenem,,,drug,unmapped
+ertugliflozin,Ertugliflozin,44814423,A10BK04,drug,mapped
+ery-ped,Ery-Ped,443953,,drug,partially_mapped
+ery-tab,ERY-TAB,12560,D10AF02;J01FA01;S01AA17;J01FA09,drug,mapped
+erythrocin stearate,Erythrocin Stearate,12559,J01FA01,drug,mapped
+erythromycin,Erythromycin,12560,D10AF02;J01FA01;S01AA17;J01FA09,drug,mapped
+erythromycin base filmtab,Erythromycin Base Filmtab,,,drug,unmapped
+erythromycin ethylsuccinate,ERYTHROMYCIN ETHYLSUCCINATE,443953,J01FA01;D10AF02;S01AA17,drug,mapped
+erythromycin ethylsuccinate and sulfisoxazole acetyl,Erythromycin Ethylsuccinate And Sulfisoxazole Acetyl,,,drug,unmapped
+erythromycin lactobionate,Erythromycin Lactobionate,71469,J01FA01,ion,mapped
+erzofri extended-release,Erzofri Extended-Release,,,drug,unmapped
+esbriet,Esbriet,,,drug,unmapped
+escitalopram,Escitalopram,146570,N06AB10,drug,mapped
+escitalopram oral solution,Escitalopram Oral Solution,146570,N06AB10,ion,mapped
+escitalopram oxalate,Escitalopram Oxalate,146571,N06AB10,drug,mapped
+esmolol,Esmolol,,,drug,unmapped
+esmolol hydrochloride,Esmolol Hydrochloride,104769,,drug,partially_mapped
+esmolol hydrochloride in sodium chloride,esmolol hydrochloride in sodium chloride,104769,,drug,partially_mapped
+esmolol hydrochloride in water,Esmolol Hydrochloride in Water,104769,,drug,partially_mapped
+esomeprazole,Esomeprazole,9568614,A02BC05,drug,mapped
+esomeprazole magnesium,Esomeprazole Magnesium,9568613,A02BC05,drug,mapped
+esomeprazole sodium,Esomeprazole sodium,23674541,A02BC05,drug,mapped
+esomeprazole strontium,ESOMEPRAZOLE STRONTIUM,16048656,,drug,partially_mapped
+estarylla,Estarylla,9571023,,drug,partially_mapped
+estazolam,Estazolam,3261,N05CD04,drug,mapped
+esterified estrogens and methyltestosterone,Esterified Estrogens and Methyltestosterone,6010,G03EK01;G03BA02,drug,mapped
+estradiol,Estradiol,5757,G03CA03,drug,mapped
+estradiol / norethindrone acetate,Estradiol / Norethindrone Acetate,5757,G03CA03,drug,mapped
+estradiol and norethindrone acetate,ESTRADIOL AND NORETHINDRONE ACETATE,5757,G03CA03,drug,mapped
+estradiol and progesterone,Estradiol and Progesterone,5757,G03CA03;G03DA04,drug,mapped
+estradiol gel,Estradiol Gel,5757,G03CA03,drug,mapped
+estradiol transdermal system,Estradiol Transdermal System,5757,G03CA03,drug,mapped
+estradiol vaginal,Estradiol Vaginal,5757,G03CA03,drug,mapped
+estradiol vaginal inserts,ESTRADIOL VAGINAL INSERTS,5757,G03CA03,drug,mapped
+estradiol valerate,Estradiol valerate,13791,G03CA03,drug,mapped
+estradiol valerate and estradiol valerate/dienogest,Estradiol Valerate and Estradiol Valerate/Dienogest,13791,G03DB08,drug,mapped
+estring,Estring,5757,G03CA03,drug,mapped
+estriol,Estriol,5756,G03CA04;G03CC06,drug,mapped
+estrogel,EstroGel,5757,G03CA03,drug,mapped
+"estrogens, conjugated","estrogens, conjugated",23676225,,drug,partially_mapped
+estrone,Estrone,5870,G03CA07;G03CC04,drug,mapped
+estropipate,Estropipate,5284555,,drug,partially_mapped
+eszopiclone,Eszopiclone,,,drug,unmapped
+etacrynic acid,Etacrynic Acid,,,drug,unmapped
+ethacrynate sodium,Ethacrynate Sodium,,,drug,unmapped
+ethambutol,Ethambutol,,,drug,unmapped
+ethanol,Ethanol,702,D08AX08;V03AB16;V03AZ01,food,mapped
+ethchlorvynol,Ethchlorvynol,,,drug,unmapped
+ethinylestradiol,Ethinylestradiol,5991,G03AA07;G03CA01;L02AA03,drug,mapped
+ethosuximide,Ethosuximide,,,drug,unmapped
+etodolac,Etodolac,3308,M01AB08,drug,mapped
+etonogestrel,Etonogestrel,,,drug,unmapped
+etonogestrel and ethinyl estradiol,Etonogestrel and Ethinyl Estradiol,6917715,G03AC08;G03AA07;G03CA01;L02AA03,drug,mapped
+etonogestrel/ethinyl estradiol,Etonogestrel/Ethinyl Estradiol,6917715,G03AC08;G03AA07;G03CA01;L02AA03,drug,mapped
+etopophos,Etopophos,,,drug,unmapped
+etoposide,Etoposide,36462,L01CB01,drug,mapped
+etrasimod,Etrasimod,,,drug,unmapped
+etravirine,Etravirine,193962,J05AG04,drug,mapped
+etretinate,Etretinate,,,drug,unmapped
+etyqa,Etyqa,3045253,,drug,partially_mapped
+eulexin,Eulexin,3397,L02BB01,drug,mapped
+euthyrox,Euthyrox,,,drug,unmapped
+evamist,Evamist,5757,G03CA03,drug,mapped
+evekeo,Evekeo,6055,N06BA01,drug,mapped
+everolimus,Everolimus,6442177,L01XE10;L01EG02;L04AH02,drug,mapped
+evista,Evista,54900,G03XC01,drug,mapped
+evotaz,EVOTAZ,86583336,J05AR15,drug,mapped
+exalgo,Exalgo,,,drug,unmapped
+exelon,Exelon,77991,N06DA03,drug,mapped
+exemestane,Exemestane,60198,L02BG06,drug,mapped
+exenatide,Exenatide,45588096,A10BJ01,drug,mapped
+extended phenytoin sodium,Extended Phenytoin Sodium,657302,N03AB02,drug,mapped
+exubera,Exubera,118984375,A10AB01;A10AC01;A10AD01;A10AF01;A10AE01,drug,mapped
+ezallor sprinkle,Ezallor Sprinkle,,,drug,unmapped
+ezetimibe,Ezetimibe,150311,C10AX09,drug,mapped
+ezetimibe and simvastatin,Ezetimibe and Simvastatin,150311,C10AX09;C10AA01,drug,mapped
+fabhalta,Fabhalta,,,drug,unmapped
+factive,Factive,,,drug,unmapped
+falessa,Falessa,135398658,B03BB01;V04CX02,drug,mapped
+famotidine,Famotidine,5702160,A02BA03,drug,mapped
+fanapt,Fanapt,71360,N05AX14,drug,mapped
+fareston,Fareston,3005572,L02BA02,drug,mapped
+farxiga,Farxiga,,,drug,unmapped
+farydak,Farydak,,,drug,unmapped
+febuxostat,Febuxostat,134018,M04AA03,drug,mapped
+fedratinib,Fedratinib,,,drug,unmapped
+felbamate,Felbamate,3331,N03AX10,drug,mapped
+felbatol,Felbatol,,,drug,unmapped
+feldene,Feldene,,,drug,unmapped
+felodipine,Felodipine,3333,C08CA02,drug,mapped
+felodipineextended-release tablets,FELODIPINEEXTENDED-RELEASE TABLETS,3333,C08CA02,drug,mapped
+felopdipine,Felopdipine,3333,C08CA02,drug,mapped
+femcon fe,FEMCON Fe,62925,G03AA05,drug,mapped
+femhrt,femhrt,,G03FA01,drug,partially_mapped
+femring,Femring,9818306,G03CA03,drug,mapped
+fenfluramine,Fenfluramine,,,drug,unmapped
+fenofibrate,Fenofibrate,3339,C10AB05,drug,mapped
+fenofibric acid,Fenofibric acid,64929,C10AB05,drug,mapped
+fenofibric acid delayed-release,FENOFIBRIC ACID DELAYED-RELEASE,64929,C10AB05,drug,mapped
+fenoglide,Fenoglide,3339,C10AB05,drug,mapped
+fenoprofen,Fenoprofen,,,drug,unmapped
+fenoprofen calcium,Fenoprofen Calcium,64747,,drug,partially_mapped
+fenopron,FENOPRON,64747,,drug,partially_mapped
+fentanyl,Fentanyl,3345,N02AB03;N01AH01,drug,mapped
+fentanyl buccal,Fentanyl Buccal,13810,N02AB03,drug,mapped
+fentanyl citrate,FENTANYL CITRATE,13810,N02AB03,drug,mapped
+fentanyl system,Fentanyl System,,,drug,unmapped
+fentanyl transdermal,FENTANYL TRANSDERMAL,,N02AB03,drug,partially_mapped
+fentanyl transdermal system,FENTANYL TRANSDERMAL SYSTEM,3345,N02AB03;N01AH01,drug,mapped
+fenyramidol,Fenyramidol,,,drug,unmapped
+feridex,Feridex,6432052,,drug,partially_mapped
+fesoterodine,Fesoterodine,,,drug,unmapped
+fesoterodine fumarate,Fesoterodine Fumarate,9849808,G04BD11,drug,mapped
+fexinidazole,Fexinidazole,68792,P01CA03,drug,mapped
+fexmid,Fexmid,,,drug,unmapped
+fexofenadine,Fexofenadine,,,drug,unmapped
+fexofenadine hydrochloride,Fexofenadine Hydrochloride,63002,R06AX26,drug,mapped
+fexofenadine hydrochloride and pseudoephedrine hydrochloride,FEXOFENADINE HYDROCHLORIDE and PSEUDOEPHEDRINE HYDROCHLORIDE,63002,,drug,partially_mapped
+fiasp,Fiasp,16132418,A10AB05;A10AD05,drug,mapped
+fibricor,FIBRICOR,64929,C10AB05,drug,mapped
+fibrin,Fibrin,,,drug,unmapped
+filgrastim,Filgrastim,,L03AA02,drug,partially_mapped
+filspari,FILSPARI,10257882,C09XX01,drug,mapped
+fimaporfin,Fimaporfin,135565128,,drug,partially_mapped
+finasteride,Finasteride,,,drug,unmapped
+finerenone,Finerenone,,,drug,unmapped
+fingolimod,Fingolimod,107970,L04AA27;L04AE01,drug,mapped
+fingolimod hydrochloride,FINGOLIMOD HYDROCHLORIDE,107969,L04AA27,drug,mapped
+fintepla,Fintepla,3337,N03AX26;A08AA02,drug,mapped
+fioricet,Fioricet,,,drug,unmapped
+fioricet with codeine,Fioricet with Codeine,3081207,R05DA04,drug,mapped
+flagyl,Flagyl,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+flecainide,Flecainide,,,drug,unmapped
+flecainide acetate,Flecainide Acetate,,,drug,unmapped
+flector,Flector,114753,M01AB05,drug,mapped
+fleqsuvy,Fleqsuvy,,,drug,unmapped
+flibanserin,Flibanserin,,,drug,unmapped
+flolipid,FloLipid,54454,C10AA01,drug,mapped
+flomax,Flomax,,,drug,unmapped
+flovent,FLOVENT,444036,R03AK06,drug,mapped
+fluconazole,Fluconazole,3365,J02AC01;D01AC15,drug,mapped
+fluconazole in sodium chloride,Fluconazole in Sodium Chloride,3365,J02AC01,drug,mapped
+flucytosine,Flucytosine,,,drug,unmapped
+fludarabine,Fludarabine,657237,L01BB05,drug,mapped
+fludrocortisone,Fludrocortisone,,,drug,unmapped
+fludrocortisone acetate,Fludrocortisone Acetate,225609,H02AA02,drug,mapped
+flumazenil,Flumazenil,,,drug,unmapped
+fluorouracil,Fluorouracil,,,drug,unmapped
+fluoxetine,Fluoxetine,3386,N06AB03,drug,mapped
+fluoxetine hcl,Fluoxetine HCl,62857,N06AB03,drug,mapped
+fluoxetine hydrochloride,Fluoxetine Hydrochloride,62857,N06AB03,drug,mapped
+flurazepam,Flurazepam,,,drug,unmapped
+flurbiprofen,Flurbiprofen,3394,R02AX01;S01BC04;M01AE09;M02AA19,drug,mapped
+flutamide,Flutamide,,,drug,unmapped
+fluticasone,Fluticasone,5311101,D07AC17;R01AD08;R03BA05,drug,mapped
+fluticasone furoate,Fluticasone furoate,9854489,R03AK10;R01AD12;R03BA09,drug,mapped
+fluticasone furoate and vilanterol,Fluticasone Furoate And Vilanterol,,,drug,unmapped
+fluticasone propionate,Fluticasone propionate,444036,R03AK06,ion,mapped
+fluticasone propionate and salmeterol,Fluticasone Propionate and Salmeterol,444036,R03AK06;R03AC12,ion,mapped
+fluticasone propionate and salmeterol hfa,Fluticasone Propionate and Salmeterol HFA,444036,R03AK06,ion,mapped
+"fluticasone propionate spray, metered","Fluticasone Propionate spray, metered",444036,R01AD08,ion,mapped
+fluvastatin,Fluvastatin,1548972,C10AA04,drug,mapped
+fluvastatin sodium,Fluvastatin Sodium,23679527,C10AA04,drug,mapped
+fluvoxamine,Fluvoxamine,,,drug,unmapped
+fluvoxamine maleate,Fluvoxamine maleate,9560989,N06AB08,drug,mapped
+focinvez,FOCINVEZ,135564864,A04AD12,drug,mapped
+folic acid,Folic acid,135398658,B03BB01;V04CX02,drug,mapped
+follitropin,Follitropin,,G03GA08,drug,partially_mapped
+fondaparinux,Fondaparinux,,,drug,unmapped
+fondaparinux sodium,Fondaparinux Sodium,,,drug,unmapped
+forane,Forane,,,drug,unmapped
+forfivo,Forfivo,,,drug,unmapped
+formoterol,Formoterol,,,drug,unmapped
+formoterol fumarate,Formoterol fumarate,53477580,,drug,partially_mapped
+formoterol fumarate inhalation solution,Formoterol Fumarate Inhalation Solution,,R03AC13,ion,partially_mapped
+formoterol fumarate inhalation solution and pari lc plus nebulizer,Formoterol Fumarate Inhalation Solution and PARI LC PLUS Nebulizer,53477580,R03AC13,ion,mapped
+fortamet,Fortamet,14219,A10BA02,drug,mapped
+fortaz,Fortaz,,,drug,unmapped
+fortical,Fortical,,,drug,unmapped
+fosamprenavir,Fosamprenavir,,,drug,unmapped
+fosamprenavir calcium,Fosamprenavir Calcium,,,drug,unmapped
+fosaprepitant,Fosaprepitant,135413538,A04AD12,drug,mapped
+fosaprepitant dimeglumine,FOSAPREPITANT DIMEGLUMINE,135564864,A04AD12,drug,mapped
+foscarnet,Foscarnet,,,drug,unmapped
+foscarnet sodium,Foscarnet Sodium,,,drug,unmapped
+foscavir,Foscavir,,,drug,unmapped
+fosfomycin,Fosfomycin,,,drug,unmapped
+fosfomycin tromethamine,FOSFOMYCIN TROMETHAMINE,10199068,J01XX01,drug,mapped
+fosinopril,Fosinopril,,,drug,unmapped
+fosinopril sodium,Fosinopril Sodium,23681451,C09AA09,drug,mapped
+fosinopril sodium and hydrochlorothiazide,FOSINOPRIL SODIUM AND HYDROCHLOROTHIAZIDE,23681451,C03AA03;C09DX03,drug,mapped
+fosnetupitant,Fosnetupitant,,,drug,unmapped
+fosphenytoin,Fosphenytoin,,,drug,unmapped
+fosphenytoin sodium,Fosphenytoin Sodium,56338,,drug,partially_mapped
+fosrenol,Fosrenol,,V03AE02,drug,partially_mapped
+fossaoprin spg2,Fossaoprin Spg2,,,drug,unmapped
+fostamatinib,Fostamatinib,11671467,B02BX09,drug,mapped
+fotivda,Fotivda,,,drug,unmapped
+fragmin,Fragmin,,B01AB04,drug,partially_mapped
+frindovyx,Frindovyx,2907,L01AA01,drug,mapped
+frovatriptan,Frovatriptan,,,drug,unmapped
+frovatriptan succinate,Frovatriptan Succinate,,,drug,unmapped
+fruquintinib,Fruquintinib,,,drug,unmapped
+fruzaqla,Fruzaqla,,,drug,unmapped
+furoscix,FUROSCIX,3440,C03CA01,drug,mapped
+furosemide,Furosemide,3440,C03CA01,drug,mapped
+futibatinib,Futibatinib,,,drug,unmapped
+fycompa,Fycompa,,,drug,unmapped
+gaba 300-ezs,Gaba 300-Ezs,,,drug,unmapped
+gabapentin,Gabapentin,3446,N03AX12;N02BF01,drug,mapped
+gabarone,Gabarone,,,drug,unmapped
+gabazolpidem-5,Gabazolpidem-5,441338,,drug,partially_mapped
+gabitril,Gabitril,,,drug,unmapped
+gablofen,Gablofen,,,drug,unmapped
+galafold,Galafold,,,drug,unmapped
+galantamine,Galantamine,,,drug,unmapped
+gamma cyclodextrin,Gamma Cyclodextrin,,,drug,unmapped
+gamma-hydroxybutyric acid,Gamma-Hydroxybutyric Acid,,,drug,unmapped
+ganaxolone,Ganaxolone,,,drug,unmapped
+ganciclovir,Ganciclovir,,,drug,unmapped
+ganciclovir sodium,Ganciclovir Sodium,,,drug,unmapped
+gatifloxacin,Gatifloxacin,,,drug,unmapped
+gavreto,Gavreto,,,drug,unmapped
+gefitinib,Gefitinib,123631,L01XE02;L01EB01,drug,mapped
+gemfibrozil,Gemfibrozil,3463,C10AB04,drug,mapped
+gemifloxacin,Gemifloxacin,,,drug,unmapped
+gemtesa,Gemtesa,,,drug,unmapped
+genotropin,GENOTROPIN,,H01AC01,drug,partially_mapped
+gentamicin,Gentamicin,,,drug,unmapped
+gentamicin sulfate in sodium chloride,Gentamicin Sulfate in Sodium Chloride,9855350,J01GB03,drug,mapped
+geodon,Geodon,656685,N05AE04,drug,mapped
+gepotidacin,Gepotidacin,,,drug,unmapped
+gestodene,Gestodene,,,drug,unmapped
+gianvi,GIANVI,147740,G03AA12,drug,mapped
+gilenya,Gilenya,107969,L04AA27,drug,mapped
+gilotrif,Gilotrif,15606394,L01XE13,drug,mapped
+gilteritinib,Gilteritinib,,,drug,unmapped
+gimoti,Gimoti,,,drug,unmapped
+glasdegib,Glasdegib,,,drug,unmapped
+glecaprevir,Glecaprevir,,,drug,unmapped
+gleevec,Gleevec,123596,L01EA01;L01XE01,drug,mapped
+glimepiride,Glimepiride,3476,A10BB12,drug,mapped
+glimepiride 3 mg,Glimepiride 3 mg,3476,A10BB12,drug,mapped
+glipizide,Glipizide,3478,A10BB07,drug,mapped
+glipizide and metformin hcl,Glipizide and Metformin HCl,3478,A10BB07,drug,mapped
+glipizide and metformin hydrochloride,Glipizide and Metformin Hydrochloride,3478,A10BB07,drug,mapped
+glipizide xl,Glipizide XL,3478,A10BB07,drug,mapped
+gloperba,Gloperba,,,drug,unmapped
+glucagon,Glucagon,16132283,H04AA01,drug,mapped
+glucose oxidase,Glucose Oxidase,,,drug,unmapped
+glucotrol,Glucotrol,3478,A10BB07,drug,mapped
+glucotrol xl,Glucotrol XL,3478,A10BB07,drug,mapped
+glucovance,GLUCOVANCE,200105,A10BD02,drug,mapped
+glumetza,Glumetza,14219,A10BA02,drug,mapped
+glutathione,Glutathione,,,ion,unmapped
+glutethimide,Glutethimide,,,drug,unmapped
+glyburide,Glyburide,3488,A10BB01,drug,mapped
+glyburide and metformin,Glyburide and Metformin,3488,A10BB01;A10BA02,drug,mapped
+glyburide and metformin hydrochloride,Glyburide and Metformin Hydrochloride,3488,A10BB01,drug,mapped
+glyburide-metformin hydrochloride,glyburide-metformin hydrochloride,,A10BD02,drug,partially_mapped
+glycyrrhizic acid,Glycyrrhizic Acid,,,drug,unmapped
+glyxambi,Glyxambi,,,drug,unmapped
+gocovri,Gocovri,,,drug,unmapped
+gold au-198,Gold Au-198,,,drug,unmapped
+golimumab,Golimumab,,L04AB06,drug,partially_mapped
+grafapex,Grafapex,,,drug,unmapped
+gralise,Gralise,3446,N03AX12;N02BF01,drug,mapped
+granisetron,Granisetron,5284566,A04AA02,drug,mapped
+granisetron hydrochloride,Granisetron Hydrochloride,65264,A04AA02,drug,mapped
+granisol,Granisol,6918003,A04AA02,drug,mapped
+grazoprevir,Grazoprevir,,,drug,unmapped
+griseofulvin,Griseofulvin,441140,D01BA01;D01AA08,drug,mapped
+griseofulvin microsize,Griseofulvin Microsize,,,drug,unmapped
+grisofulvin,Grisofulvin,,,drug,unmapped
+guanethidine,Guanethidine,3518,S01EX01;C02CC02,drug,mapped
+guanfacine,Guanfacine,,,drug,unmapped
+guanfacine extended-release,Guanfacine Extended-Release,,,drug,unmapped
+guanfacine hydrochloride,Guanfacine Hydrochloride,,,drug,unmapped
+gvoke hypopen,Gvoke HypoPen,16132283,H04AA01,drug,mapped
+h-paxin,H-Paxin,3776,D08AX05,drug,mapped
+hadlima,HADLIMA,,L04AB04,drug,partially_mapped
+hailey 24 fe,Hailey 24 Fe,,G03AA07,drug,partially_mapped
+halcion,Halcion,,,ion,unmapped
+haloette,HALOETTE,9960701,,drug,partially_mapped
+halofantrine,Halofantrine,,,drug,unmapped
+haloperidol,Haloperidol,,,drug,unmapped
+haloperidol decanoate,Haloperidol Decanoate,,,drug,unmapped
+haloperidol lactate,Haloperidol Lactate,,,drug,unmapped
+halothane,Halothane,,,drug,unmapped
+harvoni,Harvoni,72734365,J05AP51,drug,mapped
+hemady,Hemady,5743,S01BA01;H02AB02;R01AD03;A01AC02;S03BA01;D07AB19;D10AA03;C05AA09;S02BA06;S01CB01;D07XB05;L01AA01,drug,mapped
+hemiclor,Hemiclor,,,drug,unmapped
+hemlibra,Hemlibra,,B02BD06,drug,partially_mapped
+heparin,Heparin,,B01AB01,drug,partially_mapped
+heparin sodium,Heparin Sodium,92044406,B01AB01,drug,mapped
+heparin sodium and dextrose,Heparin Sodium and Dextrose,92044406,V06DC01;B05CX01;V04CA02,drug,mapped
+heparin sodium in dextrose,Heparin Sodium in Dextrose,92044406,,drug,partially_mapped
+heparin sodium in sodium chloride,HEPARIN SODIUM IN SODIUM CHLORIDE,92044406,B01AB01,drug,mapped
+hernexeos,Hernexeos,,,drug,unmapped
+hetlioz,Hetlioz,,,drug,unmapped
+hexaminolevulinate,Hexaminolevulinate,6433083,V04CX06,drug,mapped
+histamine,Histamine,,,drug,unmapped
+histidine,Histidine,,,drug,unmapped
+homatropine,Homatropine,,,drug,unmapped
+homatropine methylbromide,Homatropine Methylbromide,,,drug,unmapped
+horizant,Horizant,,,drug,unmapped
+hulio,HULIO,,L04AB04,drug,partially_mapped
+humalog,Humalog,16132438,A10AB04;A10AD04;A10AC04,drug,mapped
+human immunoglobulin g,Human immunoglobulin G,,J06BA01,drug,partially_mapped
+humatrope,HUMATROPE,,H01AC01,drug,partially_mapped
+humulin,Humulin,,,drug,unmapped
+hycamtin,Hycamtin,,,drug,unmapped
+hydrochlorothiazide,Hydrochlorothiazide,3639,C03AA03;C09DX03,drug,mapped
+hydrocodone,Hydrocodone,5284569,R05DA03,drug,mapped
+hydrocodone bitartate and acetaminophen,Hydrocodone Bitartate And Acetaminophen,,,drug,unmapped
+hydrocodone bitartrate,Hydrocodone Bitartrate,23724881,"N02AA08, R05DA03",drug,mapped
+hydrocodone bitartrate and acetaminophen,Hydrocodone Bitartrate and Acetaminophen,23724881,N02BE01,drug,mapped
+hydrocodone bitartrate and homatropine methylbromide,Hydrocodone Bitartrate and Homatropine Methylbromide,23724881,A03BB06,drug,mapped
+hydrocodone bitartrate and ibuprofen,Hydrocodone Bitartrate and Ibuprofen,23724881,C01EB16;M01AE01;M02AA13;R02AX02;G02CC01,drug,mapped
+hydrocodone polistirex and chlorpheniramine polistirex,Hydrocodone Polistirex and Chlorpheniramine Polistirex,5284569,R05DA03;R06AB54;R06AB04,drug,mapped
+hydrocortisone,Hydrocortisone,5754,H02AB09;D07AA02;D07XA01;S01BA02;S02BA01;S01CB03;A01AC03;C05AA01;A07EA02,drug,mapped
+hydromet,Hydromet,124201429,,drug,partially_mapped
+hydromorphone,Hydromorphone,,,drug,unmapped
+hydromorphone hydrochloride,Hydromorphone Hydrochloride,5462347,N02AA03,drug,mapped
+hydroxocobalamin,Hydroxocobalamin,,,drug,unmapped
+hydroxychloroquine,Hydroxychloroquine,,,drug,unmapped
+hydroxychloroquine sulfate,Hydroxychloroquine Sulfate,,,drug,unmapped
+hydroxychloroquinesulfate,Hydroxychloroquinesulfate,,,drug,unmapped
+hydroxyurea,Hydroxyurea,,,drug,unmapped
+hyftor,Hyftor,,,drug,unmapped
+hypaque,HYPAQUE,23672589,V08AA01,drug,mapped
+hypaque sodium,Hypaque Sodium,,,drug,unmapped
+hypertenevide-12.5,Hypertenevide-12.5,6322,,drug,partially_mapped
+hyrimoz,HYRIMOZ,,L04AB04,drug,partially_mapped
+hyrnuo,Hyrnuo,,,drug,unmapped
+hysingla er,Hysingla Er,,,drug,unmapped
+hyzaar,HYZAAR,9940097,C09DA03,drug,mapped
+ibrance,Ibrance,,,drug,unmapped
+ibrutinib,Ibrutinib,,,drug,unmapped
+ibsrela,Ibsrela,,,drug,unmapped
+ibtrozi,Ibtrozi,,,drug,unmapped
+ibu,Ibu,,,drug,unmapped
+ibupak,IBUPAK,3672,M01AE01,drug,mapped
+ibuprofen,Ibuprofen,3672,C01EB16;M01AE01;M02AA13;R02AX02;G02CC01,drug,mapped
+ibuprofen and famotidine,Ibuprofen and famotidine,3672,C01EB16;M01AE01;M02AA13;R02AX02;G02CC01;A02BA03,drug,mapped
+ibuprofen lysine,Ibuprofen Lysine,,,drug,unmapped
+ibutilide,Ibutilide,,,drug,unmapped
+iclofenac cp,Iclofenac CP,5018304,,drug,partially_mapped
+iclusig,Iclusig,,,drug,unmapped
+icosapent,Icosapent,446284,C10AX06,drug,mapped
+icosapent ethyl,Icosapent ethyl,9831415,,drug,partially_mapped
+idacio,IDACIO,,L04AB04,drug,partially_mapped
+idelalisib,Idelalisib,,,drug,unmapped
+ifosfamide,Ifosfamide,,,drug,unmapped
+iloperidone,Iloperidone,71360,N05AX14,drug,mapped
+imatinib,Imatinib,5291,L01EA01;L01XE01,drug,mapped
+imatinib mesylate,Imatinib mesylate,123596,L01EA01;L01XE01,drug,mapped
+imidazole,Imidazole,,,drug,unmapped
+imiglucerase,Imiglucerase,,A16AB07,drug,partially_mapped
+imipenem,Imipenem,,,drug,unmapped
+imipenem and cilastatin,Imipenem And Cilastatin,,,drug,unmapped
+imipramine,Imipramine,,,drug,unmapped
+imipramine hydrochloride,Imipramine Hydrochloride,,,drug,unmapped
+imipramine pamoate,Imipramine Pamoate,,,drug,unmapped
+imitrex,IMITREX,5358,N02CC01,drug,mapped
+imkeldi,Imkeldi,,,drug,unmapped
+imodium,Imodium,,,drug,unmapped
+imvexxy,Imvexxy,5757,G03CA03,drug,mapped
+inapsine,INAPSINE,3168,N05AD08,drug,mapped
+inbrija,Inbrija,,,drug,unmapped
+inderal,INDERAL,62882,C07AA05,drug,mapped
+inderal xl,Inderal XL,62882,C07AA05,drug,mapped
+indinavir,Indinavir,5362440,J05AE02,drug,mapped
+indocin,Indocin,3715,M01AB01;C01EB03;S01BC01;M02AA23,drug,mapped
+indomethacin,Indomethacin,3715,M01AB01;C01EB03;S01BC01;M02AA23,drug,mapped
+indomethacin er,INDOMETHACIN ER,3715,M01AB01;C01EB03;S01BC01;M02AA23,drug,mapped
+indomethacin extended-release,INDOMETHACIN EXTENDED-RELEASE,3715,M01AB01;C01EB03;S01BC01;M02AA23,drug,mapped
+inflectra,INFLECTRA,,L04AB02,drug,partially_mapped
+infliximab,Infliximab,,L04AB02,drug,partially_mapped
+infumorph 200,INFUMORPH 200,16051935,N02AA01,drug,mapped
+infuvite pediatric,Infuvite Pediatric,1054,A11HA02,drug,mapped
+inlyta,Inlyta,,,drug,unmapped
+innopran xl,InnoPran XL,62882,C07AA05,drug,mapped
+inpefa,Inpefa,,,drug,unmapped
+inrebic,Inrebic,,,drug,unmapped
+inspra,Inspra,443872,C03DA04,drug,mapped
+insulin aspart,Insulin Aspart,,,drug,unmapped
+insulin aspart protamine and insulin aspart,Insulin Aspart Protamine and Insulin Aspart,16132418,A10AB05;A10AD05,drug,mapped
+insulin degludec,Insulin Degludec,,,drug,unmapped
+insulin glargine,Insulin Glargine,,,drug,unmapped
+insulin glargine solostar,Insulin Glargine Solostar,,,drug,unmapped
+insulin glargine u-300,Insulin Glargine U-300,,,drug,unmapped
+insulin human,Insulin human,118984375,A10AB01;A10AC01;A10AD01;A10AF01;A10AE01,drug,mapped
+insulin lispro,Insulin Lispro,,,drug,unmapped
+insulin lispro protamine and insulin lispro injectable suspension,Insulin Lispro Protamine and Insulin Lispro Injectable Suspension,16132438,A10AB04;A10AD04;A10AC04,ion,mapped
+insulin pork,Insulin Pork,,,drug,unmapped
+intelence,Intelence,193962,J05AG04,drug,mapped
+interferon alfa,Interferon alfa,,L03AB01,drug,partially_mapped
+introvale,Introvale,24706,G03AA07,drug,mapped
+intuniv,Intuniv,,,drug,unmapped
+invega,Invega,,,drug,unmapped
+invega hafyera,Invega Hafyera,,,drug,unmapped
+invega sustenna,Invega Sustenna,,,drug,unmapped
+invega trinza,Invega Trinza,,,drug,unmapped
+invirase,Invirase,60934,J05AE01,drug,mapped
+invokamet,INVOKAMET,53386314,A10BD15,drug,mapped
+invokana,Invokana,,,drug,unmapped
+iodine,Iodine,807,D08AG03,drug,mapped
+iopromide,Iopromide,,,drug,unmapped
+ipratropium bromide and albuterol sulfate,Ipratropium Bromide And Albuterol Sulfate,,,drug,unmapped
+iptacopan,Iptacopan,,,drug,unmapped
+iq dental mepivacaine,Iq Dental Mepivacaine,,,drug,unmapped
+iqirvo,Iqirvo,,,drug,unmapped
+irbesartan,Irbesartan,3749,C09CA04,drug,mapped
+irbesartan and hydrochlorothiazide,Irbesartan and Hydrochlorothiazide,3749,C09CA04;C03AA03;C09DX03,drug,mapped
+iressa,IRESSA,123631,L01XE02;L01EB01,drug,mapped
+irinotecan,Irinotecan,60838,L01XX19;L01CE02,drug,mapped
+irinotecan hydrochloide,Irinotecan hydrochloide,74990,,drug,partially_mapped
+irinotecan hydrochloride,Irinotecan Hydrochloride,74990,,drug,partially_mapped
+iron,Iron,23925,,mineral,partially_mapped
+iron dextran,Iron Dextran,,B03AC01,drug,partially_mapped
+isavuconazole,Isavuconazole,,,drug,unmapped
+isentress,Isentress,,,drug,unmapped
+ismo,Ismo,27661,C01DA14,drug,mapped
+isocaine,Isocaine,,,drug,unmapped
+isocarboxazid,Isocarboxazid,,,drug,unmapped
+isoflurane,Isoflurane,,,drug,unmapped
+isometheptene,Isometheptene,,,drug,unmapped
+isoniazid,Isoniazid,3767,J04AC01,drug,mapped
+isoprenaline,Isoprenaline,,,drug,unmapped
+isoptin sr,Isoptin SR,62969,C08DA01,drug,mapped
+isosorbide,Isosorbide,,,drug,unmapped
+isosorbide mononitrate,Isosorbide mononitrate,27661,C01DA14,drug,mapped
+isotretinoin,Isotretinoin,5282379,D10BA01;D10AD04,drug,mapped
+isoxaflutole,Isoxaflutole,84098,,drug,partially_mapped
+isradipine,Isradipine,3784,C08CA03,drug,mapped
+istalol,Istalol,5281056,S01ED01,drug,mapped
+istodax,ISTODAX,5352062,L01XX39;L01XH02,drug,mapped
+istradefylline,Istradefylline,,,drug,unmapped
+itraconazole,Itraconazole,55283,J02AC02,drug,mapped
+ivabradine,Ivabradine,,,drug,unmapped
+ivacaftor,Ivacaftor,,,drug,unmapped
+ivermectin,Ivermectin,6321424,P02CF01,drug,mapped
+ivosidenib,Ivosidenib,,,drug,unmapped
+ixabepilone,Ixabepilone,,,drug,unmapped
+ixempra,Ixempra,,,drug,unmapped
+jakafi,Jakafi,,,drug,unmapped
+jalyn,JALYN,11679580,G04CA02; G04CB02,drug,mapped
+jantoven,Jantoven,16204922,B01AA03,drug,mapped
+janumet,JANUMET,176518670,A10BD07,drug,mapped
+januvia,Januvia,,,drug,unmapped
+jardiance,Jardiance,,,drug,unmapped
+jasmiel,Jasmiel,147740,,drug,partially_mapped
+jatenzo,Jatenzo,65157,,drug,partially_mapped
+jaypirca,Jaypirca,,,drug,unmapped
+jentadueto,Jentadueto,46861711,,drug,partially_mapped
+jentadueto xr,Jentadueto XR,46861711,A10BD07,drug,mapped
+jesduvroq,Jesduvroq,,,drug,unmapped
+joenja,Joenja,,,drug,unmapped
+jolessa,Jolessa,24706,G03AA07,drug,mapped
+journavx,Journavx,,,drug,unmapped
+juluca,Juluca,,,drug,unmapped
+junel fe 28 day,JUNEL FE 28 DAY,5991,,drug,partially_mapped
+juxtapid,Juxtapid,9853053,C10AX12,drug,mapped
+jylamvo,Jylamvo,,,drug,unmapped
+jynarque,Jynarque,,,drug,unmapped
+kadcyla,KADCYLA,,L01XC32,drug,partially_mapped
+kaitlib fe,Kaitlib Fe,62925,G03AA05,drug,mapped
+kaletra,Kaletra,11979606,J05AR10,drug,mapped
+kalliga,Kalliga,62957,,drug,partially_mapped
+kalydeco,Kalydeco,16220172,R07AX02;R07AX30,drug,mapped
+kanamycin,Kanamycin,6032,S01AA24;J01GB04;A07AA08,drug,mapped
+kapidex,Kapidex,9578005,A02BC06,drug,mapped
+kapspargo,Kapspargo,,,drug,unmapped
+kariva,Kariva,,,drug,unmapped
+katerzia,Katerzia,44481893,,drug,partially_mapped
+kazano,KAZANO,176523140,,drug,partially_mapped
+keflex,Keflex,,,drug,unmapped
+kelnor 1/50,Kelnor 1/50,,G03AA07,drug,partially_mapped
+kenalog-10,Kenalog-10,6436,,drug,partially_mapped
+kenalog-40,Kenalog-40,6436,H02AB08,drug,mapped
+keppra,Keppra,5284583,N03AX14,drug,mapped
+kerendia,Kerendia,,,drug,unmapped
+ketalar,Ketalar,,,drug,unmapped
+ketamine,Ketamine,,,drug,unmapped
+ketamine hydrochloride,Ketamine Hydrochloride,,,drug,unmapped
+ketek,Ketek,3002190,J01FA15,drug,mapped
+ketoconazole,Ketoconazole,47576,J02AB02;D01AC08;G01AF11;H02CA03,drug,mapped
+ketoprofen,Ketoprofen,3825,M02AA10;M01AE03,drug,mapped
+ketorocaine l kit,Ketorocaine L Kit,3776,D08AX05,drug,mapped
+ketorocaine lm kit,Ketorocaine LM Kit,3776,D08AX05,drug,mapped
+ketorolac,Ketorolac,,,drug,unmapped
+ketorolac tromethamine,Ketorolac Tromethamine,84003,M01AB15,drug,mapped
+keveyis,Keveyis,,,drug,unmapped
+kevzara,KEVZARA,,L04AC14,drug,partially_mapped
+khindivi,Khindivi,5754,H02AB09;D07AA02;D07XA01;S01BA02;S02BA01;S01CB03;A01AC03;C05AA01;A07EA02,drug,mapped
+kimyrsa,Kimyrsa,53297457,,drug,partially_mapped
+kineret,Kineret,,L04AC01,drug,partially_mapped
+kisqali,Kisqali,,,drug,unmapped
+klonopin,Klonopin,,,drug,unmapped
+klor-con,Klor-Con,,,drug,unmapped
+kombiglyze,KOMBIGLYZE,56842229,A10BD07,drug,mapped
+komzifti,Komzifti,,,drug,unmapped
+konvomep,Konvomep,24848114,,drug,partially_mapped
+korlym,Korlym,,,drug,unmapped
+koselugo,Koselugo,,,drug,unmapped
+kovanaze,Kovanaze,59054565,,drug,partially_mapped
+krazati,Krazati,,,drug,unmapped
+kyzatrex,Kyzatrex,65157,G03BA03,drug,mapped
+labetalol,Labetalol,,,drug,unmapped
+labetalol hcl,Labetalol Hcl,,,drug,unmapped
+labetalol hydrochloride,Labetalol Hydrochloride,,,drug,unmapped
+lacosamide,Lacosamide,219078,N03AX18,drug,mapped
+lacosamide oral solution,Lacosamide Oral Solution,219078,N03AX18,ion,mapped
+lactated ringers,Lactated Ringers,56841910,,drug,partially_mapped
+lactated ringers and dextrose,Lactated Ringers and Dextrose,56841910,V06DC01;B05CX01;V04CA02,drug,mapped
+lactic acid,Lactic Acid,,,drug,unmapped
+lactulose,Lactulose,,,drug,unmapped
+lamictal,LAMICTAL,3878,N03AX09,drug,mapped
+lamivudine,Lamivudine,60825,J05AF05,drug,mapped
+lamotrigine,Lamotrigine,3878,N03AX09,drug,mapped
+lamotrigine extended release,Lamotrigine Extended Release,3878,N03AX09,drug,mapped
+lanoxin,LANOXIN,2724385,C01AA05,drug,mapped
+lanreotide,Lanreotide,,,drug,unmapped
+lanreotide acetate,Lanreotide Acetate,6918010,H01CB03,drug,mapped
+lansoprazole,Lansoprazole,3883,A02BC03,drug,mapped
+"lansoprazole, amoxicillin, clarithromycin","Lansoprazole, Amoxicillin, Clarithromycin",3883,A02BC03;J01CA04;J01FA09,drug,mapped
+lanthanum carbonate,Lanthanum carbonate,168924,V03AE03,drug,mapped
+lantus,Lantus,118984454,A10AE04,drug,mapped
+lantus solostar,Lantus Solostar,,,drug,unmapped
+lapatinib,Lapatinib,208908,L01EH01;L01XE07,drug,mapped
+larin 24 fe,Larin 24 Fe,,G03AA07,drug,partially_mapped
+lasix onyu,LASIX ONYU,,C03CA01,drug,partially_mapped
+latuda,Latuda,11237860,N05AE05,drug,mapped
+lazanda,LAZANDA,13810,N02AB03,drug,mapped
+"lecithin, soybean","Lecithin, Soybean",,,drug,unmapped
+ledipasvir,Ledipasvir,67505836,J05AP51,drug,mapped
+ledipasvir and sofosbuvir,Ledipasvir and Sofosbuvir,67505836,J05AX15;J05AP08,drug,mapped
+lefamulin,Lefamulin,,,drug,unmapped
+lefluniclo,Lefluniclo,,,drug,unmapped
+leflunomide,Leflunomide,,,drug,unmapped
+lemborexant,Lemborexant,,,drug,unmapped
+lenacapavir,Lenacapavir,,,drug,unmapped
+lenalidomide,Lenalidomide,,,drug,unmapped
+leniolisib,Leniolisib,,,drug,unmapped
+lepirudin,Lepirudin,,,drug,unmapped
+leqselvi,Leqselvi,,,drug,unmapped
+lescol,Lescol,,,drug,unmapped
+letairis,Letairis,,,drug,unmapped
+letermovir,Letermovir,,,drug,unmapped
+letrozole,Letrozole,,,drug,unmapped
+leucovorin,Leucovorin,,,drug,unmapped
+levacetylmethadol,Levacetylmethadol,,,drug,unmapped
+levalbuterol hydrochloride,Levalbuterol Hydrochloride,,,drug,unmapped
+levalbuterol inhalation,Levalbuterol Inhalation,,,ion,unmapped
+levalbuterol tartrate hfa inhalation,Levalbuterol Tartrate Hfa Inhalation,,,ion,unmapped
+levallorphan,Levallorphan,,,drug,unmapped
+levamisole,Levamisole,,,drug,unmapped
+levamlodipine,Levamlodipine,9822750,C08CA17,drug,mapped
+levaquin,LEVAQUIN,149096,J01MA12;S01AE05,drug,mapped
+levemir,Levemir,16137271,A10AE05,drug,mapped
+levetiracetam,Levetiracetam,5284583,N03AX14,drug,mapped
+levitra,Levitra,135400189,G04BE09,drug,mapped
+levo-t,Levo-T,,,drug,unmapped
+levobunolol hydrochloride,Levobunolol Hydrochloride,5284409,S01ED03,drug,mapped
+levocarnitine,Levocarnitine,,,drug,unmapped
+levocetirizine dihydrochloride,Levocetirizine Dihydrochloride,,,drug,unmapped
+levodopa,Levodopa,6047,N04BA01;N04BA02,drug,mapped
+levofloxacin,Levofloxacin,149096,J01MA12;S01AE05,drug,mapped
+levomilnacipran,Levomilnacipran,6917779,N06AX28,drug,mapped
+levonest,Levonest,24706,G03AA07,drug,mapped
+levonordefrin,Levonordefrin,,,drug,unmapped
+levonorgestrel,Levonorgestrel,13109,G03AD01;G03FB01;G03AC03;G02BA03,drug,mapped
+levonorgestrel and ethinyl estradiol,levonorgestrel and ethinyl estradiol,13109,G03AD01;G03FB01;G03AC03;G02BA03;G03AA07;G03CA01;L02AA03,drug,mapped
+levonorgestrel and ethinyl estradiol and ethinyl estradiol,LEVONORGESTREL AND ETHINYL ESTRADIOL AND ETHINYL ESTRADIOL,13109,G03AD01;G03FB01;G03AC03;G02BA03;G03AA07;G03CA01;L02AA03,drug,mapped
+levonorgetsrel and ethinyl estradiol,Levonorgetsrel and Ethinyl Estradiol,5991,G03AA07;G03CA01;L02AA03,drug,mapped
+levophed,Levophed,,,drug,unmapped
+levora,Levora,24706,G03AA07,drug,mapped
+levorphanol,Levorphanol,,,drug,unmapped
+levorphanol tartrate,Levorphanol Tartrate,,,drug,unmapped
+levosalbutamol,Levosalbutamol,,,drug,unmapped
+levothroid,Levothroid,23666112,H03AA01,drug,mapped
+levothyroxine,Levothyroxine,5819,H03AA01,drug,mapped
+levothyroxine sodium,Levothyroxine Sodium,23666112,H03AA01,drug,mapped
+levoxyl,LEVOXYL,23666112,H03AA01,drug,mapped
+lexapro,Lexapro,146571,N06AB10,drug,mapped
+lexiva,Lexiva,,,drug,unmapped
+lextol,Lextol,5018304,,drug,partially_mapped
+lialda,Lialda,,,drug,unmapped
+librax,Librax,3080646,,drug,partially_mapped
+licart,LICART,114753,,drug,partially_mapped
+lidocaine,Lidocaine,3676,N01BB02;S02DA01;R02AD02;C01BB01;C05AD01;S01HA07;D04AB01,drug,mapped
+lidocaine hcl,Lidocaine Hcl,,,drug,unmapped
+lidocaine hcl and epinephrine,Lidocaine Hcl And Epinephrine,,,drug,unmapped
+lidocaine hydrochloride,Lidocaine Hydrochloride,6314,"C01BB01, N01BB02",drug,mapped
+lidocaine hydrochloride and dextrose,Lidocaine Hydrochloride and Dextrose,6314,V06DC01;B05CX01;V04CA02,drug,mapped
+lidocaine hydrochloride and epinephrine,Lidocaine Hydrochloride And Epinephrine,,,drug,unmapped
+lidocaine hydrochloride and epinephrine bitartrate,Lidocaine Hydrochloride And Epinephrine Bitartrate,,,drug,unmapped
+lignospan forte,Lignospan Forte,,,drug,unmapped
+lignospan standard,Lignospan Standard,,,drug,unmapped
+likmez,LIKMEZ,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+linagliptin,Linagliptin,10096344,A10BH05,drug,mapped
+lincomycin,Lincomycin,3000540,J01FF02,drug,mapped
+lindane,Lindane,,,drug,unmapped
+linezolid,Linezolid,441401,J01XX08,drug,mapped
+lioresal,Lioresal,,,drug,unmapped
+liothyronine,Liothyronine,,,drug,unmapped
+liothyronine sodium,Liothyronine Sodium,,,drug,unmapped
+lipitor,Lipitor,60822,C10AA05,drug,mapped
+lipofen,Lipofen,3339,C10AB05,drug,mapped
+lipoic acid,Lipoic Acid,,,drug,unmapped
+liraglutide,Liraglutide,,,drug,unmapped
+lisdexamfetamine,Lisdexamfetamine,,,drug,unmapped
+lisdexamfetamine dimesylate,LISDEXAMFETAMINE DIMESYLATE,11597697,N06BA12,drug,mapped
+lisinopril,Lisinopril,5362119,C09AA03,drug,mapped
+lisinopril and hydrochlorothiazide,lisinopril and hydrochlorothiazide,5362119,C09AA03;C03AA03;C09DX03,drug,mapped
+litfulo,Litfulo,,,drug,unmapped
+lithane,Lithane,11125,N05AN01,drug,mapped
+lithium carbonate,Lithium carbonate,11125,N05AN01,drug,mapped
+lithium cation,Lithium cation,28486,,ion,partially_mapped
+lithobid,Lithobid,,,drug,unmapped
+livalo,Livalo,,,drug,unmapped
+livdelzi,Livdelzi,,,drug,unmapped
+lixofen,Lixofen,5018304,,drug,partially_mapped
+lo-zumandimine,Lo-Zumandimine,147740,,drug,partially_mapped
+lodoco,LODOCO,6167,M04AC01,drug,mapped
+lodosyn,Lodosyn,,,drug,unmapped
+loestrin,Loestrin,63020,,drug,partially_mapped
+lofena,LOFENA,23667642,,drug,partially_mapped
+lofexidine,Lofexidine,,,drug,unmapped
+lofexidine hydrochloride,Lofexidine Hydrochloride,,,drug,unmapped
+lojaimiess,LOJAIMIESS,5991,G03AA07;G03CA01;L02AA03,drug,mapped
+lomefloxacin,Lomefloxacin,,,drug,unmapped
+lomitapide,Lomitapide,,,drug,unmapped
+lomotil,Lomotil,,,drug,unmapped
+lonafarnib,Lonafarnib,,,drug,unmapped
+loperamide,Loperamide,,,drug,unmapped
+loperamide hydrochloride,Loperamide Hydrochloride,71420,A07DA03,drug,mapped
+lopid,Lopid,3463,C10AB04,drug,mapped
+lopinavir,Lopinavir,92727,J05AR10,drug,mapped
+lopinavir and ritonavir,Lopinavir And Ritonavir,,,drug,unmapped
+lopreeza,Lopreeza,3045253,,drug,partially_mapped
+lopressor,LOPRESSOR,,C07AB02,drug,partially_mapped
+loratadine,Loratadine,,,drug,unmapped
+lorazepam,Lorazepam,3958,N05BA06,drug,mapped
+lorbrena,Lorbrena,,,drug,unmapped
+loreev xr,Loreev Xr,,,drug,unmapped
+lornoxicam,Lornoxicam,,,drug,unmapped
+lortab,Lortab,,,drug,unmapped
+loryna,LORYNA,147740,,drug,partially_mapped
+losartan,Losartan,3961,C09CA01,drug,mapped
+losartan potassium,Losartan Potassium,11751549,C09CA01,drug,mapped
+losartan potassium and hydrochlorothiazide,Losartan Potassium and Hydrochlorothiazide,11751549,C03AA03;C09DX03,drug,mapped
+"losartan potassium tablets, 100 mg","Losartan potassium Tablets, 100 mg",11751549,C09CA01,drug,mapped
+"losartan potassium tablets, 25 mg","Losartan potassium Tablets, 25 mg",11751549,C09CA01,drug,mapped
+"losartan potassium tablets, 50 mg","Losartan potassium Tablets, 50 mg",11751549,C09CA01,drug,mapped
+losatan potassium,Losatan Potassium,11751549,C09CA01,drug,mapped
+loseasonique,Loseasonique,,,drug,unmapped
+losortan potassium,Losortan Potassium,11751549,C09CA01,drug,mapped
+lotrel,Lotrel,9876522,C09DB02,drug,mapped
+lotronex,Lotronex,,,drug,unmapped
+lovastatin,Lovastatin,53232,C10AA02,drug,mapped
+lovaza,LOVAZA,9831414,C10AX06,drug,mapped
+low-ogestrel,Low-Ogestrel,24706,G03AA07,drug,mapped
+loxapine,Loxapine,,,drug,unmapped
+lucemyra,Lucemyra,,,drug,unmapped
+ludaxine,Ludaxine,,,drug,unmapped
+luliconazole,Luliconazole,3003141,D01AC18,drug,mapped
+lumacaftor,Lumacaftor,,,drug,unmapped
+lumateperone,Lumateperone,,,drug,unmapped
+lumefantrine,Lumefantrine,6437380,,drug,partially_mapped
+lumefantrine co-artemether,Lumefantrine co-artemether,165411903,P01BF01,drug,mapped
+lunesta,Lunesta,969472,N05CF04,drug,mapped
+lupkynis,Lupkynis,,,drug,unmapped
+lurasidone,Lurasidone,,,drug,unmapped
+lurasidone hydrochloride,lurasidone hydrochloride,11237860,N05AE05,drug,mapped
+lurbinectedin,Lurbinectedin,,,drug,unmapped
+lutera,Lutera,,G03AA07,drug,partially_mapped
+lutetium lu 177 dotatate,Lutetium Lu 177 Dotatate,,,drug,unmapped
+lutetium lu-177,Lutetium Lu-177,,,drug,unmapped
+luzu,Luzu,3003141,D01AC18,drug,mapped
+lybalvi,Lybalvi,,,drug,unmapped
+lyllana,LYLLANA,5757,G03CA03,drug,mapped
+lynparza,Lynparza,,,drug,unmapped
+lysodren,Lysodren,,,drug,unmapped
+lytgobi,Lytgobi,,,drug,unmapped
+lyumjev,LYUMJEV,16132438,A10AB04;A10AD04;A10AC04,drug,mapped
+lyvispah,Lyvispah,,,drug,unmapped
+lyza,Lyza,,,drug,unmapped
+m-chlorophenylpiperazine,M-Chlorophenylpiperazine,,,drug,unmapped
+macitentan,Macitentan,16004692,C02KX04,drug,mapped
+macrilen,Macrilen,,,drug,unmapped
+magnesium carbonate,Magnesium Carbonate,,,drug,unmapped
+magnesium cation,Magnesium cation,888,,ion,partially_mapped
+magnesium gluconate,Magnesium Gluconate,,,drug,unmapped
+magnesium hydroxide,Magnesium hydroxide,73981,G04BX01;A02AA04,drug,mapped
+magnesium oxide,Magnesium Oxide,,,drug,unmapped
+magnesium sulfate,Magnesium Sulfate,,,drug,unmapped
+magnesium sulfate in dextrose,Magnesium Sulfate in Dextrose,24083,A06AD04;V04CC02;A12CC02;D11AX05;B05XA05,drug,mapped
+malarone,MALARONE,,P01BF01,drug,partially_mapped
+maltose,Maltose,439186,,drug,partially_mapped
+mannitol,Mannitol,,,drug,unmapped
+maprotiline,Maprotiline,,,drug,unmapped
+maraviroc,Maraviroc,,,drug,unmapped
+marbeta 25 kit,Marbeta 25 Kit,,,drug,unmapped
+marbeta l kit,Marbeta L Kit,,,drug,unmapped
+marcaine,Marcaine,,,drug,unmapped
+marcaine with epinephrine,Marcaine With Epinephrine,,,drug,unmapped
+mardex 25 kit,Mardex 25 Kit,,,drug,unmapped
+"marine collagen, soluble","Marine Collagen, Soluble",,,drug,unmapped
+marinol,Marinol,,,drug,unmapped
+marlido 25 kit,Marlido 25 Kit,,,drug,unmapped
+marlissa,MARLISSA,24706,G03AA07,drug,mapped
+matzim la,Matzim La,,,drug,unmapped
+mavacamten,Mavacamten,,,drug,unmapped
+mavenclad,Mavenclad,20279,L04AA40;L01BB04,drug,mapped
+mavik,Mavik,5484727,C09AA10,drug,mapped
+mavorixafor,Mavorixafor,,,drug,unmapped
+maxalt,Maxalt,,,drug,unmapped
+maxalt-mlt,Maxalt-Mlt,,,drug,unmapped
+maxaquin,Maxaquin,68624,J01MA07,drug,mapped
+mayzent,Mayzent,,,drug,unmapped
+mebendazole,Mebendazole,,,drug,unmapped
+meclizine,Meclizine,,,drug,unmapped
+meclizine hydrochloride,Meclizine Hydrochloride,,,drug,unmapped
+meclizine hydrocloride,Meclizine Hydrocloride,,,drug,unmapped
+meclofenamate sodium,Meclofenamate Sodium,,,drug,unmapped
+meclofenamic acid,Meclofenamic Acid,,,drug,unmapped
+medrol,Medrol,,,drug,unmapped
+medroloan ii suik,Medroloan II SUIK,5877,,drug,partially_mapped
+medroloan suik,Medroloan SUIK,5877,,drug,partially_mapped
+medroxyprogesterone,Medroxyprogesterone,10631,G03AC06;L02AB02;G03DA02,drug,mapped
+medroxyprogesterone acetate,Medroxyprogesterone acetate,6279,G03DA02;G03AC06,drug,mapped
+medroxyprogesterone acetate injectable suspension,Medroxyprogesterone Acetate Injectable Suspension,6279,G03DA02;G03AC06,ion,mapped
+mefenamic acid,Mefenamic acid,4044,M01AG01,drug,mapped
+mefloquine,Mefloquine,,,drug,unmapped
+mefloquine hydrochloride,Mefloquine Hydrochloride,65329,P01BE01,drug,mapped
+megace es,Megace Es,,,drug,unmapped
+megestrol,Megestrol,,,drug,unmapped
+megestrol acetate,Megestrol acetate,11683,L02AA03,drug,mapped
+meleya,MELEYA,6230,G03FA01;G03DC02;G03AC01,drug,mapped
+meloxicam,Meloxicam,54677470,M01AC06,drug,mapped
+melphalan,Melphalan,460612,L01AA03,drug,mapped
+melphalan hydrochloride,Melphalan Hydrochloride,9927978,L01AA03,drug,mapped
+memantine,Memantine,,,drug,unmapped
+memantine and donepezil,Memantine And Donepezil,,,drug,unmapped
+memantine and donepezil hydrochlorides,Memantine And Donepezil Hydrochlorides,,,drug,unmapped
+memantine and donepezil hydrochlorides extended-release,Memantine And Donepezil Hydrochlorides Extended-Release,,,drug,unmapped
+memantine hydrochloride,Memantine Hydrochloride,,,drug,unmapped
+memantine hydrochloride and donepezil hydrochloride,Memantine Hydrochloride And Donepezil Hydrochloride,,,drug,unmapped
+menostar,Menostar,5757,G03CA03,drug,mapped
+meperidine,Meperidine,,,drug,unmapped
+meperidine hcl,Meperidine HCl,5750,N02AB02,drug,mapped
+meperidine hydrochloride,Meperidine Hydrochloride,5750,N02AB02,drug,mapped
+mepivacaine,Mepivacaine,,,drug,unmapped
+mepivacaine hydrochloride,Mepivacaine Hydrochloride,,,drug,unmapped
+meprobamate,Meprobamate,,,drug,unmapped
+mepron,Mepron,,,drug,unmapped
+mercaptopurine,Mercaptopurine,,,drug,unmapped
+mercuric iodide,Mercuric Iodide,,,drug,unmapped
+merilog,Merilog,,,drug,unmapped
+meropenem,Meropenem,,,drug,unmapped
+mesalamine rectal,Mesalamine Rectal,,,drug,unmapped
+mesalazine,Mesalazine,,,drug,unmapped
+mesoridazine,Mesoridazine,,,drug,unmapped
+metadate cd,Metadate Cd,,,drug,unmapped
+metadate er,Metadate Er,,,drug,unmapped
+metamfetamine,Metamfetamine,,,drug,unmapped
+metandienone,Metandienone,,,drug,unmapped
+metaxal,Metaxal,,,drug,unmapped
+metaxalone,Metaxalone,,,drug,unmapped
+metformin,Metformin,4091,A10BA02,drug,mapped
+metformin er 500 mg,Metformin ER 500 mg,14219,A10BA02,drug,mapped
+metformin hcl,Metformin HCl,14219,A10BA02,drug,mapped
+metformin hydrochloride,Metformin Hydrochloride,14219,A10BA02,drug,mapped
+metformin hydrochloride extended release,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,14219,A10BA02,drug,mapped
+metformin hydrochloride extended-release,Metformin Hydrochloride Extended-Release,14219,A10BA02,drug,mapped
+metformin hydrochloride extended-release 500mg,Metformin Hydrochloride Extended-Release 500mg,14219,A10BA02,drug,mapped
+metformin hydrochloride oral solution,Metformin Hydrochloride Oral Solution,14219,A10BA02,ion,mapped
+methadone,Methadone,4095,N07BC02,drug,mapped
+methadone hcl,Methadone Hcl,,,drug,unmapped
+methadone hydrochloride,METHADONE HYDROCHLORIDE,14184,,drug,partially_mapped
+methadone hydrocloride,Methadone Hydrocloride,14184,N07BC02,drug,mapped
+methadose,METHADOSE,14184,N07BC02,drug,mapped
+methadose dispersible,METHADOSE DISPERSIBLE,14184,N07BC02,drug,mapped
+methamidophos,Methamidophos,4096,,drug,partially_mapped
+methamphetamine hydrochloride,Methamphetamine Hydrochloride,66124,,drug,partially_mapped
+methazolamide,Methazolamide,,,drug,unmapped
+methenamine,Methenamine,,,drug,unmapped
+methimazole,Methimazole,1349907,H03BB02,drug,mapped
+methionine,Methionine,,,ion,unmapped
+methocarbamol,Methocarbamol,,,drug,unmapped
+methocarbamol and aspirin,Methocarbamol and Aspirin,4107,M03BA03;N02BA01;A01AD05;B01AC06,drug,mapped
+methotrexate,Methotrexate,126941,L04AX03;L01BA01,drug,mapped
+methotrexate sodium,Methotrexate Sodium,,,drug,unmapped
+methoxamine,Methoxamine,,,drug,unmapped
+methoxsalen,Methoxsalen,,,drug,unmapped
+methyldopa,Methyldopa,,,drug,unmapped
+methylene blue,Methylene blue,6099,V03AB17;V04CG05,drug,mapped
+methylergometrine,Methylergometrine,,,drug,unmapped
+methylphenidate,Methylphenidate,,,drug,unmapped
+methylphenidate hydrochloride,Methylphenidate Hydrochloride,9280,N06BA04,drug,mapped
+methylphenidate hydrochloride (la),Methylphenidate Hydrochloride (La),,,drug,unmapped
+methylphenidate hydrochloride cd,Methylphenidate Hydrochloride Cd,,,drug,unmapped
+methylphenidate hydrochloride extended release,Methylphenidate Hydrochloride Extended Release,,,drug,unmapped
+methylphenidate transdermal system,Methylphenidate Transdermal System,,,drug,unmapped
+methylphenobarbital,Methylphenobarbital,,,drug,unmapped
+methylprednisolone,Methylprednisolone,6741,H02AB04;D07AA01;D10AA02,drug,mapped
+methylprednisolone acetate,Methylprednisolone Acetate,5877,H02AB04,drug,mapped
+methylprednisolone sodium succinate,Methylprednisolone Sodium Succinate,23680530,H02AB04,drug,mapped
+metoclopramide,Metoclopramide,4168,A03FA01,drug,mapped
+metoclopramide hydrochloride,METOCLOPRAMIDE hydrochloride,441347,A03FA01,drug,mapped
+metolazone,Metolazone,,,drug,unmapped
+metoprolol,Metoprolol,4171,C07AB02,drug,mapped
+metoprolol succinate,Metoprolol Succinate,,,drug,unmapped
+metoprolol succinate er,Metoprolol Succinate Er,,,drug,unmapped
+metoprolol tartrate,Metoprolol Tartrate,441308,C07AB02,drug,mapped
+metoprolol tartrate and hydrochlorothiazide,Metoprolol Tartrate and Hydrochlorothiazide,441308,C03AA03;C09DX03,drug,mapped
+metrogel,METROGEL,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+metronidazole,Metronidazole,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+metronidazole vaginal,metronidazole vaginal,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+metronidazole vaginal gel,Metronidazole Vaginal Gel,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+"metronidazole vaginal gel, 0.75%","Metronidazole Vaginal Gel, 0.75%",4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+mevinolinic acid,Mevinolinic Acid,,,drug,unmapped
+mexiletine,Mexiletine,,,drug,unmapped
+mexiletine hcl,Mexiletine HCl,21467,C01BB02,drug,mapped
+mexiletine hydrochloride,Mexiletine Hydrochloride,21467,C01BB02,drug,mapped
+miacalcin,Miacalcin,,,drug,unmapped
+mibefradil,Mibefradil,,,drug,unmapped
+mibelas 24 fe,Mibelas 24 Fe,"5991, 6239",,drug,partially_mapped
+micafungin,Micafungin,23666118,J02AX05,drug,mapped
+micafungin in sodium chloride,Micafungin in Sodium Chloride,23666118,,drug,partially_mapped
+micardis,Micardis,65999,C09CA07;C09DB04,drug,mapped
+micardis hct,Micardis HCT,216293,C09DA07,drug,mapped
+miconazole,Miconazole,4189,D01AC02;S02AA13;G01AF04;J02AB01;A07AC01;A01AB09,drug,mapped
+microgestin 1/20,Microgestin 1/20,,G03AA07,drug,partially_mapped
+microgestin fe,Microgestin Fe,6433164,B03AA02,drug,mapped
+microgestin fe 1/20,Microgestin Fe 1/20,,G03AA,drug,partially_mapped
+midazolam,Midazolam,4192,N05CD08,drug,mapped
+midazolam hydrochloride,Midazolam Hydrochloride,43032,N05CD08,drug,mapped
+midazolam in 0.8% sodium chloride,MIDAZOLAM IN 0.8% SODIUM CHLORIDE,,N05CD08,drug,partially_mapped
+midazolam in sodium chloride,Midazolam In Sodium Chloride,,,drug,unmapped
+midodrine,Midodrine,,,drug,unmapped
+midodrine hcl,Midodrine Hcl,,,drug,unmapped
+midodrine hydrochloride,MIDODRINE HYDROCHLORIDE,18340,,drug,partially_mapped
+midostaurin,Midostaurin,,,drug,unmapped
+mifepristone,Mifepristone,,,drug,unmapped
+migalastat,Migalastat,,,drug,unmapped
+miglitol,Miglitol,,,drug,unmapped
+miglustat,Miglustat,51634,A16AX06,drug,mapped
+migraine pack,Migraine Pack,59772,,drug,partially_mapped
+mili,Mili,9571023,,drug,partially_mapped
+milnacipran,Milnacipran,,,drug,unmapped
+milnacipran hcl,Milnacipran Hcl,,,drug,unmapped
+mimvey,Mimvey,3045253,,drug,partially_mapped
+minivelle,Minivelle,5757,G03CA03,drug,mapped
+minocycline,Minocycline,54675783,J01AA08,drug,mapped
+minocycline hydrochloride,Minocycline Hydrochloride,54685925,J01AA08,drug,mapped
+miplyffa,Miplyffa,,,drug,unmapped
+mirabegron,Mirabegron,9865528,G04BD12,drug,mapped
+mirapex,Mirapex,119570,N04BC05,drug,mapped
+mirtazapine,Mirtazapine,4205,N06AX11,drug,mapped
+misoprostol,Misoprostol,5282381,A02BB01;G02AD06,drug,mapped
+mitigare,Mitigare,,,drug,unmapped
+mitotane,Mitotane,,,drug,unmapped
+mitoxantrone,Mitoxantrone,,,drug,unmapped
+mixed salts of a single entity amphetamine product,Mixed Salts of a Single Entity Amphetamine Product,,N06BA01,drug,partially_mapped
+mixed salts of a single-entity amphetamine product,Mixed Salts of a Single-Entity Amphetamine Product,3007,N06BA01,drug,mapped
+moclobemide,Moclobemide,,,drug,unmapped
+modafinil,Modafinil,4236,N06BA07,drug,mapped
+modeyso,Modeyso,,,drug,unmapped
+moexipril,Moexipril,,,drug,unmapped
+moexipril hydrochloride,Moexipril Hydrochloride,54889,,drug,partially_mapped
+momelotinib,Momelotinib,,,drug,unmapped
+mometasone,Mometasone,441335,D07AC13;R03BA07;R01AD09;D07XC03,drug,mapped
+mometasone furoate,Mometasone furoate,441336,,drug,partially_mapped
+mometasone furoate monohydrate,Mometasone Furoate Monohydrate,,,drug,unmapped
+mono-linyah,MONO-LINYAH,9571023,,drug,partially_mapped
+monomethyl fumarate,Monomethyl fumarate,5369209,,drug,partially_mapped
+mononessa,MonoNessa,9571023,,drug,partially_mapped
+monopotassium phosphate,Monopotassium phosphate,516951,,drug,partially_mapped
+montelukast,Montelukast,,,drug,unmapped
+montelukast sodium,montelukast sodium,23663996,R03DC03,drug,mapped
+moricizine,Moricizine,,,drug,unmapped
+morphine,Morphine,5288826,N02AA01,drug,mapped
+morphine glucuronide,Morphine Glucuronide,,,drug,unmapped
+morphine sulfate,Morphine Sulfate,16051935,N02AA01,drug,mapped
+motpoly xr,MOTPOLY XR,219078,N03AX18,drug,mapped
+mounjaro,MOUNJARO,,A10BX08,drug,partially_mapped
+moxatag,MOXATAG,33613,J01CA04,drug,mapped
+moxifloxacin,Moxifloxacin,152946,J01MA14;S01AE07,drug,mapped
+moxifloxacin hydrochloride,Moxifloxacin Hydrochloride,101526,J01MA14,drug,mapped
+"moxifloxacin hydrochloride tablets, 400 mg","Moxifloxacin Hydrochloride Tablets, 400 mg",101526,J01MA14,drug,mapped
+moxonidine,Moxonidine,,,drug,unmapped
+ms contin,Ms Contin,,,drug,unmapped
+multaq,Multaq,208898,C01BD07,drug,mapped
+multi-specialty kit,Multi-Specialty Kit,3776,D08AX05,drug,mapped
+multihance,MultiHance,6918204,V08CA06,drug,mapped
+multitam,Multitam,135398658,B03BB01;V04CX02,drug,mapped
+mvasi,MVASI,,L01XC07,drug,partially_mapped
+mycamine,Mycamine,477468,J02AX05,drug,mapped
+mycapssa,Mycapssa,383414,H01CB02,drug,mapped
+mycobutin,Mycobutin,135398743,J04AB04,drug,mapped
+mycophenolate mofetil,Mycophenolate mofetil,5281078,L04AA06,drug,mapped
+mycophenolic acid,Mycophenolic acid,446541,L04AA06,drug,mapped
+mydayis,MYDAYIS,44149306,N06BA01,drug,mapped
+myfortic,Myfortic,,,drug,unmapped
+myhibbin,MYHIBBIN,5281078,L04AA06,drug,mapped
+myorisan,Myorisan,5282379,D10BA01;D10AD04,drug,mapped
+myrbetriq,Myrbetriq,9865528,G04BD12,drug,mapped
+myxredlin,Myxredlin,,,drug,unmapped
+nabumetone,Nabumetone,4409,M01AX01,drug,mapped
+nabumetone 500 mg,Nabumetone 500 Mg,,,drug,unmapped
+nacellate solution 0.9% - 1000ml,Nacellate Solution 0.9% - 1000mL,5234,,ion,partially_mapped
+nacellate solution 0.9% - 250ml,Nacellate Solution 0.9% - 250mL,5234,B05XA01,ion,mapped
+nacellate solution 0.9% - 500ml,Nacellate Solution 0.9% - 500mL,5234,,ion,partially_mapped
+nadh,NADH,439153,,chemical,partially_mapped
+nadide,Nadide,,,drug,unmapped
+nadolol,Nadolol,39147,C07AA12,drug,mapped
+nadolol and bendroflumethiazide,Nadolol and Bendroflumethiazide,39147,C07AA12;C03AA01,drug,mapped
+nafcillin,Nafcillin,8982,J01CF06,drug,mapped
+nalbuphine,Nalbuphine,5311304,N02AF02,drug,mapped
+nalbuphine hydrochloride,Nalbuphine Hydrochloride,5360733,,drug,partially_mapped
+nalfon,Nalfon,,,drug,unmapped
+nalidixic acid,Nalidixic Acid,,,drug,unmapped
+nalmefene,Nalmefene,,,drug,unmapped
+nalocet,Nalocet,11993742,,drug,partially_mapped
+nalorphine,Nalorphine,,,drug,unmapped
+naloxegol,Naloxegol,,,drug,unmapped
+naloxone,Naloxone,5284596,V03AB15;N02AA55;A06AH04,drug,mapped
+naloxone hydrochloride,Naloxone Hydrochloride,,,drug,unmapped
+naltrexone,Naltrexone,,,drug,unmapped
+naltrexone hydrochloride,Naltrexone Hydrochloride,,,drug,unmapped
+namenda,Namenda,,,drug,unmapped
+nandrolone decanoate,Nandrolone decanoate,9677,A14AB01,drug,mapped
+naprelan,Naprelan,23681059,M01AE02,drug,mapped
+naprotin,Naprotin,156391,M01AE02;G02CC02;M02AA12,drug,mapped
+naproxen,Naproxen,156391,M01AE02;G02CC02;M02AA12,drug,mapped
+naproxen and esomeprazole magnesium,Naproxen and esomeprazole magnesium,156391,M01AE02;G02CC02;M02AA12,drug,mapped
+naproxen oral suspension,Naproxen Oral Suspension,156391,M01AE02;G02CC02;M02AA12,ion,mapped
+naproxen sodium,Naproxen Sodium,23681059,M01AE02,drug,mapped
+naratriptan,Naratriptan,,,drug,unmapped
+nardil,Nardil,,,drug,unmapped
+naropin,Naropin,,,drug,unmapped
+natazia,Natazia,9874560,G03AA12,drug,mapped
+nateglinide,Nateglinide,5311309,A10BX03,drug,mapped
+natesto,Natesto,6013,G03BA03,drug,mapped
+nayzilam,Nayzilam,,,drug,unmapped
+nebivolol,Nebivolol,71301,C07AB12,drug,mapped
+nebivolol hydrochloride,Nebivolol Hydrochloride,24866733,C07AB12,drug,mapped
+necon,Necon,63022,,drug,partially_mapped
+necon 0.5/35,Necon 0.5/35,,G03AA01,drug,partially_mapped
+nefazodone,Nefazodone,4449,N06AX06,drug,mapped
+nefazodone hydrochloride,Nefazodone hydrochloride,54911,N06AX06,drug,mapped
+nelfinavir,Nelfinavir,64143,J05AE04,drug,mapped
+nembutal sodium,Nembutal Sodium,23676152,,drug,partially_mapped
+neomycin,Neomycin,,,drug,unmapped
+neomycin sulfate,Neomycin Sulfate,,,drug,unmapped
+neoprofen,Neoprofen,,,drug,unmapped
+nerandomilast,Nerandomilast,166177189,,drug,partially_mapped
+neratinib,Neratinib,,,drug,unmapped
+nerlynx,Nerlynx,,,drug,unmapped
+nesacaine,Nesacaine,,,drug,unmapped
+nesina,Nesina,,,drug,unmapped
+netupitant,Netupitant,,,drug,unmapped
+neurontin,Neurontin,3446,N03AX12;N02BF01,drug,mapped
+nevirapine,Nevirapine,4463,J05AG01,drug,mapped
+nexavar,Nexavar,406563,L01EX02,drug,mapped
+nexium,NEXIUM,9568613,A02BC05,drug,mapped
+nexterone,Nexterone,441325,C01BD01,drug,mapped
+nexterone (amiodarone hci),NEXTERONE (AMIODARONE HCI),441325,C01BD01,drug,mapped
+ngenla,Ngenla,,H01AC01,drug,partially_mapped
+niacin,Niacin,,,drug,unmapped
+niacor,Niacor,,,drug,unmapped
+niaspan,Niaspan,,,drug,unmapped
+nicardipine,Nicardipine,,,drug,unmapped
+nicardipine hydrochloride,Nicardipine Hydrochloride,41114,C08CA04,drug,mapped
+nicardipine hydrochloride in sodium chloride,Nicardipine Hydrochloride in Sodium Chloride,41114,,drug,partially_mapped
+nicotinamide,Nicotinamide,936,A11HA01,drug,mapped
+nicotine,Nicotine,,,drug,unmapped
+nicotrol,Nicotrol,,,drug,unmapped
+nifediac cc,Nifediac CC,4485,C08CA05,drug,mapped
+nifedipine,Nifedipine,4485,C08CA05,drug,mapped
+nikita,Nikita,,,drug,unmapped
+nikki,Nikki,147740,,drug,partially_mapped
+nilotinib,Nilotinib,,,drug,unmapped
+nilutamide,Nilutamide,4493,L02BB02,drug,mapped
+nimodipine,Nimodipine,4497,C08CA06,drug,mapped
+nintedanib,Nintedanib,,,drug,unmapped
+nipent,Nipent,,,drug,unmapped
+niravam,NIRAVAM,2118,N05BA12,drug,mapped
+nisoldipine,Nisoldipine,,,drug,unmapped
+nitisinone,Nitisinone,115355,A16AX04,drug,mapped
+nitrate,Nitrate,943,,ion,partially_mapped
+nitric oxide,Nitric Oxide,,,chemical,unmapped
+nitrite,Nitrite,,,drug,unmapped
+nitrofurantoin,Nitrofurantoin,,,drug,unmapped
+nitroglycerin,Nitroglycerin,4510,C01DA02;C05AE01,drug,mapped
+nitroglycerin in dextrose,Nitroglycerin In Dextrose,4510,C01DA02,drug,mapped
+nitroglycerin lingual,nitroglycerin lingual,4510,C01DA02;C05AE01,drug,mapped
+nitroglycerin slocaps,Nitroglycerin Slocaps,4510,C01DA02;C05AE01,drug,mapped
+nitroglycerin transdermal system,Nitroglycerin Transdermal System,4510,C01DA02;C05AE01,drug,mapped
+nitrolingual,Nitrolingual,4510,C01DA02;C05AE01,drug,mapped
+nitromist,NitroMist,4510,C01DA02;C05AE01,drug,mapped
+nitrostat,Nitrostat,4510,C01DA02;C05AE01,drug,mapped
+nitrous oxide,Nitrous Oxide,,,drug,unmapped
+nityr,Nityr,,,drug,unmapped
+nizatidine,Nizatidine,,,drug,unmapped
+norclobazam,Norclobazam,,,drug,unmapped
+norco,Norco,,,drug,unmapped
+nordazepam,Nordazepam,2997,N05BA16,drug,mapped
+norditropin,Norditropin,,H01AC01,drug,partially_mapped
+norelgestromin,Norelgestromin,,,drug,unmapped
+norelgestromin and ethinly estradiol,Norelgestromin and Ethinly Estradiol,62930,,drug,partially_mapped
+norelgestromin and ethinyl estradiol,norelgestromin and ethinyl estradiol,62930,G03AA07;G03CA01;L02AA03,drug,mapped
+norepinephrine,Norepinephrine,439260,C01CA03,drug,mapped
+norepinephrine bitartrate,Norepinephrine Bitartrate,,,drug,unmapped
+norepinephrine bitartrate in sodium chloride,Norepinephrine Bitartrate In Sodium Chloride,,,drug,unmapped
+norethindrone acetate,Norethindrone acetate,5832,,drug,partially_mapped
+norethindrone acetate and ethinyl estradiol,NORETHINDRONE ACETATE AND ETHINYL ESTRADIOL,5832,G03AA07;G03CA01;L02AA03,drug,mapped
+norethindrone acetate and ethinyl estradiol and ferrous fumarate,Norethindrone Acetate and Ethinyl Estradiol and Ferrous Fumarate,5832,G03AA07;G03CA01;L02AA03;B03AA02,drug,mapped
+"norethindrone acetate and ethinyl estradiol, and ferrous fumarate","Norethindrone Acetate and Ethinyl Estradiol, and Ferrous Fumarate",5832,G03AA07;G03CA01;L02AA03;B03AA02,drug,mapped
+norethindrone and ethinyl estradiol,Norethindrone and ethinyl estradiol,6230,G03FA01;G03DC02;G03AC01;G03AA07;G03CA01;L02AA03,drug,mapped
+norethindrone and ethinyl estradiol and ferrous fumarate,Norethindrone and Ethinyl Estradiol and Ferrous Fumarate,6230,G03FA01;G03DC02;G03AC01;G03AA07;G03CA01;L02AA03;B03AA02,drug,mapped
+norethisterone,Norethisterone,6230,G03FA01;G03DC02;G03AC01,drug,mapped
+norfloxacin,Norfloxacin,,,drug,unmapped
+norgestimate,Norgestimate,,,drug,unmapped
+norgestimate and ethinyl estradiol,Norgestimate and Ethinyl Estradiol,6540478,G03AA07;G03CA01;L02AA03,drug,mapped
+norgestrel,Norgestrel,,,drug,unmapped
+norliqva,NORLIQVA,60496,,drug,partially_mapped
+northera,Northera,92974,C01CA27,drug,mapped
+nortriptyline,Nortriptyline,4543,N06AA10,drug,mapped
+nortriptyline hydrochloride,Nortriptyline Hydrochloride,,,drug,unmapped
+norvasc,Norvasc,2162,C08CA01,drug,mapped
+norvir,Norvir,,,drug,unmapped
+nourianz,Nourianz,,,drug,unmapped
+novocain,Novocain,,,drug,unmapped
+novolog,NovoLog,16132418,A10AB05;A10AD05,drug,mapped
+novolog mix 70/30,NovoLog Mix 70/30,,A10AB05,drug,partially_mapped
+noxafil,Noxafil,,,drug,unmapped
+nubeqa,Nubeqa,,,drug,unmapped
+nucynta,Nucynta,9838021,N02AX06,drug,mapped
+nulojix,NULOJIX,,L04AA30,drug,partially_mapped
+numbrino,NUMBRINO,656832,,drug,partially_mapped
+nuplazid,Nuplazid,,,drug,unmapped
+nurtec odt,Nurtec Odt,,,drug,unmapped
+nutropin aq nuspin 5,Nutropin AQ NuSpin 5,,H01AC01,drug,partially_mapped
+nuvaring,NuvaRing,9960701,,drug,partially_mapped
+nuvessa,Nuvessa,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+nuvigil,Nuvigil,9690109,N06BA13,drug,mapped
+nymalize,Nymalize,4497,C08CA06,drug,mapped
+nymyo,Nymyo,9571023,,drug,partially_mapped
+obeticholic acid,Obeticholic Acid,,,drug,unmapped
+obredon,OBREDON,57404542,,drug,partially_mapped
+ocaliva,Ocaliva,447715,A05AA04,drug,mapped
+ocella,OCELLA,147740,G03AA12,drug,mapped
+ocrevus,OCREVUS,,L04AA32,drug,partially_mapped
+octreotide,Octreotide,448601,H01CB02,drug,mapped
+octreotide acetate,Octreotide acetate,155804637,H01CB02,drug,mapped
+odefsey,Odefsey,,,drug,unmapped
+ofev,Ofev,135476717,L01EX23,drug,mapped
+ofirmev (acetaminophen),OFIRMEV (ACETAMINOPHEN),1983,N02BE01,drug,mapped
+ofloxacin,Ofloxacin,4583,J01MA01;S02AA16;S01AE01,drug,mapped
+ojemda,Ojemda,,,drug,unmapped
+ojjaara,Ojjaara,,,drug,unmapped
+olanzapine,Olanzapine,135398745,N05AH03,drug,mapped
+olanzapine and fluoxetine,Olanzapine and Fluoxetine,135398745,N05AH03;N06AB03,drug,mapped
+olaparib,Olaparib,,,drug,unmapped
+oliceridine,Oliceridine,,,drug,unmapped
+olinvyk,Olinvyk,,,drug,unmapped
+olmesartan,Olmesartan,158781,C09CA08,drug,mapped
+olmesartan medoxomil,Olmesartan Medoxomil,130881,C09CA08,drug,mapped
+olmesartan medoxomil / amlodipine besylate / hydrochlorothiazide,olmesartan medoxomil / amlodipine besylate / hydrochlorothiazide,130881,C09CA08;C03AA03;C09DX03,drug,mapped
+olmesartan medoxomil amlodipine and hydrochlorothiazide,Olmesartan medoxomil Amlodipine and Hydrochlorothiazide,3639,C03AA03;C09DX03,drug,mapped
+olmesartan medoxomil and amlodipine besylate and hydrochlorothiazide,olmesartan medoxomil and amlodipine besylate and hydrochlorothiazide,130881,C09CA08;C03AA03;C09DX03,drug,mapped
+olmesartan medoxomil and hydrochlorothiazide,Olmesartan Medoxomil and Hydrochlorothiazide,130881,C09CA08;C03AA03;C09DX03,drug,mapped
+"olmesartan medoxomil, amlodipine and hydrochlorothiazide","Olmesartan Medoxomil, Amlodipine and Hydrochlorothiazide",3639,C03AA03;C09DX03,drug,mapped
+"olmesartan medoxomil, amlodipine and hydrochlorothiazide 20/5/12.5 mg","Olmesartan Medoxomil, Amlodipine and Hydrochlorothiazide 20/5/12.5 mg",130881,C09CA08;C08CA01,drug,mapped
+olodaterol,Olodaterol,,,drug,unmapped
+olsalazine,Olsalazine,,,drug,unmapped
+olumiant,Olumiant,,,drug,unmapped
+olutasidenib,Olutasidenib,,,drug,unmapped
+omaveloxolone,Omaveloxolone,,,drug,unmapped
+ombitasvir,Ombitasvir,,,drug,unmapped
+omega-3-acid ethyl ester,Omega-3-Acid Ethyl Ester,9831414,C10AX06,drug,mapped
+omega-3-acid ethyl esters,Omega-3-acid ethyl esters,,C10AX06,drug,partially_mapped
+omegaven,Omegaven,133082085,,drug,partially_mapped
+omeprazole,Omeprazole,4594,A02BC01,drug,mapped
+omeprazole and sodium bicarbonate,Omeprazole and Sodium Bicarbonate,4594,A02BC01;B05CB04;B05XA02,drug,mapped
+omeprazole delayed-release,Omeprazole Delayed-Release,4594,A02BC01,drug,mapped
+omeprazole dr,OMEPRAZOLE DR,4594,A02BC01,drug,mapped
+omeprazole sodium bicarbonate,omeprazole sodium bicarbonate,24848114,A02BC01;B05CB04;B05XA02,drug,mapped
+"omeprazole, sodium bicarbonate","Omeprazole, Sodium bicarbonate",24848114,A02BC01;B05CB04;B05XA02,drug,mapped
+omeprazole/bicarbonate,Omeprazole/Bicarbonate,4594,A02BC01,drug,mapped
+omeprazole/sodium bicarbonate,Omeprazole/Sodium Bicarbonate,24848114,A02BC01;B05CB04;B05XA02,drug,mapped
+omnaris,Omnaris,6918155,R03BA08;R01AD13,drug,mapped
+omnitrenidol,Omnitrenidol,3776,D08AX05,drug,mapped
+omnitrope,Omnitrope,,H01AC01,drug,partially_mapped
+onapgo,Onapgo,,,drug,unmapped
+ondansetron,Ondansetron,4595,A04AA01,drug,mapped
+ondansetron hcl,Ondansetron HCL,68647,A04AA01,drug,mapped
+ondansetron hydrochloride,Ondansetron Hydrochloride,68647,A04AA01,drug,mapped
+onglyza,Onglyza,,,drug,unmapped
+onivyde,Onivyde,,,drug,unmapped
+ontralfy,Ontralfy,,,drug,unmapped
+onyda xr,ONYDA XR,20179,,drug,partially_mapped
+onzetra xsail,Onzetra Xsail,,,drug,unmapped
+opana,Opana,,,drug,unmapped
+opana er,Opana Er,,,drug,unmapped
+opipza,OPIPZA,60795,N05AX12,drug,mapped
+opsumit,Opsumit,,,drug,unmapped
+opzelura,Opzelura,,,drug,unmapped
+orabloc,Orabloc,32170,N01BB58;N01BB08,drug,mapped
+oracea,Oracea,,,drug,unmapped
+orapred,Orapred,441409,H02AB06,drug,mapped
+oraverse,Oraverse,,,drug,unmapped
+oravig,Oravig,4189,D01AC02;S02AA13;G01AF04;J02AB01;A07AC01;A01AB09,drug,mapped
+orbactiv,Orbactiv,53297457,,drug,partially_mapped
+orbivan,Orbivan,,,drug,unmapped
+orenitram,Orenitram,,,drug,unmapped
+orfadin,Orfadin,,,drug,unmapped
+orgovyx,Orgovyx,10348973,L02BX04,drug,mapped
+oritavancin,Oritavancin,,,drug,unmapped
+orkambi,ORKAMBI,71494926,,drug,partially_mapped
+orladeyo,Orladeyo,,,drug,unmapped
+orlistat,Orlistat,3034010,A08AB01,drug,mapped
+ormalvi,Ormalvi,,,drug,unmapped
+orserdu,Orserdu,,,drug,unmapped
+ortho tri cyclen,Ortho Tri Cyclen,9571023,G03AA12,drug,mapped
+ortho tri cyclen lo,ORTHO TRI CYCLEN Lo,9571023,G03AA12,drug,mapped
+oseltamivir,Oseltamivir,,,drug,unmapped
+oseltamivir acid,Oseltamivir Acid,,,drug,unmapped
+oseltamivir phosphate,Oseltamivir Phosphate,,,drug,unmapped
+oseni,Oseni,,,drug,unmapped
+osimertinib,Osimertinib,,,drug,unmapped
+osmitrol,Osmitrol,,,drug,unmapped
+ospemifene,Ospemifene,,,drug,unmapped
+osphena,Osphena,3036505,G03XC05,drug,mapped
+otezla,Otezla,,,drug,unmapped
+otrexup,Otrexup,126941,L04AX03;L01BA01,drug,mapped
+oxacillin,Oxacillin,6196,J01CF04,drug,mapped
+oxaliplatin,Oxaliplatin,9887053,L01XA03,drug,mapped
+oxandrin,Oxandrin,5878,A14AA08,drug,mapped
+oxandrolone,Oxandrolone,5878,A14AA08,drug,mapped
+oxaprozin,Oxaprozin,4614,M01AE12,drug,mapped
+oxaydo,OXAYDO,5462350,N02AA05,drug,mapped
+oxazepam,Oxazepam,,,drug,unmapped
+oxbryta,Oxbryta,,,drug,unmapped
+oxcarbazepine,Oxcarbazepine,34312,N03AF02,drug,mapped
+oxtellar xr,OXTELLAR XR,34312,N03AF02,drug,mapped
+oxybutynin,Oxybutynin,,,drug,unmapped
+oxybutynin chloride,Oxybutynin Chloride,,,drug,unmapped
+oxycodone,Oxycodone,5284603,N02AA05,drug,mapped
+oxycodone and acetaminophen,Oxycodone and Acetaminophen,5284603,N02AA05;N02BE01,drug,mapped
+oxycodone and aspirin,Oxycodone and Aspirin,5284603,N02AA05;N02BA01;A01AD05;B01AC06,drug,mapped
+oxycodone hcl,Oxycodone HCl,5462350,N02AA05,drug,mapped
+oxycodone hcl controlled-release,Oxycodone HCl Controlled-Release,5462350,N02AA05,drug,mapped
+oxycodone hydchloride,Oxycodone Hydchloride,,,drug,unmapped
+oxycodone hydrochloride,Oxycodone Hydrochloride,5462350,N02AA05,drug,mapped
+oxycodone hydrochloride and acetaminophen,oxycodone hydrochloride and acetaminophen,5462350,N02BE01,drug,mapped
+oxycodone hydrochloride oral solution,Oxycodone Hydrochloride Oral Solution,5462350,N02AA05,ion,mapped
+oxycontin,OxyContin,5284603,N02AA05,drug,mapped
+oxymetazoline,Oxymetazoline,,,drug,unmapped
+oxymetholone,Oxymetholone,,,drug,unmapped
+oxymorphone,Oxymorphone,,,drug,unmapped
+oxymorphone hydrochloride,OXYMORPHONE HYDROCHLORIDE,5359390,,drug,partially_mapped
+oxypurinol,Oxypurinol,,,drug,unmapped
+oxytocin,Oxytocin,,,drug,unmapped
+ozanimod,Ozanimod,,,drug,unmapped
+ozempic,Ozempic,,,drug,unmapped
+ozobax,Ozobax,,,drug,unmapped
+pacerone,PACERONE,441325,C01BD01,drug,mapped
+paclitaxel,Paclitaxel,36314,L01CD01,drug,mapped
+pacritinib,Pacritinib,,,drug,unmapped
+palbociclib,Palbociclib,,,drug,unmapped
+paliperidone,Paliperidone,,,drug,unmapped
+palonosetron,Palonosetron,,,drug,unmapped
+palonosetron hydrochloride,palonosetron hydrochloride,6918303,A04AA05,drug,mapped
+palovarotene,Palovarotene,,,drug,unmapped
+palsonify,Palsonify,,,drug,unmapped
+paltusotine,Paltusotine,,,drug,unmapped
+palynziq,Palynziq,86278362,A16AB19,drug,mapped
+pamelor,Pamelor,,,drug,unmapped
+pamidronate disodium,Pamidronate Disodium,,,drug,unmapped
+pamidronic acid,Pamidronic Acid,,,drug,unmapped
+pancrelipase,Pancrelipase,,A09AA02,drug,partially_mapped
+pancrelipase protease,Pancrelipase protease,,A09AA02,drug,partially_mapped
+pancuronium,Pancuronium,,,drug,unmapped
+panobinostat,Panobinostat,,,drug,unmapped
+pantoprazole,Pantoprazole,4679,A02BC02,drug,mapped
+pantoprazole sodium,Pantoprazole Sodium,15008962,A02BC02,drug,mapped
+pantoprazole sodium delayed-release,Pantoprazole sodium delayed-release,15008962,A02BC02,drug,mapped
+papaverine,Papaverine,,,drug,unmapped
+paraldehyde,Paraldehyde,,,drug,unmapped
+parcopa,Parcopa,,,drug,unmapped
+paricalcitol,Paricalcitol,5281104,H05BX02,drug,mapped
+paritaprevir,Paritaprevir,,,drug,unmapped
+parnate,PARNATE,19493,N06AF02,drug,mapped
+paroxetine,Paroxetine,43815,N06AB05,drug,mapped
+paroxetine hydrochloride,Paroxetine Hydrochloride,62878,N06AB05,drug,mapped
+paxil,PAXIL,43815,N06AB05,drug,mapped
+paxilcr,PAXILCR,43815,N06AB05,drug,mapped
+paxlovid,Paxlovid,155903259,J05AE30,drug,mapped
+pazopanib,Pazopanib,,,drug,unmapped
+pefloxacin,Pefloxacin,,,drug,unmapped
+"peg-3350, electrolytes, and ascorbate","PEG-3350, Electrolytes, and Ascorbate",54679076,,drug,partially_mapped
+"peg-3350, sodium chloride, sodium bicarbonate and potassium chloride","PEG-3350, sodium chloride, sodium bicarbonate and potassium chloride",5234,S01XA03;A12CA01;B05CB01;B05XA03;B05CB04;B05XA02;A12BA01;B05XA01,drug,mapped
+"peg-3350, sodium sulfate, sodium chloride, potassium chloride, sodium ascorbate and ascorbic acid","PEG-3350, SODIUM SULFATE, SODIUM CHLORIDE, POTASSIUM CHLORIDE, SODIUM ASCORBATE AND ASCORBIC ACID",24436,A12CA02;A06AD13;S01XA03;A12CA01;B05CB01;B05XA03;A12BA01;B05XA01;S01XA15;G01AD03;A11GA01,drug,mapped
+pegaspargase,Pegaspargase,,L01XX02,drug,partially_mapped
+pegasys,Pegasys,,L03AB11,drug,partially_mapped
+peginterferon alfa-2a,Peginterferon alfa-2a,,L03AB11,drug,partially_mapped
+pegloticase,Pegloticase,,M04AC06,drug,partially_mapped
+pemetrexed,Pemetrexed,135410875,L01BA04,drug,mapped
+pemetrexed dipotassium,Pemetrexed Dipotassium,,,drug,unmapped
+pemetrexed disodium,Pemetrexed Disodium,,,drug,unmapped
+pemfexy,Pemfexy,,,drug,unmapped
+pemrydi rtu,Pemrydi Rtu,,,drug,unmapped
+penicillamine,Penicillamine,,,drug,unmapped
+penicillin g potassium,Penicillin G Potassium,23664709,J01CE01,drug,mapped
+penicillin g sodium,Penicillin G Sodium,23668834,J01CE01,drug,mapped
+pennsaid,PENNSAID,5018304,"M01AB05, M02AA15",drug,mapped
+pentaerythritol tetranitrate,Pentaerythritol Tetranitrate,,,drug,unmapped
+pentamidine,Pentamidine,4735,P01CX01,drug,mapped
+pentasa,Pentasa,,,drug,unmapped
+pentazocine,Pentazocine,441278,N02AD01,drug,mapped
+pentazocine and naloxone,pentazocine and naloxone,441278,N02AD01;V03AB15;N02AA55;A06AH04,drug,mapped
+pentazocine hydrochloride and naloxone hydrochloride,PENTAZOCINE HYDROCHLORIDE AND NALOXONE HYDROCHLORIDE,441277,,drug,partially_mapped
+pentobarbital,Pentobarbital,,,drug,unmapped
+pentobarbital sodium,pentobarbital sodium,23676152,,drug,partially_mapped
+pentostatin,Pentostatin,,,drug,unmapped
+pentoxifylline,Pentoxifylline,4740,C04AD03,drug,mapped
+pepcid,Pepcid,5702160,A02BA03,drug,mapped
+perampanel,Perampanel,,,drug,unmapped
+perforomist,Perforomist,53477580,R03AC13,drug,mapped
+perindopril,Perindopril,,,drug,unmapped
+perindopril erbumine,Perindopril Erbumine,441313,C09AA04,drug,mapped
+perindoprilat,Perindoprilat,,,drug,unmapped
+perphenazine and amitriptyline hydrochloride,Perphenazine and Amitriptyline Hydrochloride,4748,N05AB03,drug,mapped
+perrigo citalopram,Perrigo Citalopram,77995,N06AB04,drug,mapped
+perseris,PERSERIS,5073,N05AX08,drug,mapped
+pexidartinib,Pexidartinib,,,drug,unmapped
+pfizerpen,Pfizerpen,23664709,,drug,partially_mapped
+phencyclidine,Phencyclidine,,,drug,unmapped
+phenelzine,Phenelzine,3675,N06AF03,drug,mapped
+phenelzine sulfate,Phenelzine Sulfate,,,drug,unmapped
+phenergan,Phenergan,,,drug,unmapped
+phenobarbital,Phenobarbital,4763,N03AA02,drug,mapped
+phenobarbital oral solution,Phenobarbital Oral Solution,4763,N03AA02,ion,mapped
+phenobarbital sodium,Phenobarbital Sodium,23674889,N03AA02,drug,mapped
+phenothiazine,Phenothiazine,,,drug,unmapped
+phenoxybenzamine,Phenoxybenzamine,,,drug,unmapped
+phenoxybenzamine hydrochloride,Phenoxybenzamine Hydrochloride,,,drug,unmapped
+phenprocoumon,Phenprocoumon,,,drug,unmapped
+phentermine,Phentermine,4771,A08AA01,drug,mapped
+phentermine and topiramate,phentermine and topiramate,4771,A08AA01;N03AX11,drug,mapped
+phentermine and topiramate extended-release,Phentermine and Topiramate Extended-Release,4771,A08AA01,drug,mapped
+phenylbutazone,Phenylbutazone,4781,M01AA01;M02AA01,drug,mapped
+phenylephrine,Phenylephrine,6041,S01FB01;R01AB01;R01BA03;R01AA04;S01GA05;C01CA06;C05AX06,drug,mapped
+phenylephrine hydrochloride,Phenylephrine Hydrochloride,,,drug,unmapped
+phenylpropanolamine,Phenylpropanolamine,,,drug,unmapped
+phenytek,Phenytek,657302,N03AB02,drug,mapped
+phenytoin,Phenytoin,1775,N03AB02,drug,mapped
+phenytoin infatabs,Phenytoin Infatabs,1775,N03AB02,drug,mapped
+phenytoin sodium,Phenytoin Sodium,657302,N03AB02,drug,mapped
+phosphate ion,Phosphate ion,1061,,ion,partially_mapped
+phylloquinone,Phylloquinone,5284607,B02BA01,drug,mapped
+phyrago,Phyrago,,,drug,unmapped
+physician ez use joint tunnel and trigger kit,Physician EZ Use Joint Tunnel and Trigger Kit,222,,drug,partially_mapped
+pibrentasvir,Pibrentasvir,,,drug,unmapped
+picosulfuric acid,Picosulfuric Acid,,,drug,unmapped
+pimavanserin,Pimavanserin,,,drug,unmapped
+pimecrolimus,Pimecrolimus,6509979,D11AH02,drug,mapped
+pimozide,Pimozide,16362,N05AG02,drug,mapped
+pindolol,Pindolol,,,drug,unmapped
+pioglitazole and metformin hydrochloride,Pioglitazole and metformin hydrochloride,14219,,drug,partially_mapped
+pioglitazone,Pioglitazone,4829,A10BG03,drug,mapped
+pioglitazone and glimepiride,pioglitazone and glimepiride,4829,A10BG03;A10BB12,drug,mapped
+pioglitazone and metformin,Pioglitazone and metformin,4829,A10BG03;A10BA02,drug,mapped
+pioglitazone and metformin hydrochloride,Pioglitazone and metformin hydrochloride,4829,A10BG03,drug,mapped
+pioglitazone hcl and metformin hcl,Pioglitazone HCL and Metformin HCL,60560,A10BG03,drug,mapped
+pioglitazone hydrochloride,Pioglitazone Hydrochloride,60560,A10BG03,drug,mapped
+pioglitazone hydrochloride and metformin hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,60560,A10BG03,drug,mapped
+pioglitazonehydrochloride,PIOGLITAZONEHYDROCHLORIDE,60560,A10BG03,drug,mapped
+piperacillin,Piperacillin,,,drug,unmapped
+piperacillin and tazobactam,Piperacillin and Tazobactam,43672,J01CR05;J01CA12;J01CG02,drug,mapped
+piperacillin and tazobactam and sodium chloride,Piperacillin and Tazobactam and Sodium Chloride,43672,J01CR05;J01CA12;J01CG02;S01XA03;A12CA01;B05CB01;B05XA03,drug,mapped
+"piperacillin, tazobactam","Piperacillin, Tazobactam",43672,J01CR05;J01CA12;J01CG02,drug,mapped
+pipracil,Pipracil,23666879,J01CA12,drug,mapped
+pirarubicin,Pirarubicin,,,drug,unmapped
+pirfenidone,Pirfenidone,40632,L04AX05,drug,mapped
+"pirfenidone capsule, 267 mg","Pirfenidone Capsule, 267 Mg",,,drug,unmapped
+piroxicam,Piroxicam,54676228,M01AC01;S01BC06;M02AA07,drug,mapped
+pirtobrutinib,Pirtobrutinib,,,drug,unmapped
+pitavastatin,Pitavastatin,,,drug,unmapped
+pitavastatin calcium,Pitavastatin Calcium,,,drug,unmapped
+pitocin,Pitocin,,,drug,unmapped
+pitolisant,Pitolisant,,,drug,unmapped
+pivya,Pivya,,,drug,unmapped
+plaquenil,Plaquenil,,,drug,unmapped
+plasma-lyte a,Plasma-Lyte A,56841986,,drug,partially_mapped
+plavix,Plavix,115366,B01AC04;B01AC03,drug,mapped
+pokonza,Pokonza,,,drug,unmapped
+polocaine,Polocaine,,,drug,unmapped
+polyethylene glycol,Polyethylene glycol,,A06AD15,drug,partially_mapped
+"polyethylene glycol 3350, sodium chloride, sodium bicarbonate and potassium chloride - unflavored","Polyethylene Glycol 3350, Sodium Chloride, Sodium Bicarbonate and Potassium Chloride - Unflavored",5234,S01XA03;A12CA01;B05CB01;B05XA03;B05CB04;B05XA02,drug,mapped
+pomalidomide,Pomalidomide,,,drug,unmapped
+pomalyst,Pomalyst,,,drug,unmapped
+ponatinib,Ponatinib,,,drug,unmapped
+ponesimod,Ponesimod,,,drug,unmapped
+ponvory,Ponvory,,,drug,unmapped
+portia,Portia,24706,G03AA07,drug,mapped
+posaconazole,Posaconazole,,,drug,unmapped
+posfrea,Posfrea,,,drug,unmapped
+potassium,Potassium,,,drug,unmapped
+potassium alum,Potassium alum,24856,,ion,partially_mapped
+potassium chloride,Potassium Chloride,,,drug,unmapped
+potassium chloride extended release,Potassium Chloride Extended Release,,,drug,unmapped
+potassium chloride for oral solution,Potassium Chloride For Oral Solution,,,ion,unmapped
+potassium chloride in dextrose,Potassium Chloride In Dextrose,,,drug,unmapped
+potassium chloride in dextrose and sodium chloride,Potassium Chloride in Dextrose and Sodium Chloride,4873,A12BA01,drug,mapped
+potassium chloride in lactated ringers and dextrose,Potassium Chloride in Lactated Ringers and Dextrose,5793,V06DC01;B05CX01;V04CA02,drug,mapped
+potassium chloride in sodium chloride,Potassium Chloride In Sodium Chloride,,,drug,unmapped
+potassium citrate,Potassium Citrate,,,drug,unmapped
+potassium iodide,Potassium Iodide,,,drug,unmapped
+potassium sulfate,Potassium Sulfate,,,drug,unmapped
+potassium-cit,Potassium-Cit,,,drug,unmapped
+pradaxa,Pradaxa,,,drug,unmapped
+pralidoxime,Pralidoxime,135398747,V03AB04,drug,mapped
+pralsetinib,Pralsetinib,,,drug,unmapped
+pramipexole,Pramipexole,,,drug,unmapped
+pramipexole dihydrochloride,PRAMIPEXOLE DIHYDROCHLORIDE,119569,N04BC05,drug,mapped
+pramlintide,Pramlintide,70691388,A10BX05,drug,mapped
+prandin,Prandin,65981,A10BX02,drug,mapped
+prasugrel,Prasugrel,,,drug,unmapped
+pravastatin,Pravastatin,,,drug,unmapped
+pravastatin sodium,PRAVASTATIN SODIUM,16759173,C10AA03,drug,mapped
+praziquantel,Praziquantel,4891,P02BA01,drug,mapped
+prazolamine,Prazolamine,2576,M03BA02,drug,mapped
+prazosin,Prazosin,4893,C02CA01,drug,mapped
+prazosin hydrochloride,Prazosin Hydrochloride,68546,C02CA01,drug,mapped
+precedex,Precedex,,,drug,unmapped
+precose,Precose,9811704,A10BF01,drug,mapped
+prednisolone,Prednisolone,5755,S01BA04;S02BA03;C05AA04;A01AC04;H02AB06;D07AA03;R01AD02;S03BA02;S01CB02;A07EA01;D07XA02,drug,mapped
+prednisolone sodium phosphate,prednisolone sodium phosphate,441409,H02AB06,drug,mapped
+prednisone,Prednisone,5865,A07EA03;H02AB07,drug,mapped
+prednisone delayed release,Prednisone delayed release,,H02AB07,drug,partially_mapped
+pregabalin,Pregabalin,,,drug,unmapped
+prelidopine pre-operative system,Prelidopine Pre-Operative System,,,drug,unmapped
+premarin,Premarin,45357473,G03CA57,drug,mapped
+premphase,Premphase,75124299,,drug,partially_mapped
+prempro,Prempro,75124299,,drug,partially_mapped
+prestalia,Prestalia,70675710,C09BB04,drug,mapped
+pretomanid,Pretomanid,,,drug,unmapped
+prevacid,Prevacid,3883,A02BC03,drug,mapped
+prevacid solutab,Prevacid SoluTab,3883,A02BC03,drug,mapped
+previfem,Previfem,9571023,,drug,partially_mapped
+prevpac,PREVPAC,24847953,A02BD07,drug,mapped
+prevymis,Prevymis,,,drug,unmapped
+prezcobix,PREZCOBIX,57327017,J05AR14,drug,mapped
+prezista,PREZISTA,213039,J05AE10,drug,mapped
+prialt,Prialt,,,drug,unmapped
+prilocaine,Prilocaine,,,drug,unmapped
+prilosec,Prilosec,4594,A02BC01,drug,mapped
+primaquine,Primaquine,,,drug,unmapped
+primaquine phosphate,Primaquine Phosphate,,,drug,unmapped
+primaxin,Primaxin,,,drug,unmapped
+primidone,Primidone,,,drug,unmapped
+pristiq,Pristiq,6918664,,drug,partially_mapped
+pro-c-dure 5 kit,Pro-C-Dure 5 Kit,6436,,drug,partially_mapped
+pro-c-dure 6 kit,Pro-C-Dure 6 Kit,6436,,drug,partially_mapped
+proair,Proair,,,drug,unmapped
+proair digihaler,Proair Digihaler,,,drug,unmapped
+proair respiclick,Proair Respiclick,,,drug,unmapped
+proairhfa,Proairhfa,,,drug,unmapped
+probenecid,Probenecid,4911,M04AB01,drug,mapped
+probenecid and colchicine,Probenecid and Colchicine,4911,M04AB01;M04AC01,drug,mapped
+probucol,Probucol,,,drug,unmapped
+procainamide,Procainamide,,,drug,unmapped
+procaine,Procaine,,,drug,unmapped
+procardia,Procardia,4485,C08CA05,drug,mapped
+procentra,PROCENTRA,5825,,drug,partially_mapped
+procyclidine,Procyclidine,,,drug,unmapped
+profinac,Profinac,5018304,,drug,partially_mapped
+progesterone,Progesterone,5994,G03DA04,drug,mapped
+progesterone vaginal insert,Progesterone vaginal insert,5994,G03DA04,drug,mapped
+prograf,Prograf,445643,L04AD02;D11AH01;D11AX14,drug,mapped
+proguanil,Proguanil,6178111,P01BB01,drug,mapped
+prolate,Prolate,12901,,drug,partially_mapped
+proleukin,Proleukin,,L03AC01,drug,partially_mapped
+promacta,Promacta,,,drug,unmapped
+prometa,Prometa,441333,,drug,partially_mapped
+prometh with codeine,Prometh With Codeine,,,drug,unmapped
+promethazine,Promethazine,4927,D04AA10;R06AD02,drug,mapped
+promethazine dm,PROMETHAZINE DM,,"R06AD02,R05FA02",drug,partially_mapped
+"promethazine hcl, phenylephrine hcl, codeine phosphate","Promethazine HCl, Phenylephrine HCl, Codeine Phosphate",6014,,drug,partially_mapped
+promethazine hydrochloride,Promethazine Hydrochloride,6014,R06AD02,drug,mapped
+promethazine hydrochloride and codeine phosphate,Promethazine Hydrochloride and Codeine Phosphate,6014,,drug,partially_mapped
+promethazine hydrochloride and dextromethophan hydrobromide,Promethazine Hydrochloride And Dextromethophan Hydrobromide,,,drug,unmapped
+promethazine hydrochloride and dextromethorphan hydrobromide,Promethazine Hydrochloride and Dextromethorphan Hydrobromide,6014,"R06AD02,R05DA09",drug,mapped
+promethazine hydrochloride and dextromethorphan hydrobromide oral,Promethazine Hydrochloride And Dextromethorphan Hydrobromide Oral,,,drug,unmapped
+promethazine hydrochloride and dextromethorphan hydrobromide oral solution,Promethazine Hydrochloride And Dextromethorphan Hydrobromide Oral Solution,,,ion,unmapped
+promethazine hydrochloride and phenylephrine hydrochloride,Promethazine Hydrochloride And Phenylephrine Hydrochloride,,,drug,unmapped
+promethazine vc,Promethazine Vc,,,drug,unmapped
+promethazine vc with codeine,Promethazine Vc With Codeine,,,drug,unmapped
+promethazine with codeine,Promethazine with Codeine,4927,D04AA10;R06AD02;R05DA04,drug,mapped
+promethegan,Promethegan,,,drug,unmapped
+prometrium,Prometrium,5994,G03DA04,drug,mapped
+propafenone,Propafenone,4932,C01BC03,drug,mapped
+propafenone hcl,Propafenone HCl,36708,C01BC03,drug,mapped
+propafenone hydrochloride,Propafenone Hydrochloride,36708,C01BC03,drug,mapped
+propantheline,Propantheline,,,drug,unmapped
+propofol,Propofol,4943,N01AX10,drug,mapped
+propofol injectable emulsion,Propofol Injectable Emulsion,4943,N01AX10,ion,mapped
+propoxyphene and acetaminophen,Propoxyphene and Acetaminophen,10100,N02AC04;N02BE01,drug,mapped
+propoxyphene napsylate and acetaminophen,Propoxyphene Napsylate and Acetaminophen,28332,N02BE01,drug,mapped
+propranolol,Propranolol,4946,C07AA05,drug,mapped
+propranolol hydrochloride,Propranolol Hydrochloride,62882,C07AA05,drug,mapped
+propylene glycol,Propylene Glycol,,,drug,unmapped
+propylthiouracil,Propylthiouracil,657298,H03BA02,drug,mapped
+proquin,Proquin,62998,J01MA02;S02AA15;S03AA07;S01AE03,drug,mapped
+protamine,Protamine,,V03AB01,drug,partially_mapped
+protherix,Protherix,6436,,drug,partially_mapped
+protonix,Protonix,4679,A02BC02,drug,mapped
+protopam chloride,Protopam Chloride,,,drug,unmapped
+protriptyline,Protriptyline,,,drug,unmapped
+protriptyline hydrochloride,Protriptyline Hydrochloride,,,drug,unmapped
+provayblue,PROVAYBLUE,6099,V03AB17;V04CG05,drug,mapped
+provera,Provera,6279,G03DA02;G03AC06,drug,mapped
+provigil,PROVIGIL,4236,N06BA07,drug,mapped
+prozac,Prozac,62857,N06AB03,drug,mapped
+pseudoephedrine,Pseudoephedrine,7028,R01BA02,drug,mapped
+pulmicort,PULMICORT,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,drug,mapped
+pulmicort flexhaler,PULMICORT FLEXHALER,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,drug,mapped
+pulmicort respules,PULMICORT RESPULES,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,drug,mapped
+pylera,Pylera,73852571,,drug,partially_mapped
+pyrazinamide,Pyrazinamide,,,drug,unmapped
+pyridostigmine,Pyridostigmine,,,drug,unmapped
+pyridostigmine bromide,Pyridostigmine Bromide,,,drug,unmapped
+pyridoxine,Pyridoxine,1054,A11HA02,drug,mapped
+pyrimethamine,Pyrimethamine,,,drug,unmapped
+qbrelis,Qbrelis,5362119,C09AA03,drug,mapped
+qelbree,Qelbree,,,drug,unmapped
+qinlock,Qinlock,,,drug,unmapped
+qsymia,Qsymia,9848354,A08AA51,drug,mapped
+qtern,Qtern,,,drug,unmapped
+qualaquin,QUALAQUIN,16051948,P01AX02,drug,mapped
+quaternium-24,Quaternium-24,61906,,drug,partially_mapped
+qudexy,QUDEXY,5284627,N03AX11,drug,mapped
+quetiapine,Quetiapine,5002,N05AH04,drug,mapped
+quetiapine fumarate,Quetiapine fumarate,5281025,N05AH04,drug,mapped
+quinapril,Quinapril,54892,C09AA06,drug,mapped
+quinapril hydrochloride,Quinapril Hydrochloride,54891,C09AA06,drug,mapped
+quinapril hydrochloride and hydrochlorothiazide,Quinapril Hydrochloride and Hydrochlorothiazide,54891,C03AA03;C09DX03,drug,mapped
+quinapril hydrochloride/hydrochlorothiazide,QUINAPRIL HYDROCHLORIDE/HYDROCHLOROTHIAZIDE,54891,C03AA03;C09DX03,drug,mapped
+quinidine,Quinidine,441074,C01BA01,drug,mapped
+quinidine gluconate,Quinidine Gluconate,94328,C01BA01,drug,mapped
+quinidine sulfate,Quinidine Sulfate,441326,C01BA02,drug,mapped
+quinine,Quinine,,,drug,unmapped
+quinine sulfate,QUININE SULFATE,16051948,P01BA02,drug,mapped
+quinupristin,Quinupristin,,,drug,unmapped
+quizartinib,Quizartinib,,,drug,unmapped
+quviviq,Quviviq,,,drug,unmapped
+quzyttir,QUZYTTIR,55182,,drug,partially_mapped
+rabeprazole,Rabeprazole,,,drug,unmapped
+rabeprazole sodium,Rabeprazole Sodium,14720269,A02BC04,drug,mapped
+rabeprazole sodium delayed-release,rabeprazole sodium delayed-release,14720269,A02BC04,drug,mapped
+raldesy,RALDESY,62935,,drug,partially_mapped
+raloxifene,Raloxifene,,,drug,unmapped
+raloxifene hydrochloride,Raloxifene Hydrochloride,54900,G03XC01,drug,mapped
+raltegravir,Raltegravir,,,drug,unmapped
+ramelteon,Ramelteon,,,drug,unmapped
+ramipril,Ramipril,5362129,C09AA05,drug,mapped
+ramiprilat,Ramiprilat,,,drug,unmapped
+ranexa,Ranexa,,,drug,unmapped
+ranitidine,Ranitidine,3001055,A02BA02,drug,mapped
+ranitidine hydrochloride,Ranitidine Hydrochloride,3033332,A02BA02,drug,mapped
+ranolazine,Ranolazine,56959,C01EB18,drug,mapped
+rapaflo,RAPAFLO,5312125,G04CA04,drug,mapped
+rapiblyk,Rapiblyk,,,drug,unmapped
+rasagiline,Rasagiline,3052776,N04BD02,drug,mapped
+rasagiline mesylate,Rasagiline mesylate,3052775,N04BD02,drug,mapped
+rasuvo,Rasuvo,126941,L04AX03;L01BA01,drug,mapped
+ravicti,Ravicti,,,drug,unmapped
+rayaldee,Rayaldee,,,drug,unmapped
+razadyne,RAZADYNE,121587,N06DA04,drug,mapped
+reclast,Reclast,68740,M05BA08,drug,mapped
+reclipsen,Reclipsen,62957,,drug,partially_mapped
+recorlev,Recorlev,47576,J02AB02;D01AC08;G01AF11;H02CA03,drug,mapped
+regadenoson,Regadenoson,,,drug,unmapped
+reglan,REGLAN,441347,A03FA01,drug,mapped
+regorafenib,Regorafenib,11167602,L01EX05;L01XE21,drug,mapped
+relafen ds,Relafen Ds,,,drug,unmapped
+relpax,Relpax,,,drug,unmapped
+relugolix,Relugolix,10348973,L02BX04,drug,mapped
+remeron,REMERON,4205,N06AX11,drug,mapped
+remibrutinib,Remibrutinib,,,drug,unmapped
+remicade,REMICADE,,L04AB02,drug,partially_mapped
+remifentanil,Remifentanil,,,drug,unmapped
+remifentanil hydrochloride,REMIFENTANIL HYDROCHLORIDE,60814,,drug,partially_mapped
+remodulin,Remodulin,23663413,B01AC21,drug,mapped
+renese-r,Renese-R,,,drug,unmapped
+renflexis,Renflexis,,L04AB02,drug,partially_mapped
+renvela,Renvela,,V03AE03,drug,partially_mapped
+repaglinide,Repaglinide,65981,A10BX02,drug,mapped
+repotrectinib,Repotrectinib,,,drug,unmapped
+requip,REQUIP,68727,N04BC04,drug,mapped
+reserpine,Reserpine,5770,C02AA02,drug,mapped
+resmetirom,Resmetirom,,,drug,unmapped
+restoril,Restoril,,,drug,unmapped
+retapamulin,Retapamulin,6918462,D06AX13,drug,mapped
+retevmo,Retevmo,,,drug,unmapped
+revatio,Revatio,,,drug,unmapped
+revlimid,Revlimid,,,drug,unmapped
+revonto,Revonto,6604100,,drug,partially_mapped
+revuforj,Revuforj,,,drug,unmapped
+revumenib,Revumenib,,,drug,unmapped
+rexulti,Rexulti,,,drug,unmapped
+reyataz,REYATAZ,158550,J05AE08,drug,mapped
+reyvow,Reyvow,11610526,N02CC08,drug,mapped
+rezdiffra,Rezdiffra,,,drug,unmapped
+rezlidhia,Rezlidhia,,,drug,unmapped
+rezurock,Rezurock,,,drug,unmapped
+rezvoglar,Rezvoglar,,,drug,unmapped
+rezvoglar kwikpen,Rezvoglar Kwikpen,,,drug,unmapped
+rhapsido,Rhapsido,,,drug,unmapped
+rhinocort aqua,RHINOCORT AQUA,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,drug,mapped
+riabni,Riabni,,L01XC02,drug,partially_mapped
+ribavirin,Ribavirin,37542,J05AP01;J05AB04,drug,mapped
+ribociclib,Ribociclib,44631912,L01EF02,drug,mapped
+riboflavin,Riboflavin,493570,S01XA26;A11HA04,drug,mapped
+rifabutin,Rifabutin,135415564,J04AB04,drug,mapped
+rifadin iv,Rifadin IV,135398735,J04AB02,drug,mapped
+rifadin iv novaplus,Rifadin IV NOVAPLUS,135398735,J04AB02,drug,mapped
+rifampin,Rifampin,135398735,J04AB02,drug,mapped
+rifapentine,Rifapentine,,,drug,unmapped
+rifaximin,Rifaximin,,,drug,unmapped
+rilpivirine,Rilpivirine,6451164,J05AG05,drug,mapped
+riluzole,Riluzole,,,drug,unmapped
+rilzabrutinib,Rilzabrutinib,,,drug,unmapped
+rimantadine,Rimantadine,,,drug,unmapped
+rimantadine hydrochloride,Rimantadine Hydrochloride,,,drug,unmapped
+rimegepant,Rimegepant,,,drug,unmapped
+riociguat,Riociguat,,,drug,unmapped
+riomet,Riomet,14219,A10BA02,drug,mapped
+ripretinib,Ripretinib,,,drug,unmapped
+risedronate sodium,RISEDRONATE SODIUM,4194514,M05BA07,drug,mapped
+risperdal,RISPERDAL,5073,N05AX08,drug,mapped
+risperdal consta,RISPERDAL CONSTA,5073,N05AX08,drug,mapped
+risperidone,Risperidone,5073,N05AX08,drug,mapped
+ritlecitinib,Ritlecitinib,,,drug,unmapped
+ritonavir,Ritonavir,392622,J05AE03;J05AP53,drug,mapped
+rituxan,Rituxan,,L01XC02,drug,partially_mapped
+rituximab,Rituximab,,L01XC02,drug,partially_mapped
+rivaroxaban,Rivaroxaban,9875401,B01AF01,drug,mapped
+rivaroxaban granule,rivaroxaban granule,,B01AF01,drug,partially_mapped
+rivastigmine,Rivastigmine,,,drug,unmapped
+rivastigmine tartrate,Rivastigmine Tartrate,6918078,N06DA03,drug,mapped
+rivelsa,Rivelsa,5991,G03AA07;G03CA01;L02AA03,drug,mapped
+rizatriptan,Rizatriptan,5078,N02CC04,drug,mapped
+rizatriptan benzoate,Rizatriptan Benzoate,,,drug,unmapped
+rocuronium,Rocuronium,441290,M03AC09,drug,mapped
+rofecoxib,Rofecoxib,,,drug,unmapped
+roflumilast,Roflumilast,449193,R03DX07;R03DX08;D05AX06,drug,mapped
+rolapitant,Rolapitant,,,drug,unmapped
+romidepsin,Romidepsin,5352062,L01XX39;L01XH02,drug,mapped
+romvimza,Romvimza,,,drug,unmapped
+ropinirole,Ropinirole,5095,N04BC04,drug,mapped
+ropinirole hydrochloride,Ropinirole Hydrochloride,68727,N04BC04,drug,mapped
+ropivacaine,Ropivacaine,,,drug,unmapped
+ropivacaine hydrochloride,Ropivacaine Hydrochloride,,,drug,unmapped
+rosiglitazone,Rosiglitazone,77999,A10BG02,drug,mapped
+rosuvastain calcium,Rosuvastain Calcium,,,drug,unmapped
+rosuvastatin,Rosuvastatin,446157,C10AA07,drug,mapped
+rosuvastatin calcium,Rosuvastatin Calcium,5282455,C10AA07,drug,mapped
+rosuvstatin,rosuvstatin,,C10AA07,drug,partially_mapped
+rosyrah,Rosyrah,5991,G03AA07;G03CA01;L02AA03,drug,mapped
+rowasa,Rowasa,,,drug,unmapped
+roxicodone,Roxicodone,5462350,N02AA05,drug,mapped
+roxithromycin,Roxithromycin,,,drug,unmapped
+roxybond,RoxyBond,5462350,,drug,partially_mapped
+rozerem,Rozerem,,,drug,unmapped
+rubraca,Rubraca,,,drug,unmapped
+rufinamide,Rufinamide,129228,N03AF03,drug,mapped
+rukobia,Rukobia,,,drug,unmapped
+ruxience,Ruxience,,L01XC02,drug,partially_mapped
+ruxolitinib,Ruxolitinib,,,drug,unmapped
+ryanodex,RYANODEX,6604100,M03GA01,drug,mapped
+rybelsus,Rybelsus,,,drug,unmapped
+rydapt,RYDAPT,9829523,L01EX10,drug,mapped
+rykindo,Rykindo,,,drug,unmapped
+rytary,Rytary,,,drug,unmapped
+sacubitril,Sacubitril,,,drug,unmapped
+sacubitril and valsartan,Sacubitril And Valsartan,,,drug,unmapped
+safyral,Safyral,135616809,,drug,partially_mapped
+salicylic acid,Salicylic acid,338,D01AE12;S01BC08,drug,mapped
+salicylic acid 6 percent,Salicylic Acid 6 percent,338,D01AE12;S01BC08,drug,mapped
+salmeterol,Salmeterol,5152,R03AC12,drug,mapped
+salmon calcitonin,Salmon Calcitonin,,,drug,unmapped
+salsalate,Salsalate,,,drug,unmapped
+saluron,Saluron,,,drug,unmapped
+salvax,Salvax,338,D01AE12;S01BC08,drug,mapped
+salycim,SALYCIM,338,D01AE12;S01BC08,drug,mapped
+samidorphan,Samidorphan,,,drug,unmapped
+samsca,SAMSCA,443894,C03XA01,drug,mapped
+sancuso,Sancuso,5284566,A04AA02,drug,mapped
+sandostatin,Sandostatin,155804637,H01CB02,drug,mapped
+sandostatin lar depot,Sandostatin LAR Depot,155804637,H01CB02,drug,mapped
+saphris,Saphris,,,drug,unmapped
+saquinavir,Saquinavir,441243,J05AE01,drug,mapped
+sarilumab,Sarilumab,,L04AC14,drug,partially_mapped
+savaysa,SAVAYSA,25022378,B01AF03,drug,mapped
+savella,SAVELLA,163701,,drug,partially_mapped
+saxagliptin,Saxagliptin,,,drug,unmapped
+saxagliptin and metformin,Saxagliptin and Metformin,11243969,A10BH03;A10BA02,drug,mapped
+saxagliptin and metformin hydrochloride,Saxagliptin and Metformin Hydrochloride,11243969,A10BH03,drug,mapped
+scandonest plain,Scandonest Plain,,,drug,unmapped
+scemblix,SCEMBLIX,133082086,L01EA06,drug,mapped
+scopolamine,Scopolamine,,,drug,unmapped
+sdamlo,Sdamlo,60496,,drug,partially_mapped
+seasonique,Seasonique,,G03AA07,drug,partially_mapped
+sebetralstat,Sebetralstat,,,drug,unmapped
+secobarbital,Secobarbital,,,drug,unmapped
+secuado,Secuado,,,drug,unmapped
+seladelpar,Seladelpar,,,drug,unmapped
+selegiline,Selegiline,,,drug,unmapped
+selenium sulfide,Selenium Sulfide,,,drug,unmapped
+selexipag,Selexipag,,,drug,unmapped
+semglee,Semglee,,,drug,unmapped
+sensipar,Sensipar,156418,H05BX01,drug,mapped
+sensorcaine,Sensorcaine,,,drug,unmapped
+sensorcaine mpf,Sensorcaine Mpf,,,drug,unmapped
+sentraflox am-10,Sentraflox AM-10,305,,drug,partially_mapped
+sentrazolpidem pm-5,Sentrazolpidem PM-5,441338,,drug,partially_mapped
+sephience,Sephience,,,drug,unmapped
+septocaine,Septocaine,,,drug,unmapped
+septocaine and epinephrine,Septocaine and Epinephrine,32170,N01BB58;N01BB08;C01CA24;A01AD01;B02BC09;S01EA01;R03AA01;R01AA14,drug,mapped
+serevent,SEREVENT,,R03AC12,drug,partially_mapped
+seroquel,SEROQUEL,5002,N05AH04,drug,mapped
+serostim,Serostim,,H01AC01,drug,partially_mapped
+serotonin,Serotonin,5202,,drug,partially_mapped
+sertraline,Sertraline,68617,N06AB06,drug,mapped
+sertraline hcl,sertraline HCl,63009,N06AB06,drug,mapped
+sertraline hydrochloride,Sertraline Hydrochloride,63009,N06AB06,drug,mapped
+sevabertinib,Sevabertinib,,,drug,unmapped
+sevelamer,Sevelamer,,V03AE03,drug,partially_mapped
+sevelamer carbonate for oral suspension,Sevelamer Carbonate for Oral Suspension,,V03AE02,ion,partially_mapped
+sevoflurane,Sevoflurane,5206,N01AB08,drug,mapped
+"sevoflurane, (volatile for inhalation)","Sevoflurane, (Volatile for Inhalation)",5206,N01AB08,ion,mapped
+seysara,Seysara,71296095,,drug,partially_mapped
+sezaby,Sezaby,,,drug,unmapped
+sfrowasa,Sfrowasa,,,drug,unmapped
+sharobel,SHAROBEL,6230,G03FA01;G03DC02;G03AC01,drug,mapped
+signifor lar,Signifor LAR,11982961,H01CB04,drug,mapped
+siklos,Siklos,,,drug,unmapped
+sildenafil,Sildenafil,135398744,G04BE03,drug,mapped
+sildenafil citrate,Sildenafil Citrate,135413523,G04BE03,drug,mapped
+silenor,Silenor,6419921,N06AA12,drug,mapped
+silicon dioxide,Silicon Dioxide,,,drug,unmapped
+silodosin,Silodosin,5312125,G04CA04,drug,mapped
+simbrinza,Simbrinza,,,drug,unmapped
+simcor,Simcor,9893536,,drug,partially_mapped
+simeprevir,Simeprevir,,,drug,unmapped
+simponi aria,SIMPONI ARIA,,L04AB06,drug,partially_mapped
+simvastatin,Simvastatin,54454,C10AA01,drug,mapped
+singulair,SINGULAIR,23663996,R03DC03,drug,mapped
+siponimod,Siponimod,,,drug,unmapped
+sirolimus,Sirolimus,5284616,L04AA10;S01XA23;L01EG04;L04AH01,drug,mapped
+sirturo,Sirturo,,,drug,unmapped
+sitagliptin,Sitagliptin,4369359,A10BH01,drug,mapped
+sitagliptin and metformin hydrochloride,Sitagliptin and Metformin Hydrochloride,4369359,A10BH01,drug,mapped
+skyclarys,Skyclarys,,,drug,unmapped
+slynd,Slynd,,,drug,unmapped
+sn-38,Sn-38,,,drug,unmapped
+soaanz,SOAANZ,41781,C03CA04,drug,mapped
+sodium ascorbate,Sodium Ascorbate,,,drug,unmapped
+sodium aurothiomalate,Sodium Aurothiomalate,,,drug,unmapped
+sodium bicarbonate,Sodium bicarbonate,516892,B05CB04;B05XA02,drug,mapped
+sodium chloride,Sodium chloride,5234,S01XA03;A12CA01;B05CB01;B05XA03,drug,mapped
+sodium diuril,Sodium Diuril,,,drug,unmapped
+sodium oxybate,Sodium oxybate,23663870,N07XX04;B05XA02;N01AX11,drug,mapped
+"sodium picosulfate, magnesium oxide and anhydrous citric acid","Sodium Picosulfate, Magnesium Oxide And Anhydrous Citric Acid",,,drug,unmapped
+sodium sulfate,Sodium Sulfate,,,drug,unmapped
+"sodium sulfate, potassium sulfate and magnesium sulfate","SODIUM SULFATE, POTASSIUM SULFATE AND MAGNESIUM SULFATE",24436,A12CA02;A06AD13;A06AD04;V04CC02;A12CC02;D11AX05;B05XA05,drug,mapped
+"sodium sulfate, potassium sulfate and magnesium sulfate oral","Sodium Sulfate, Potassium Sulfate and Magnesium Sulfate Oral",24436,A12CA02;A06AD13,drug,mapped
+"sodium sulfate, potassium sulfate, and magnesium sulfate","sodium sulfate, potassium sulfate, and magnesium sulfate",24436,A12CA02;A06AD13;A06AD04;V04CC02;A12CC02;D11AX05;B05XA05,drug,mapped
+"sodium sulfate, potassium sulfate, and magnesium sulfate bowel prep kit","Sodium Sulfate, Potassium Sulfate, and Magnesium Sulfate Bowel Prep kit",24436,A12CA02;A06AD13,drug,mapped
+"sodium sulfate, potassium sulfate, magnesium sulfate","SODIUM SULFATE, POTASSIUM SULFATE, MAGNESIUM SULFATE",24436,A12CA02;A06AD13;A06AD04;V04CC02;A12CC02;D11AX05;B05XA05,drug,mapped
+sofosbuvir,Sofosbuvir,45375808,J05AX15;J05AP08,drug,mapped
+sofosbuvir and velpatasvir,Sofosbuvir and Velpatasvir,45375808,J05AX15;J05AP08,drug,mapped
+sogroya,SOGROYA,129894493,H01AC07,drug,mapped
+sohonos,SOHONOS,10295295,M09AX11,drug,mapped
+sojourn,Sojourn,5206,N01AB08,drug,mapped
+solifenacin,Solifenacin,,,drug,unmapped
+solifenacin succinate,Solifenacin Succinate,216457,G04BD08,drug,mapped
+soliqua 100/33,Soliqua 100/33,,"A10AE04, A10BJ07",drug,partially_mapped
+solodyn,Solodyn,54685925,J01AA08,drug,mapped
+soltamox,Soltamox,,,drug,unmapped
+solu-cortef,Solu-Cortef,23694214,H02AB09,drug,mapped
+solu-medrol,SOLU-MEDROL,23680530,H02AB04,drug,mapped
+soma,Soma,2576,M03BA02,drug,mapped
+somatostatin,Somatostatin,16129706,H01CB01,drug,mapped
+somatotropin,Somatotropin,,H01AC01,drug,partially_mapped
+somatuline depot,SOMATULINE DEPOT,6918010,H01CB03,drug,mapped
+sorafenib,Sorafenib,,,drug,unmapped
+sorafenib tosylate,Sorafenib Tosylate,,,drug,unmapped
+sorbitan tristearate,Sorbitan tristearate,15181202,,drug,partially_mapped
+sorbitol,Sorbitol,,,drug,unmapped
+sotagliflozin,Sotagliflozin,,,drug,unmapped
+sotalol,Sotalol,5253,C07AA07,drug,mapped
+sotalol hydrochloride,SOTALOL HYDROCHLORIDE,66245,C07AA07,drug,mapped
+sotret,Sotret,5282379,D10BA01;D10AD04,drug,mapped
+sotylize,SOTYLIZE,66245,,drug,partially_mapped
+sovaldi,Sovaldi,45375808,J05AX15;J05AP08,drug,mapped
+sovaldi access,Sovaldi Access,45375808,J05AX15;J05AP08,drug,mapped
+sovuna,Sovuna,,,drug,unmapped
+sparfloxacin,Sparfloxacin,,,drug,unmapped
+sparsentan,Sparsentan,,,drug,unmapped
+spironolactone,Spironolactone,5833,C03DA01,drug,mapped
+spironolactone and hydrochlorothiazide,Spironolactone and Hydrochlorothiazide,5833,C03DA01;C03AA03;C09DX03,drug,mapped
+sporanox,Sporanox,,,drug,unmapped
+spravato,Spravato,,,drug,unmapped
+sprintec,Sprintec,9571023,,drug,partially_mapped
+sprix,SPRIX,84003,M01AB15,drug,mapped
+sprycel,SPRYCEL,3062316,L01EA02;L01XE06,drug,mapped
+sronyx,Sronyx,,,drug,unmapped
+sski,Sski,,,drug,unmapped
+st. john's wort,St. John's Wort,,N06AX25,drug,partially_mapped
+st.john's wort,St.John's Wort,,N06AX25,drug,partially_mapped
+st.john’s wort,St.John’s wort,,N06AX25,drug,partially_mapped
+stalevo,Stalevo,,,drug,unmapped
+stanozolol,Stanozolol,,,drug,unmapped
+stavudine,Stavudine,,,drug,unmapped
+staxyn,Staxyn,135438569,G04BE09,drug,mapped
+steglatro,Steglatro,,,drug,unmapped
+stiolto respimat,Stiolto Respimat,16046056,R03AL05,drug,mapped
+stivarga,Stivarga,,,drug,unmapped
+strattera,STRATTERA,54840,N06BA09,drug,mapped
+streptokinase,Streptokinase,,B01AD01,drug,partially_mapped
+streptomycin,Streptomycin,19649,J01GA01;A07AA04,drug,mapped
+stribild,Stribild,12043008,J05AR09,drug,mapped
+stribild access,Stribild Access,12043008,J05AR09,drug,mapped
+striverdi respimat,Striverdi Respimat,11711522,,drug,partially_mapped
+stromectol,STROMECTOL,6321424,,drug,partially_mapped
+sublocade,SUBLOCADE,644073,N07BC01;N02AE01,drug,mapped
+suboxone,Suboxone,,N07BC51,drug,partially_mapped
+subsys,SUBSYS,3345,N02AB03;N01AH01,drug,mapped
+succinylcholine,Succinylcholine,,,drug,unmapped
+sufentanil,Sufentanil,,,drug,unmapped
+sufentanil citrate,Sufentanil Citrate,65494,,drug,partially_mapped
+sular,Sular,,,drug,unmapped
+sulbactam,Sulbactam,130313,J01CG01,drug,mapped
+sulfamethizole,Sulfamethizole,,,drug,unmapped
+sulfamethoxazole,Sulfamethoxazole,5329,J01EC01;J01EE01,drug,mapped
+sulfamethoxazole and trimethoprim,SULFAMETHOXAZOLE and TRIMETHOPRIM,5329,J01EC01;J01EE01;J01EA01,drug,mapped
+sulfamethoxazole and trimethoprim ds,Sulfamethoxazole and Trimethoprim DS,5329,J01EC01;J01EE01,drug,mapped
+sulfaphenazole,Sulfaphenazole,,,drug,unmapped
+sulfasalazine,Sulfasalazine,,,drug,unmapped
+sulfate ion,Sulfate ion,1117,,ion,partially_mapped
+sulfatrim,SULFATRIM,,J01EE01,drug,partially_mapped
+sulfinpyrazone,Sulfinpyrazone,,,drug,unmapped
+sulfisoxazole,Sulfisoxazole,,,drug,unmapped
+sulindac,Sulindac,1548887,M01AB02,drug,mapped
+sumansetron,Sumansetron,68647,,drug,partially_mapped
+sumatriptan,Sumatriptan,5358,N02CC01,drug,mapped
+sumatriptan and naproxen sodium,Sumatriptan and Naproxen Sodium,5358,N02CC01,drug,mapped
+sumatriptan succinate,Sumatriptan Succinate,59772,N02CC01,drug,mapped
+sumatriptan succinate and naproxen sodium,Sumatriptan Succinate and Naproxen Sodium,59772,N02CC53,drug,mapped
+sunitinib,Sunitinib,,,drug,unmapped
+sunitinib malate,Sunitinib Malate,,,drug,unmapped
+sunlenca,Sunlenca,,,drug,unmapped
+suprax,SUPRAX,5362065,J01DD08,drug,mapped
+sustiva,Sustiva,,,drug,unmapped
+sustol,Sustol,,,drug,unmapped
+sutent,Sutent,,,drug,unmapped
+suvorexant,Suvorexant,,,drug,unmapped
+suzetrigine,Suzetrigine,,,drug,unmapped
+syeda,Syeda,147740,,drug,partially_mapped
+symbicort,SYMBICORT,,R03AK07,drug,partially_mapped
+symdeko,SYMDEKO,46199646,,drug,partially_mapped
+symfi,Symfi,,,drug,unmapped
+symfi lo,Symfi Lo,,,drug,unmapped
+symjepi,Symjepi,,,drug,unmapped
+symlinpen,SymlinPen,118984456,A10BX03,drug,mapped
+sympazan,SYMPAZAN,2789,N05BA09,drug,mapped
+syndros,Syndros,,,drug,unmapped
+synjardy,Synjardy,"11949646, 4091","A10BK03, A10BA02",drug,mapped
+synthetic camphor,Synthetic Camphor,,,drug,unmapped
+synthroid,Synthroid,23666112,H03AA01,drug,mapped
+tabrecta,Tabrecta,,,drug,unmapped
+tacrine,Tacrine,,,drug,unmapped
+tacrolimus,Tacrolimus,445643,L04AD02;D11AH01;D11AX14,drug,mapped
+tadalafil,Tadalafil,110635,G04BE08,drug,mapped
+tadliq,Tadliq,,,drug,unmapped
+tafamidis,Tafamidis,11001318,N07XX08,drug,mapped
+tagrisso,Tagrisso,,,drug,unmapped
+takhzyro,TAKHZYRO,,B06AC16,drug,partially_mapped
+talazoparib,Talazoparib,,,drug,unmapped
+taletrectinib,Taletrectinib,,,drug,unmapped
+talzenna,Talzenna,,,drug,unmapped
+tamiflu,Tamiflu,,,drug,unmapped
+tamoxifen,Tamoxifen,,,drug,unmapped
+tamoxifen citrate,Tamoxifen Citrate,2733525,L02BA01,drug,mapped
+tamsulosin,Tamsulosin,,,drug,unmapped
+tamsulosin hydrochloride,Tamsulosin Hydrochloride,,,drug,unmapped
+tapentadol,Tapentadol,,,drug,unmapped
+tarceva,Tarceva,,,drug,unmapped
+targretin,Targretin,,,drug,unmapped
+tarina 24 fe,TARINA 24 FE,6433164,B03AA02,drug,mapped
+tarka,Tarka,2520,C08DA01,drug,mapped
+tarpeyo,Tarpeyo,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,drug,mapped
+tascenso odt,TASCENSO ODT,157010667,,drug,partially_mapped
+tasimelteon,Tasimelteon,,,drug,unmapped
+tavneos,Tavneos,,,drug,unmapped
+tazarotene,Tazarotene,5381,D05AX05,drug,mapped
+tazemetostat,Tazemetostat,,,drug,unmapped
+tazicef,Tazicef,,,drug,unmapped
+tazobactam,Tazobactam,,,drug,unmapped
+tazorac,TAZORAC,5381,D05AX05,drug,mapped
+tazverik,Tazverik,,,drug,unmapped
+tekturna,Tekturna,6918427,C09XA02,drug,mapped
+tekturna hct,Tekturna HCT,56841573,C09XA52,drug,mapped
+telaprevir,Telaprevir,3010818,J05AP02,drug,mapped
+telavancin,Telavancin,,,drug,unmapped
+telithromycin,Telithromycin,3002190,J01FA15,drug,mapped
+telmisartan,Telmisartan,65999,C09CA07;C09DB04,drug,mapped
+telmisartan and amlodipine,Telmisartan and Amlodipine,65999,C09CA07;C09DB04;C08CA01,drug,mapped
+telmisartan and hydrochlorothiazide,Telmisartan and Hydrochlorothiazide,65999,C09CA07;C09DB04;C03AA03;C09DX03,drug,mapped
+telotristat,Telotristat,,,drug,unmapped
+telotristat ethyl,Telotristat Ethyl,,,drug,unmapped
+temazepam,Temazepam,5391,N05CD07,drug,mapped
+tembexa,Tembexa,483477,J05AB17,drug,mapped
+temodar,TEMODAR,5394,L01AX03,drug,mapped
+temozolomide,Temozolomide,5394,L01AX03,drug,mapped
+temsavir,Temsavir,,,drug,unmapped
+temsirolimus,Temsirolimus,,,drug,unmapped
+tenapanor,Tenapanor,,,drug,unmapped
+tencon,Tencon,,,drug,unmapped
+tenex,Tenex,,,drug,unmapped
+teniposide,Teniposide,,,drug,unmapped
+tenofovir,Tenofovir,464205,J05AF07,drug,mapped
+tenofovir alafenamide,Tenofovir Alafenamide,,,drug,unmapped
+tenofovir disoproxil,Tenofovir disoproxil,5481350,J05AF07;J05AF13,drug,mapped
+tenofovir disoproxil fumarate,Tenofovir Disoproxil Fumarate,,,drug,unmapped
+tenormin,Tenormin,,,drug,unmapped
+tepylute,Tepylute,,,drug,unmapped
+terazosin,Terazosin,,,drug,unmapped
+terbinafine,Terbinafine,1549008,D01AE15;D01BA02,drug,mapped
+terbinafine hydochloride,Terbinafine Hydochloride,5282481,,drug,partially_mapped
+terbinafine hydrochloride,Terbinafine Hydrochloride,5282481,D01AE02,drug,mapped
+terbutaline,Terbutaline,,,drug,unmapped
+terbutaline sulfate,Terbutaline Sulfate,,,drug,unmapped
+terfenadine,Terfenadine,,,drug,unmapped
+teriflunomide,Teriflunomide,54684141,L04AA31;L04AK02,drug,mapped
+terrell,Terrell,,,drug,unmapped
+testim,Testim,6013,G03BA03,drug,mapped
+testosterone,Testosterone,6013,G03BA03,drug,mapped
+"testosterone gel, 1%","Testosterone Gel, 1%",6013,G03BA03,drug,mapped
+tetrabenazine,Tetrabenazine,,,drug,unmapped
+tetracaine,Tetracaine,,,drug,unmapped
+tetracycline,Tetracycline,,,drug,unmapped
+tetraferric tricitrate decahydrate,Tetraferric tricitrate decahydrate,90478690,,drug,partially_mapped
+teveten hct,Teveten HCT,56841546,C09DA08,drug,mapped
+tezacaftor,Tezacaftor,,,drug,unmapped
+tezruly,Tezruly,,,drug,unmapped
+thalidomide,Thalidomide,,,drug,unmapped
+thalitone,Thalitone,,,drug,unmapped
+thalomid,Thalomid,5426,L04AX02,drug,mapped
+theo-24,Theo-24,2153,R03DA04,drug,mapped
+theophylline,Theophylline,2153,R03DA04,drug,mapped
+thiabendazole,Thiabendazole,,,drug,unmapped
+thiamine,Thiamine,1130,A11DA01,drug,mapped
+thioridazine,Thioridazine,,,drug,unmapped
+thioridazine hydrochloride,Thioridazine Hydrochloride,66062,N05AC02,drug,mapped
+thiotepa,Thiotepa,,,drug,unmapped
+thiothixene,Thiothixene,,,drug,unmapped
+thymidine monophosphate,Thymidine Monophosphate,,,drug,unmapped
+thyquidity,Thyquidity,,,drug,unmapped
+"thyroid, porcine","Thyroid, porcine",23670461,,drug,partially_mapped
+tiadylt er,TIADYLT ER,62920,,drug,partially_mapped
+tiagabine,Tiagabine,,,drug,unmapped
+tiagabine hydrochloride,Tiagabine Hydrochloride,,,drug,unmapped
+ticagrelor,Ticagrelor,9871419,B01AC24,drug,mapped
+ticarcillin,Ticarcillin,,,drug,unmapped
+ticlopidine,Ticlopidine,,,drug,unmapped
+ticlopidine hydrochloride,Ticlopidine Hydrochloride,65335,B01AC05,drug,mapped
+tigecycline,Tigecycline,54686904,J01AA12,drug,mapped
+tiglutik,Tiglutik,,,drug,unmapped
+tikosyn,Tikosyn,71329,C01BD04,drug,mapped
+timolol,Timolol,33624,S01ED01;C07AA06,drug,mapped
+timolol gfs,Timolol GFS,5281056,S01ED01,drug,mapped
+timolol hemihydrate,Timolol hemihydrate,62933,S01ED01,drug,mapped
+timolol maleate,Timolol Maleate,5281056,S01ED01,drug,mapped
+timolol maleate ophthalmic gel forming solution,timolol maleate ophthalmic gel forming solution,5281056,S01ED01,ion,mapped
+timolol maleate ophthalmic gel forming solution 0.5%,Timolol Maleate Ophthalmic Gel Forming Solution 0.5%,,S01ED01,ion,partially_mapped
+"timolol maleate ophthalmic gel forming solution, 0.25%","Timolol Maleate Ophthalmic Gel Forming Solution, 0.25%",5281056,S01ED01,ion,mapped
+timoptic,Timoptic,5281056,S01ED01,drug,mapped
+timoptic-xe,Timoptic-XE,5281056,S01ED01,drug,mapped
+tindamax,Tindamax,5479,J01XD02;P01AB02;G01AF21,drug,mapped
+tindazole,Tindazole,5479,J01XD02;P01AB02;G01AF21,drug,mapped
+tinidazole,Tinidazole,5479,J01XD02;P01AB02;G01AF21,drug,mapped
+tipranavir,Tipranavir,54682461,J05AE09,drug,mapped
+tirofiban,Tirofiban,,,drug,unmapped
+tirosint,Tirosint,,,drug,unmapped
+tivicay,Tivicay,,,drug,unmapped
+tivicay pd,Tivicay Pd,,,drug,unmapped
+tivozanib,Tivozanib,,,drug,unmapped
+tizanidine,Tizanidine,5487,M03BX02,drug,mapped
+tizanidine hcl,Tizanidine Hcl,,,drug,unmapped
+tizanidine hydrochloride,TIZANIDINE HYDROCHLORIDE,114869,M03BX02,drug,mapped
+tizanidne hydrochloride,Tizanidne Hydrochloride,,,drug,unmapped
+tlando,Tlando,65157,,drug,partially_mapped
+tobramycin,Tobramycin,,,drug,unmapped
+tocainide,Tocainide,,,drug,unmapped
+tocilizumab,Tocilizumab,,L04AC07,drug,partially_mapped
+tocilizumab-anoh,Tocilizumab-anoh,,L04AC07,drug,partially_mapped
+tofacitinib,Tofacitinib,,,drug,unmapped
+tofranil,Tofranil,,,drug,unmapped
+tolazamide,Tolazamide,5503,A10BB05,drug,mapped
+tolbutamide,Tolbutamide,,,drug,unmapped
+tolcapone,Tolcapone,,,drug,unmapped
+tolectin,Tolectin,5509,M01AB03;M02AA21,drug,mapped
+tolevamer,Tolevamer,58817179,,drug,partially_mapped
+tolinase,Tolinase,5503,A10BB05,drug,mapped
+tolmetin,Tolmetin,,,drug,unmapped
+tolmetin sodium,TOLMETIN SODIUM,23665411,,drug,partially_mapped
+tolsura,Tolsura,,,drug,unmapped
+tolterodine,Tolterodine,443879,G04BD07,drug,mapped
+tolterodine tartrate,Tolterodine Tartrate,443878,,drug,partially_mapped
+tolterodine tartrate extended release,Tolterodine Tartrate Extended Release,,,drug,unmapped
+tolvaptan,Tolvaptan,216237,C03XA01,drug,mapped
+tonmya,TONMYA,22576,,drug,partially_mapped
+topamax,Topamax,5284627,N03AX11,drug,mapped
+topiramate,Topiramate,5284627,N03AX11,drug,mapped
+topotecan,Topotecan,,,drug,unmapped
+toprol,Toprol,,,drug,unmapped
+toprol xl,Toprol Xl,,,drug,unmapped
+torasemide,Torasemide,41781,C03CA04,drug,mapped
+toremifene,Toremifene,,,drug,unmapped
+toremifene citrate,toremifene citrate,3005572,L02BA02,drug,mapped
+torisel,Torisel,,,drug,unmapped
+toronova ii suik,Toronova II SUIK,84003,,drug,partially_mapped
+toronova suik,Toronova SUIK,84003,,drug,partially_mapped
+tosymra,Tosymra,,,drug,unmapped
+toujeo,Toujeo,,,drug,unmapped
+toujeo max,Toujeo Max,,,drug,unmapped
+toviaz,Toviaz,9849808,G04BD11,drug,mapped
+tovorafenib,Tovorafenib,,,drug,unmapped
+toxicology medicated collection system,Toxicology Medicated Collection System,3014024,,ion,partially_mapped
+trabectedin,Trabectedin,,,drug,unmapped
+tracleer,Tracleer,,,drug,unmapped
+tradjenta,Tradjenta,,,drug,unmapped
+tramadol,Tramadol,33741,N02AX02,drug,mapped
+tramadol hcl,Tramadol HCL,63013,N02AX02,drug,mapped
+tramadol hcl and acetaminophen,TRAMADOL HCL AND ACETAMINOPHEN,63013,N02BE01,drug,mapped
+tramadol hydrochloride,TRAMADOL HYDROCHLORIDE,63013,N02AX02,drug,mapped
+tramadol hydrochloride and acetaminophen,Tramadol Hydrochloride and Acetaminophen,63013,N02BE01,drug,mapped
+trandolapril,Trandolapril,5484727,C09AA10,drug,mapped
+trandolapril and verapamil hydrochloride,Trandolapril and Verapamil Hydrochloride,5484727,C09AA10,drug,mapped
+trandolaprilat,Trandolaprilat,,,drug,unmapped
+tranexamic acid,Tranexamic Acid,,,drug,unmapped
+tranexamic acid in sodium chloride,Tranexamic Acid In Sodium Chloride,,,drug,unmapped
+transmucosal fentanyl citrate,Transmucosal Fentanyl Citrate,,,drug,unmapped
+tranylcypromine,Tranylcypromine,5530,N06AF04,drug,mapped
+tranylcypromine sulfate,TRANYLCYPROMINE SULFATE,11473982,N06AF02,drug,mapped
+trastuzumab,Trastuzumab,,L01XC03,drug,partially_mapped
+trazodone,Trazodone,5533,N06AX05,drug,mapped
+trazodone hcl,Trazodone Hcl,,,drug,unmapped
+trazodone hydrochloride,Trazodone Hydrochloride,62935,N06AX05,drug,mapped
+trelegy ellipta,Trelegy Ellipta,,,drug,unmapped
+treosulfan,Treosulfan,,,drug,unmapped
+treprostinil,Treprostinil,6918140,B01AC21,drug,mapped
+tresiba,Tresiba,,,drug,unmapped
+tretamine,Tretamine,,,drug,unmapped
+tretinoin,Tretinoin,444795,D10AD51;D10AD01;L01XF01,drug,mapped
+trexall,Trexall,,,drug,unmapped
+treximet,Treximet,23709079,N02CC53,drug,mapped
+trezix,Trezix,56841818,,drug,partially_mapped
+tri-estarylla,Tri-Estarylla,9571023,,drug,partially_mapped
+tri-linyah,Tri-Linyah,9571023,,drug,partially_mapped
+tri-lo-marzia,TRI-LO-MARZIA,9571023,,drug,partially_mapped
+tri-lo-sprintec,Tri-Lo-Sprintec,9571023,G03AA,drug,mapped
+tri-mili,Tri-Mili,9571023,,drug,partially_mapped
+tri-nymyo,Tri-Nymyo,9571023,,drug,partially_mapped
+tri-sprintec,Tri-Sprintec,9571023,G03AA13,drug,mapped
+tri-vylibra,Tri-VyLibra,9571023,,drug,partially_mapped
+tri-vylibra lo,Tri-VyLibra Lo,9571023,,drug,partially_mapped
+triamcinolone,Triamcinolone,31307,H02AB08;D07XB02;A01AC01;C05AA12;D07AB09;R01AD11;S01BA05;R03BA06,drug,mapped
+triamcinolone acetonide,Triamcinolone Acetonide,6436,,drug,partially_mapped
+triamterene,Triamterene,5546,C03DB02,drug,mapped
+triamterene and hydrochlorothiazide,Triamterene and Hydrochlorothiazide,5546,C03DB02;C03AA03;C09DX03,drug,mapped
+triamterene hydrochlorothiazide,Triamterene Hydrochlorothiazide,,,drug,unmapped
+triazolam,Triazolam,5556,N05CD05,drug,mapped
+trichloroacetaldehyde,Trichloroacetaldehyde,6407,,drug,partially_mapped
+tricor,Tricor,3339,C10AB05,drug,mapped
+triesence,TRIESENCE,6436,,drug,partially_mapped
+triheptanoin,Triheptanoin,,,drug,unmapped
+trikafta,Trikafta,165363555,,drug,partially_mapped
+trilipix,Trilipix,11350701,C10AB11,drug,mapped
+triloan ii suik,Triloan II SUIK,6436,,drug,partially_mapped
+triloan suik,Triloan SUIK,6436,,drug,partially_mapped
+trimethobenzamide,Trimethobenzamide,,,drug,unmapped
+trimethobenzamide hydrochloride,Trimethobenzamide Hydrochloride,,,drug,unmapped
+trimethoprim,Trimethoprim,5578,J01EE01;J01EA01,drug,mapped
+trimipramine maleate,Trimipramine Maleate,,,drug,unmapped
+trinessa,TriNessa,9571023,,drug,partially_mapped
+trintellix,Trintellix,56843850,N06AX26,drug,mapped
+triumeq,Triumeq,54736666,J05AR13,drug,mapped
+trivora,Trivora,,G03AA07,drug,partially_mapped
+trizivir,TRIZIVIR,,J05AR03,drug,partially_mapped
+trodelvy,Trodelvy,,,drug,unmapped
+trokendi xr,Trokendi Xr,,,drug,unmapped
+troleandomycin,Troleandomycin,,,drug,unmapped
+tromethamine,Tromethamine,,,drug,unmapped
+trospium,Trospium,,,drug,unmapped
+trospium chloride,Trospium Chloride,5284631,G04BD07,drug,mapped
+trovafloxacin,Trovafloxacin,,,drug,unmapped
+trovan,Trovan,62960,J01MA12,drug,mapped
+trulicity,TRULICITY,,A10BJ09,drug,partially_mapped
+truqap,Truqap,,,drug,unmapped
+truxima,Truxima,,L01XC02,drug,partially_mapped
+tryptophan,Tryptophan,,,drug,unmapped
+tubocurarine,Tubocurarine,6000,M03AA02,drug,mapped
+turalio,Turalio,25151352,L01EX15,drug,mapped
+tussicaps,Tussicaps,,,drug,unmapped
+tussionex pennkinetic,Tussionex Pennkinetic,,,ion,unmapped
+twirla,Twirla,24706,G03AA07,drug,mapped
+tybost,Tybost,25151504,V03AX03;J05AR14,drug,mapped
+tydemy,Tydemy,135616809,,drug,partially_mapped
+tygacil,Tygacil,54686904,J01AA12,drug,mapped
+tykerb,TYKERB,208908,L01EH01;L01XE07,drug,mapped
+tylenol with codeine,TYLENOL with Codeine,1983,N02BE01;R05DA04,drug,mapped
+tyramine,Tyramine,,,drug,unmapped
+tyrosine,Tyrosine,,,drug,unmapped
+tyvaso,TYVASO,6918140,B01AC21,drug,mapped
+tyvaso dpi,Tyvaso DPI,6918140,B01AC21,drug,mapped
+uceris,Uceris,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,drug,mapped
+uloric,Uloric,,,drug,unmapped
+ultacan,Ultacan,,,drug,unmapped
+ultiva,Ultiva,60814,,drug,partially_mapped
+ultracet,ULTRACET,,N02AJ13,drug,partially_mapped
+ultram er,ULTRAM ER,63013,N02AX02,drug,mapped
+ultravist,Ultravist,3736,V08AB05,drug,mapped
+umeclidinium and vilanterol ellipta,Umeclidinium And Vilanterol Ellipta,,,drug,unmapped
+unasyn,UNASYN,,J01CR01,drug,partially_mapped
+undecatrex,Undecatrex,65157,,drug,partially_mapped
+unithroid,Unithroid,,,drug,unmapped
+univasc,Univasc,54889,,drug,partially_mapped
+uptravi,Uptravi,,,drug,unmapped
+urea,Urea,1176,B05BC02;D02AE01,drug,mapped
+uric acid,Uric Acid,,,drug,unmapped
+uridine,Uridine,,,drug,unmapped
+urocit-k,Urocit-K,,,drug,unmapped
+urokinase,Urokinase,,B01AD03,drug,partially_mapped
+uroxatral,Uroxatral,71764,G04CA01,drug,mapped
+uzedy,UZEDY,5073,N05AX08,drug,mapped
+vadadustat,Vadadustat,,,drug,unmapped
+vafseo,VAFSEO,23634441,B03XA08,drug,mapped
+vagifem,Vagifem,5757,G03CA03,drug,mapped
+valaciclovir,Valaciclovir,,,drug,unmapped
+valcyte,Valcyte,,,drug,unmapped
+valdecoxib,Valdecoxib,,,drug,unmapped
+valganciclovir,Valganciclovir,,,drug,unmapped
+valganciclovir hydrochloride,Valganciclovir Hydrochloride,,,drug,unmapped
+valium,Valium,,,drug,unmapped
+valproate sodium,Valproate Sodium,16760703,N03AG01,drug,mapped
+valproic,Valproic,3121,N03AG01,drug,mapped
+valproic acid,Valproic acid,3121,N03AG01,drug,mapped
+valsartan,Valsartan,60846,C09CA03,drug,mapped
+valsartan and hydrochlorothiazide,Valsartan and Hydrochlorothiazide,60846,C09CA03;C03AA03;C09DX03,drug,mapped
+valtoco,Valtoco,,,drug,unmapped
+vamorolone,Vamorolone,,,drug,unmapped
+vancomycin,Vancomycin,,,drug,unmapped
+vancomycin hydrochloride,Vancomycin Hydrochloride,,,drug,unmapped
+vandazole,Vandazole,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,drug,mapped
+vandetanib,Vandetanib,3081361,L01EX04,drug,mapped
+vanflyta,Vanflyta,,,drug,unmapped
+vaniqa,VANIQA,441361,,drug,partially_mapped
+vanrafia,Vanrafia,,,drug,unmapped
+vanzacaftor,Vanzacaftor,,,drug,unmapped
+vardenafil,Vardenafil,135400189,G04BE09,drug,mapped
+vardenafil hydrochloride,Vardenafil Hydrochloride,135438569,,drug,partially_mapped
+varubi,Varubi,10311306,A04AD14,drug,mapped
+vascepa,Vascepa,9831415,C10AX06,drug,mapped
+vasopressin,Vasopressin,,H01BA01,drug,partially_mapped
+vasostrict,Vasostrict,,,drug,unmapped
+vasovist,Vasovist,,,drug,unmapped
+vecuronium,Vecuronium,,,drug,unmapped
+velcade,Velcade,,,drug,unmapped
+veletri,Veletri,6918475,,drug,partially_mapped
+velivet,Velivet,62957,,drug,partially_mapped
+velpatasvir,Velpatasvir,67683363,,drug,partially_mapped
+velphoro,Velphoro,91663255,V03AE05,drug,mapped
+velsipity,Velsipity,,,drug,unmapped
+vemlidy,Vemlidy,,,drug,unmapped
+venetoclax,Venetoclax,,,drug,unmapped
+venexa,Venexa,135398658,B03BB01;V04CX02,drug,mapped
+venlafaxine,Venlafaxine,5656,N06AX16,drug,mapped
+venlafaxine hcl,Venlafaxine HCL,62923,N06AX16,drug,mapped
+venlafaxine hydrochloride,Venlafaxine Hydrochloride,62923,N06AX16,drug,mapped
+"venlafaxine hydrochloride, extended release","venlafaxine hydrochloride, extended release",62923,N06AX16,drug,mapped
+ventolin,Ventolin,,,drug,unmapped
+ventolin hfa,Ventolin Hfa,,,drug,unmapped
+veramyst,Veramyst,9854489,R03AK10;R01AD12;R03BA09,drug,mapped
+verapamil,Verapamil,2520,C08DA01,drug,mapped
+verapamil hydrochloride,Verapamil Hydrochloride,62969,C08DA01,drug,mapped
+verelan pm,VERELAN PM,62969,C08DA01,drug,mapped
+versacloz,Versacloz,,,drug,unmapped
+verzenio,Verzenio,,,drug,unmapped
+vesicare,VESIcare,216457,G04BD08,drug,mapped
+vestura,Vestura,147740,,drug,partially_mapped
+vfend,VFEND,71616,J02AC03,drug,mapped
+viagra,Viagra,135413523,G04BE03,drug,mapped
+vibativ,Vibativ,9812715,J01XA03,drug,mapped
+vicoprofen,Vicoprofen,,,drug,unmapped
+victoza,Victoza,,,drug,unmapped
+vigabatrin,Vigabatrin,,,drug,unmapped
+vijoice,Vijoice,,,drug,unmapped
+vilanterol,Vilanterol,,,drug,unmapped
+vilazodone,Vilazodone,,,drug,unmapped
+vilazodone hydrochloride,Vilazodone Hydrochloride,6918313,N06AX21,drug,mapped
+viloxazine,Viloxazine,,,drug,unmapped
+vimovo,VIMOVO,,M01AE52,drug,partially_mapped
+vimpat,Vimpat,219078,N03AX18,drug,mapped
+vimseltinib,Vimseltinib,,,drug,unmapped
+vinblastine,Vinblastine,,,drug,unmapped
+vincristine,Vincristine,,,drug,unmapped
+vincristine sulfate,VinCRIStine Sulfate,249332,L01CA02,drug,mapped
+viracept,Viracept,64143,J05AE04,drug,mapped
+viramune,Viramune,4463,J05AG01,drug,mapped
+viread,Viread,,,drug,unmapped
+vitamin a,Vitamin A,,,drug,unmapped
+vitamin d,Vitamin D,"52,807,955,280,794",,drug,partially_mapped
+vitamin e,Vitamin E,,,drug,unmapped
+vitranol,Vitranol,135398658,B03BB01;V04CX02,drug,mapped
+vitrexyl,Vitrexyl,135398658,B03BB01;V04CX02,drug,mapped
+vivacaine,Vivacaine,,,drug,unmapped
+vivelle-dot,Vivelle-Dot,5757,G03CA03,drug,mapped
+vivjoa,Vivjoa,,,drug,unmapped
+vivlodex,Vivlodex,54677470,M01AC06,drug,mapped
+voclosporin,Voclosporin,,,drug,unmapped
+vogelxo,Vogelxo,6013,G03BA03,drug,mapped
+voltaren,VOLTAREN,5018304,M01AB05,drug,mapped
+vonjo,Vonjo,,,drug,unmapped
+vonoprazan,Vonoprazan,15981397,A02BC08,drug,mapped
+voquezna,Voquezna,,,drug,unmapped
+voraxaze,Voraxaze,,V03AB31,drug,partially_mapped
+voriconazole,Voriconazole,71616,J02AC03,drug,mapped
+vortioxetine,Vortioxetine,,,drug,unmapped
+vosevi,Vosevi,129011857,,drug,partially_mapped
+votrient,Votrient,,,drug,unmapped
+voxelotor,Voxelotor,,,drug,unmapped
+voxilaprevir,Voxilaprevir,,,drug,unmapped
+voydeya,Voydeya,,,drug,unmapped
+vusion,VUSION,4189,D01AC02;S02AA13;G01AF04;J02AB01;A07AC01;A01AB09,ion,mapped
+vyleesi,Vyleesi,,,drug,unmapped
+vylibra,VyLibra,9571023,,drug,partially_mapped
+vyndaqel,Vyndaqel,,,drug,unmapped
+vytorin,VYTORIN,9832423,C10BA02,drug,mapped
+vyvanse,Vyvanse,11597697,N06BA12,drug,mapped
+wakix,Wakix,,,drug,unmapped
+warfarin,Warfarin,54678486,B01AA03,drug,mapped
+warfarin sodium,Warfarin Sodium,16204922,B01AA03,drug,mapped
+water,Water,,,chemical,unmapped
+wayrilz,Wayrilz,,,drug,unmapped
+wegovy,WEGOVY,56843331,A10BJ06,drug,mapped
+welchol,Welchol,,C10AC06,drug,partially_mapped
+welireg,Welireg,,,drug,unmapped
+wellbutrin,Wellbutrin,,,drug,unmapped
+wixela inhub,Wixela Inhub,56841124,R03AK06,drug,mapped
+xadago,Xadago,131682,N04BD03,drug,mapped
+xalkori,Xalkori,11626560,L01ED01;L01XE16,drug,mapped
+xanax,Xanax,2118,N05BA12,drug,mapped
+xanthine,Xanthine,1188,,drug,partially_mapped
+xarelto,Xarelto,9875401,B01AF01,drug,mapped
+xatmep,Xatmep,126941,L04AX03;L01BA01,drug,mapped
+xcopri,Xcopri,,,drug,unmapped
+xeljanz,XELJANZ,10174505,L04AA29,drug,mapped
+xeloda,Xeloda,60953,L01BC06,drug,mapped
+xelstrym,XELSTRYM,5826,N06BA02,drug,mapped
+xenazine,Xenazine,,,drug,unmapped
+xenical,Xenical,3034010,A08AB01,drug,mapped
+xenleta,Xenleta,86346053,J01XX08,drug,mapped
+xerava,Xerava,,,drug,unmapped
+xermelo,Xermelo,,,drug,unmapped
+xhance,XHANCE,444036,R03AK06,drug,mapped
+xifaxan,XIFAXAN,6436173,A07AA11;D06AX11,drug,mapped
+xifyrm,Xifyrm,,,drug,unmapped
+xigduo,XIGDUO,85470863,A10BD15,drug,mapped
+xodol,Xodol,,,drug,unmapped
+xolremdi,Xolremdi,,,drug,unmapped
+xopenex,Xopenex,,,drug,unmapped
+xopenex hfa,Xopenex Hfa,,,drug,unmapped
+xospata,Xospata,,,drug,unmapped
+xphozah 10 mg,Xphozah 10 Mg,,,drug,unmapped
+xromi,Xromi,,,drug,unmapped
+xtampza,XTAMPZA,5284603,N02AA05,drug,mapped
+xtandi,Xtandi,,,drug,unmapped
+xulane,XULANE,44151751,,drug,partially_mapped
+xylocaine,Xylocaine,,,drug,unmapped
+xyosted,XYOSTED,9416,,drug,partially_mapped
+xyrem,Xyrem,,,drug,unmapped
+xyzal,Xyzal,,,drug,unmapped
+yargesa,Yargesa,51634,A16AX06,drug,mapped
+yasmin,Yasmin,147740,G03AA12,drug,mapped
+yaz,Yaz,,G03AA12,drug,partially_mapped
+yeztugo,Yeztugo,,,drug,unmapped
+yondelis,Yondelis,,,drug,unmapped
+yonsa,Yonsa,,,drug,unmapped
+yosprala,Yosprala,16099592,"B01AC06, A02BC01",drug,mapped
+yupelri,Yupelri,,,drug,unmapped
+yusimry,YUSIMRY,,L04AB04,drug,partially_mapped
+yutrepia,Yutrepia,,,drug,unmapped
+zafemy,ZAFEMY,44151751,,drug,partially_mapped
+zafirlukast,Zafirlukast,5717,R03DC01,drug,mapped
+zaleplon,Zaleplon,5719,N05CF03,drug,mapped
+zanaflex,Zanaflex,114869,M03BX02,drug,mapped
+zantac,ZANTAC,47909,A02BA02,drug,mapped
+zanubrutinib,Zanubrutinib,,,drug,unmapped
+zarah,Zarah,147740,,drug,partially_mapped
+zaroxolyn,Zaroxolyn,,,drug,unmapped
+zavegepant,Zavegepant,,,drug,unmapped
+zavesca,Zavesca,51634,A16AX06,drug,mapped
+zavzpret,Zavzpret,,,drug,unmapped
+zegerid,Zegerid,4594,A02BC01,drug,mapped
+zegerid with magnesium hydroxide,Zegerid with Magnesium Hydroxide,4594,A02BC01;G04BX01;A02AA04,drug,mapped
+zelapar,ZELAPAR,26758,N04BD01,drug,mapped
+zelboraf,Zelboraf,,,drug,unmapped
+zembrace symtouch,Zembrace Symtouch,,,drug,unmapped
+zenatane,ZENATANE,5282379,D10BA01;D10AD04,drug,mapped
+zenchent,Zenchent,,,drug,unmapped
+zenzedi,Zenzedi,5825,N06BA02,drug,mapped
+zepatier,ZEPATIER,91669168,J05AP54,drug,mapped
+zepbound,Zepbound,,,drug,unmapped
+zeposia,Zeposia,,,drug,unmapped
+zepzelca,Zepzelca,,,drug,unmapped
+zestril,Zestril,5362119,C09AA03,drug,mapped
+zetia,Zetia,150311,C10AX09,drug,mapped
+ziagen,ZIAGEN,441300,J05AF06,drug,mapped
+ziclopro,Ziclopro,5018304,,drug,partially_mapped
+ziconotide,Ziconotide,,,drug,unmapped
+zidovudine,Zidovudine,35370,J05AF01,drug,mapped
+ziftomenib,Ziftomenib,,,drug,unmapped
+zileuton,Zileuton,60490,,drug,partially_mapped
+zilretta,Zilretta,6436,,drug,partially_mapped
+zinc,Zinc,,,mineral,unmapped
+ziprasidone,Ziprasidone,60854,N05AE04,drug,mapped
+ziprasidone hydrochloride,ziprasidone hydrochloride,219099,N05AE04,drug,mapped
+ziprasidone mesylate,ziprasidone mesylate,656685,N05AE04,drug,mapped
+zipsor,ZIPSOR,23667642,M01AB05,drug,mapped
+zirabev,Zirabev,,L01XC07,drug,partially_mapped
+zithromax,ZITHROMAX,447043,J01FA10;S01AA26,drug,mapped
+zituvio,Zituvio,,,drug,unmapped
+zmax,Zmax,447043,J01FA10;S01AA26,drug,mapped
+zocor,Zocor,,,drug,unmapped
+zokinvy,Zokinvy,,,drug,unmapped
+zoledronic acid,Zoledronic acid,68740,M05BA08,drug,mapped
+zolinza,ZOLINZA,5311,L01XH01,drug,mapped
+zolmiptriptan,zolmiptriptan,60857,N02CC03,drug,mapped
+zolmitriptan,Zolmitriptan,60857,N02CC03,drug,mapped
+zolmitriptan od,Zolmitriptan OD,60857,N02CC03,drug,mapped
+zoloft,ZOLOFT,63009,N06AB06,drug,mapped
+zolpidem,Zolpidem,5732,N05CF02,drug,mapped
+zolpidem tartrate,ZOLPIDEM TARTRATE,441338,N05CF02,drug,mapped
+zolpidem tartrate sublingual,Zolpidem Tartrate Sublingual,,,drug,unmapped
+zomacton,ZOMACTON,,H01AC01,drug,partially_mapped
+zomig,ZOMIG,60857,N02CC03,drug,mapped
+zonalon,Zonalon,6419921,N06AA12,drug,mapped
+zongertinib,Zongertinib,,,drug,unmapped
+zonisade,Zonisade,,,drug,unmapped
+zonisamide,Zonisamide,5734,N03AX15,drug,mapped
+zopiclone,Zopiclone,,,drug,unmapped
+zorcaine,Zorcaine,32170,N01BB58;N01BB08,drug,mapped
+zortress,Zortress,6442177,L01XE10;L01EG02;L04AH02,drug,mapped
+zorvolex,Zorvolex,3033,M01AB05;D11AX18;M02AA15;S01BC03,drug,mapped
+zoryve,ZORYVE,449193,R03DX07;R03DX08;D05AX06,drug,mapped
+zosyn,Zosyn,23724843,J01CR05,drug,mapped
+ztalmy,Ztalmy,,,drug,unmapped
+zumandimine,Zumandimine,147740,,drug,partially_mapped
+zuranolone,Zuranolone,,,drug,unmapped
+zurzuvae,Zurzuvae,,,drug,unmapped
+zydelig,Zydelig,,,drug,unmapped
+zydone,Zydone,,,drug,unmapped
+zypitamag,Zypitamag,,,drug,unmapped
+zyprexa,Zyprexa,135398745,N05AH03,drug,mapped
+zytiga,Zytiga,,,drug,unmapped
+zyvox,Zyvox,441401,J01XX08,drug,mapped

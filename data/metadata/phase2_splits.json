@@ -1,0 +1,47 @@
+{
+  "project": "MediSafe AI",
+  "phase": "Phase 2.1: Full Expansion",
+  "random_seed": 42,
+  "datasets": {
+    "dev_1to1": {
+      "positive": 100,
+      "negative": 100,
+      "total": 200,
+      "ratio": "1:1",
+      "role": "development_smoke_test"
+    },
+    "dev_1to2": {
+      "positive": 100,
+      "negative": 200,
+      "total": 300,
+      "ratio": "1:2",
+      "role": "development_smoke_test"
+    },
+    "full_1to1": {
+      "positive": 17042,
+      "negative": 17042,
+      "total": 34084,
+      "ratio": "1:1",
+      "splits": {
+        "train": 23858,
+        "val": 5112,
+        "test": 5114
+      },
+      "held_out_cold_drugs": 478,
+      "role": "primary_ml_benchmark"
+    },
+    "full_1to2": {
+      "positive": 17042,
+      "negative": 34084,
+      "total": 51126,
+      "ratio": "1:2",
+      "splits": {
+        "train": 35788,
+        "val": 7668,
+        "test": 7670
+      },
+      "held_out_cold_drugs": 487,
+      "role": "clinical_imbalance_benchmark"
+    }
+  }
+}
